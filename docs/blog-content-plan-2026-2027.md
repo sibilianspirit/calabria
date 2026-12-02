@@ -44,7 +44,7 @@ Osobna liga: `nduja` 49 500 i `nduja co to` 3 600 oraz `bergamotka` 22 200. Stro
 - **Linkowanie**: każdy wpis linkuje do 4–8 istniejących stron serwisu (miasta, atrakcje, praktyczne) i odwrotnie – po publikacji dopisać link z 2–3 stron encyklopedycznych do wpisu.
 - **Fact-check** przez pipeline `fact-checker/` przed publikacją; ceny, godziny i rozkłady z datą sprawdzenia w treści.
 - **Autor**: Karina (author-box, schema Article). Elementy pierwszej osoby tam, gdzie są własne zdjęcia.
-- **Publikacja** równo co 2 tygodnie; po publikacji wpis automatycznie trafia do puli publikatora FB, można też wymusić przez `gh workflow run fb-daily-post.yml -f pick=blog/<slug>.html`.
+- **Publikacja** (od 2.12.2026: co tydzień, wg `docs/blog-kalendarz-2026-2027.md`; wpisy to pliki `.md`, publikator FB bierze je do puli sam) – pierwotnie: równo co 2 tygodnie; po publikacji wpis automatycznie trafia do puli publikatora FB, można też wymusić przez `gh workflow run fb-daily-post.yml -f pick=blog/<slug>.html`.
 
 ## 3. Lista wpisów według priorytetu
 

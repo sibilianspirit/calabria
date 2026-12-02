@@ -4,7 +4,7 @@ Stan na 2026-12-02. Jeden wpis w tygodniu, zawsze w czwartek. Ten kalendarz zast
 
 ## 1. Założenia
 
-- **Termin.** Czwartek, 52 tygodnie z rzędu. Data z tabeli to `date:` we frontmatterze – wpis z przyszłą datą nie buduje się wcześniej, a w dniu publikacji sam trafia do puli publikatora FB.
+- **Termin.** Czwartek, 52 tygodnie z rzędu. Data z tabeli to `date:` we frontmatterze. Wpis wypychamy na `main` w dniu publikacji – Cloudflare buduje stronę tylko po pushu, więc wpis wgrany wcześniej z przyszłą datą sam się tego dnia nie pojawi. Publikator FB bierze wpis do puli od dnia z `date:`. TODO: zaplanowany codzienny build (wtedy wpisy można wgrywać z wyprzedzeniem) i sprawdzanie w publikatorze, czy adres odpowiada, zanim pójdzie post.
 - **Skład.** 16 wpisów praktycznych, które zostały z dotychczasowego planu (numery `#` jak w tamtym pliku), oraz 36 nowych w czterech seriach:
 
 | Seria | Liczba | O czym |
@@ -20,13 +20,13 @@ Stan na 2026-12-02. Jeden wpis w tygodniu, zawsze w czwartek. Ten kalendarz zast
 - **Każdy wpis historyczny kończy się tym, co można dziś zobaczyć** – miejscem, muzeum albo trasą – i linkuje do istniejących stron serwisu. Wielka Grecja, dziedzictwo bizantyjskie, Brązy z Riace, Murat i tradycje mają już własne strony, więc nowe wpisy biorą inny, węższy temat.
 - **Języki.** Jak dotąd: PL jako oryginał i pełna wersja EN. Przy wpisie co tydzień to cztery razy szybsze tempo niż do tej pory – trzeba jeszcze zdecydować, czy każdy wpis ma mieć wersję EN.
 - **Wolumeny.** „A” = Ahrefs, Polska, 2.12.2026. „S” = Senuto ze starego planu (wrzesień 2026). Liczby z obu źródeł nie są porównywalne. „–” oznacza frazę poniżej progu pomiaru. Frazy oznaczone „(szer.)” mają mieszaną intencję – większość szukających nie myśli o Kalabrii, więc liczy się kąt wpisu, a nie sam wolumen.
-- **Fakty.** Daty i liczby w tytułach i briefach sprawdzono 2.12.2026 w it.wikipedia, en.wikipedia i źródłach instytucji. To, czego nie udało się potwierdzić, jest w briefach oznaczone **[do weryfikacji]** i nie może trafić do tytułu bez sprawdzenia.
+- **Fakty.** Daty rocznic i liczby podane w briefach sprawdzono 2.12.2026 w it.wikipedia, en.wikipedia i źródłach instytucji. To, czego nie udało się potwierdzić, jest oznaczone **[do weryfikacji]** i nie może trafić do tytułu bez sprawdzenia. Brief to punkt wyjścia: każdy wpis i tak przechodzi pełny fact-check przed publikacją.
 
 ## 2. Kalendarz
 
 | Tydz. | Data (czw.) | Tytuł roboczy | Seria | Fraza główna (wolumen) | Dlaczego wtedy |
 |---|---|---|---|---|---|
-| 1 | 10.12.2026 | Skąd się wzięła ’Ndrangheta – legenda o trzech rycerzach i fakty | M1 | ndrangheta (A 1000), mafia kalabryjska (A 200) | mocny początek serii |
+| 1 | 10.12.2026 | Skąd się wzięła ’Ndrangheta – legenda i fakty | M1 | ndrangheta (A 1000), mafia kalabryjska (A 200) | mocny początek serii |
 | 2 | 17.12.2026 | Święta i festiwale Kalabrii – kalendarz na 2027 rok | #24 | boże narodzenie we włoszech (A 150), ferragosto (A 900) | przed świętami i planowaniem roku |
 | 3 | 24.12.2026 | Kartuzja w Serra San Bruno – klasztor milczenia w górach Serre | H1 | kartuzi (A 350) | spokojny temat na Wigilię |
 | 4 | 31.12.2026 | 28 grudnia 1908 – trzęsienie ziemi, które zburzyło Reggio i Mesynę | H2 | – | trzy dni po rocznicy |
@@ -35,7 +35,7 @@ Stan na 2026-12-02. Jeden wpis w tygodniu, zawsze w czwartek. Ten kalendarz zast
 | 7 | 21.01.2027 | Lotnisko Lamezia Terme – dojazd do Tropei, Pizzo i Scalei | #5 | lamezia terme (A 11 000) | rezerwacje lotów |
 | 8 | 28.01.2027 | Ferramonti di Tarsia – obóz internowania w Kalabrii | H3 | – | dzień po 27 stycznia (Dzień Pamięci o Ofiarach Holokaustu) |
 | 9 | 04.02.2027 | Kalabria czy Sycylia? Porównanie na wakacje | #11 | kalabria czy sycylia (A 80) | wybór kierunku na lato |
-| 10 | 11.02.2027 | 10 Kalabryjczyków, których znasz, choć nie wiesz, skąd pochodzą | L1 | gianni versace (A 2700), gattuso (A 2000) | otwarcie serii o ludziach |
+| 10 | 11.02.2027 | 10 Kalabryjczyków, których znasz, choć nie wiesz, skąd pochodzą | L1 | – | otwarcie serii o ludziach |
 | 11 | 18.02.2027 | Kalabria samochodem – trasa na 10 dni po obu wybrzeżach | #15 | kalabria samochodem (S 10) | planowanie urlopu |
 | 12 | 25.02.2027 | Sybaris – miasto, od którego wziął się „sybaryta” | S2 | sybaryta (A 2400) | – |
 | 13 | 04.03.2027 | Scalea i Riviera dei Cedri – co zobaczyć, plaże, Santa Caterina Village | #4 | scalea (A 2000) | rezerwacje w biurach podróży |
@@ -50,7 +50,7 @@ Stan na 2026-12-02. Jeden wpis w tygodniu, zawsze w czwartek. Ten kalendarz zast
 | 22 | 06.05.2027 | Pizzo w pół dnia – tartufo, zamek Murata i kościół Piedigrotta | #19 | pizzo (A 400) | początek sezonu |
 | 23 | 13.05.2027 | Hannibal w Kalabrii – ostatnie lata w Italii i kolumna na Capo Colonna | S4 | hannibal (A 9600, szer.) | – |
 | 24 | 20.05.2027 | Kalabria bez samochodu – pociągiem i autobusem po wybrzeżu | #20 | – | przed wyjazdami |
-| 25 | 27.05.2027 | Gattuso z Schiavonei – Kalabria „Ringhia” | L3 | gattuso (A 2000) | – |
+| 25 | 27.05.2027 | Gennaro Gattuso z Corigliano Calabro – skąd pochodzi „Ringhio” | L3 | gattuso (A 2000) | – |
 | 26 | 03.06.2027 | Guardia Piemontese – waldensi, masakra z 1561 roku i wieś, która mówi po oksytańsku | H6 | waldensi (A 250) | 5 czerwca: rocznica masakry |
 | 27 | 10.06.2027 | Prom z Kalabrii na Sycylię – Villa San Giovanni–Mesyna, ceny i czas | #8 | prom na sycylię (A 30) | ruch „na miejscu” |
 | 28 | 17.06.2027 | Wyspy Liparyjskie z Tropei – Stromboli o zachodzie słońca | #10 | stromboli (A 3700), wyspy liparyjskie (A 1300) | sezon rejsów |
@@ -61,13 +61,13 @@ Stan na 2026-12-02. Jeden wpis w tygodniu, zawsze w czwartek. Ten kalendarz zast
 | 33 | 22.07.2027 | Lato 1970 – bunt Reggio Calabria | H8 | – | tydzień po rocznicy wybuchu (14.07.1970) |
 | 34 | 29.07.2027 | Milon z Krotonu – najsłynniejszy zapaśnik starożytności | S5 | milon z krotonu (A 90) | – |
 | 35 | 05.08.2027 | Głosy Kalabrii – Mia Martini, Loredana Bertè i Rino Gaetano | L5 | mia martini (A 60), rino gaetano (A 50) | sezon letnich koncertów |
-| 36 | 12.08.2027 | San Luca i Duisburg – wojna rodzin, która wyszła poza Kalabrię | M4 | ndrangheta (A 1000) | 20. rocznica (15.08.2007) |
+| 36 | 12.08.2027 | San Luca i Duisburg – wojna rodzin, która wyszła poza Kalabrię | M4 | – | 20. rocznica (15.08.2007) |
 | 37 | 19.08.2027 | Pentedattilo i inne opuszczone miasteczka Kalabrii | H9 | pentedattilo (A 150) | wycieczki z wybrzeża |
 | 38 | 26.08.2027 | Garibaldi ranny w Aspromonte – dzień, w którym Włosi strzelali do bohatera | H10 | aspromonte (A 150) | 29 sierpnia: rocznica (1862) |
 | 39 | 02.09.2027 | Polsi – sanktuarium w sercu Aspromonte i jego dwie historie | M5 | – | 2 września: święto Madonny z Polsi |
 | 40 | 09.09.2027 | Kalabria poza sezonem – maj, wrzesień i październik bez tłumów | #18 | kalabria pogoda wrzesień (S 70) | pytania o jesień |
 | 41 | 16.09.2027 | Wielka emigracja – dlaczego Kalabryjczycy wyjechali | H11 | – | – |
-| 42 | 23.09.2027 | Spartakus w pułapce – koniec powstania na czubku buta | S6 | – | – |
+| 42 | 23.09.2027 | Spartakus w pułapce nad Cieśniną Mesyńską | S6 | – | – |
 | 43 | 30.09.2027 | Bergamotka z Reggio – dlaczego rośnie tylko tu | #23 | bergamotka (A 21 000, szer.) | przed zbiorami (od października) |
 | 44 | 07.10.2027 | Joachim z Fiore – opat z gór Sila, którego Dante umieścił w Raju | L6 | joachim z fiore (A 50) | – |
 | 45 | 14.10.2027 | Gioia Tauro – port, który miał być hutą | M6 | gioia tauro (A 80) | – |
@@ -85,22 +85,22 @@ Każdy brief: teza w jednym zdaniu → co można dziś zobaczyć → strony serw
 
 ### Mafia (7)
 
-- **M1 – Skąd się wzięła ’Ndrangheta.** Legenda o hiszpańskich rycerzach Osso, Mastrosso i Carcagnosso zestawiona z tym, co wiadomo ze źródeł: organizacja udokumentowana od XIX w., od 30.03.2010 wymieniona z nazwy w art. 416-bis kodeksu karnego, a Sąd Kasacyjny w 2016 r. uznał ją za jednolitą strukturę. Etymologia z greckiego *andragathía* jest najczęściej podawana, ale sporna (Accademia della Crusca). → Dziś: bez „atrakcji”; odesłanie do wpisu o bezpieczeństwie. → Linki: `/pl/blog/czy-kalabria-jest-bezpieczna/`, Aspromonte. **[do weryfikacji]** treść legendy i jej najstarszy zapis.
+- **M1 – Skąd się wzięła ’Ndrangheta.** Legenda o hiszpańskich rycerzach Osso, Mastrosso i Carcagnosso zestawiona z tym, co wiadomo ze źródeł: organizacja udokumentowana od XIX w., od 30.03.2010 wymieniona z nazwy w art. 416-bis kodeksu karnego, a Sąd Kasacyjny w 2016 r. uznał ją za jednolitą strukturę. Etymologia z greckiego *andragathía* jest najczęściej podawana, ale sporna (Accademia della Crusca). → Dziś: bez „atrakcji”; odesłanie do wpisu o bezpieczeństwie. → Linki: `/pl/blog/czy-kalabria-jest-bezpieczna/`, Aspromonte. **[do weryfikacji]** treść legendy (trzej rycerze) i jej najstarszy zapis – dopiero po sprawdzeniu może wrócić do tytułu.
 - **M2 – Kalabria przeciw mafii.** Majątki odebrane klanom pracują dziś jako spółdzielnie rolne, agroturystyki i ośrodki kultury. Dzień pamięci 21 marca organizuje od 1996 r. stowarzyszenie Libera; od 2017 r. jest świętem ustawowym. → Dziś: produkty i miejsca, które można odwiedzić albo kupić. → Linki: Co przywieźć z Kalabrii, Aspromonte. **[do weryfikacji]** konkretne spółdzielnie (Libera Terra „Valle del Marro”, GOEL) i to, czy przyjmują gości.
 - **M3 – Czas porwań.** W latach 70. i 80. kalabryjskie klany porywały ludzi dla okupu i ukrywały ich w górach; najgłośniejsza sprawa to John Paul Getty III (porwany 10.07.1973 w Rzymie, uwolniony 15.12.1973). → Dziś: szlaki Aspromonte jako park narodowy. → Linki: Aspromonte, wpis o bezpieczeństwie (porwania wygasły w latach 90.). **[do weryfikacji]** gdzie przetrzymywano Getty’ego – źródła są sprzeczne (Kalabria albo Kampania) – oraz czy wyroki z 1976 r. są prawomocne.
-- **M4 – San Luca i Duisburg.** Wieloletnia wojna dwóch grup rodzin z San Luca skończyła się 15.08.2007 sześcioma zabitymi przed restauracją w Niemczech; prawomocne wyroki dożywocia zapadły w 2016 i 2020 r. → Dziś: San Luca to także rodzinna wieś pisarza Corrada Alvara. → Linki: Aspromonte, wpis o bezpieczeństwie.
-- **M5 – Polsi.** Sanktuarium Madonny z Góry to cel jednej z najstarszych pielgrzymek Kalabrii (święto 2 września) i miejsce, które śledztwa wiązały z dorocznymi spotkaniami klanów. → Dziś: dojście pieszo. → Linki: Aspromonte, Tradycje i festiwale. **Uwaga praktyczna:** w czerwcu 2026 r. droga była nieprzejezdna, a koniec prac zapowiadano najwcześniej na grudzień 2027 – stan sprawdzić przed publikacją.
+- **M4 – San Luca i Duisburg.** Wieloletnia wojna dwóch grup rodzin z San Luca skończyła się 15.08.2007 sześcioma zabitymi przed restauracją w Niemczech; prawomocne wyroki dożywocia zapadły w 2016 i 2020 r. → Dziś: San Luca i Aspromonte poza kroniką kryminalną. → Linki: Aspromonte, wpis o bezpieczeństwie. **[do weryfikacji]** związek pisarza Corrada Alvara z San Luca.
+- **M5 – Polsi.** Sanktuarium Madonny z Góry to cel jednej z najstarszych pielgrzymek Kalabrii (święto 2 września). Druga historia to związki tego miejsca z ’Ndranghetą. → Dziś: dojście pieszo. → Linki: Aspromonte, Tradycje i festiwale. **[do weryfikacji]** doroczne spotkania klanów w Polsi – tylko na podstawie akt i wyroków. **Uwaga praktyczna:** w czerwcu 2026 r. droga była nieprzejezdna, a koniec prac zapowiadano najwcześniej na grudzień 2027 – stan sprawdzić przed publikacją.
 - **M6 – Gioia Tauro.** Port zaplanowano dla huty, której nigdy nie zbudowano; przeładunki ruszyły we wrześniu 1995 r., a dziś to pierwszy port Włoch pod względem ruchu towarów (rekord 3,54 mln TEU w 2023 r.). Druga strona tej historii to przemyt kokainy. → Dziś: równina Gioia Tauro i gaje oliwne w drodze do Scilli. → Linki: Costa Viola, Scilla. **[do weryfikacji]** dane o konfiskatach narkotyków.
 - **M7 – Kobiety, które zeznawały.** Lea Garofalo (zabita 24.11.2009 w Mediolanie; wyroki utrzymane przez Sąd Kasacyjny 18.12.2014) i Maria Concetta Cacciola (zm. 20.08.2011 w Rosarno). → Dziś: miejsca pamięci. → Linki: M2, wpis o bezpieczeństwie. **[do weryfikacji]** rola Giuseppiny Pesce i proces „All Inside”.
 
 ### Starożytność (8)
 
-- **S1 – Pitagoras w Krotonie.** Filozof z Samos przeniósł się do Krotonu około 530 r. p.n.e. i założył tam wspólnotę, która rządziła miastem; zmarł w Metaponcie. → Dziś: Crotone, muzeum archeologiczne, Capo Colonna. → Linki: Magna Graecia. **[do weryfikacji]** Parco Pitagora / Museo di Pitagora w Crotone.
+- **S1 – Pitagoras w Krotonie.** Filozof z Samos przeniósł się do Krotonu około 530 r. p.n.e. i założył tam swoją szkołę; zmarł w Metaponcie. → Dziś: Crotone, muzeum archeologiczne, Capo Colonna. → Linki: Magna Graecia. **[do weryfikacji]** Parco Pitagora / Museo di Pitagora w Crotone.
 - **S2 – Sybaris.** Miasto założone pod koniec VIII w. p.n.e. było synonimem zbytku; w 510 r. p.n.e. zniszczył je Kroton. → Dziś: Parco archeologico di Sibari i Museo archeologico nazionale della Sibaritide. → Linki: Magna Graecia, Pollino, Kalabria z biurem podróży (Marina di Sibari).
 - **S3 – Scylla i Charybda.** Co mówi XII księga *Odysei*, a co prądy i wiry Cieśniny. → Dziś: Scilla, zamek Ruffo, połów miecznika. → Linki: Scilla, Castello Ruffo, Tradycja połowu miecznika, Costa Viola.
 - **S4 – Hannibal w Kalabrii.** Ostatnie lata kampanii w Italii Hannibal spędził w Bruttium; w świątyni Hery Lacinii zostawił tablicę z opisem swoich czynów. Ze świątyni stoi dziś jedna kolumna z około 48. → Dziś: Capo Colonna pod Crotone. → Linki: Magna Graecia. **[do weryfikacji]** rok wyjazdu z Italii (203 p.n.e.).
 - **S5 – Milon z Krotonu.** Zapaśnik, któremu tradycja przypisuje sześć zwycięstw olimpijskich (Diodor podaje siedem), dowodził też wojskiem Krotonu przeciw Sybaris. → Dziś: Crotone. → Linki: S1, S2, Magna Graecia.
-- **S6 – Spartakus w pułapce.** W 71 r. p.n.e. powstańcy doszli do Cieśniny Mesyńskiej; piraci, którzy mieli ich przewieźć na Sycylię, wzięli zapłatę i odpłynęli, a Krassus odciął półwysep umocnieniami. → Dziś: okolice Reggio i Scilli. → Linki: Reggio Calabria, Costa Viola. **[do weryfikacji]** przebieg umocnień Krassusa.
+- **S6 – Spartakus w pułapce.** W 71 r. p.n.e. powstańcy doszli do Cieśniny Mesyńskiej; piraci, którzy mieli ich przewieźć na Sycylię, wzięli zapłatę i odpłynęli, a Krassus odciął półwysep umocnieniami. → Dziś: okolice Reggio i Scilli. → Linki: Reggio Calabria, Costa Viola. Ostatnia bitwa powstania rozegrała się już poza Kalabrią. **[do weryfikacji]** przebieg umocnień Krassusa i miejsce ostatniej bitwy.
 - **S7 – Skąd nazwa „Kalabria”.** W starożytności Kalabrią nazywano Salento, a dzisiejszy region – Bruttium; nazwa przeniosła się w czasach bizantyjskich. → Dziś: Museo dei Brettii w Cosenzy. → Linki: Dziedzictwo bizantyjskie, Museo Brettii, Mapa Kalabrii. **[do weryfikacji]** wiek, w którym nazwa się przeniosła.
 - **S8 – Alaryk i Busento.** Król Wizygotów zmarł w 410 r. pod Cosenzą; według Jordanesa pochowano go ze skarbem w korycie rzeki. → Dziś: pomnik Alaryka u zbiegu Crati i Busento (Paolo Grassino). → Linki: Cosenza, zamek w Cosenzy. **[do weryfikacji]** rok odsłonięcia pomnika.
 
@@ -108,26 +108,26 @@ Każdy brief: teza w jednym zdaniu → co można dziś zobaczyć → strony serw
 
 - **H1 – Kartuzja w Serra San Bruno.** Św. Bruno z Kolonii założył klasztor pod koniec XI w. i zmarł tu 6.10.1101; trzęsienie ziemi z 1783 r. zburzyło większość zabudowań, mnisi wrócili w 1857 r. → Dziś: Museo della Certosa. → Linki: Wodospady Marmarico, Stilo. **[do weryfikacji]** rok fundacji (1090 czy 1091) i godziny muzeum.
 - **H2 – Trzęsienie ziemi 1908.** 28 grudnia o 5:21 rano; szacunki mówią o 100–120 tys. ofiar po obu stronach Cieśniny. Reggio odbudowano od zera. → Dziś: Lungomare, układ ulic, pałace z lat 20. → Linki: Reggio Calabria, Lungomare Falcomatà, Muzeum Archeologiczne.
-- **H3 – Ferramonti di Tarsia.** Obóz internowania dla Żydów i cudzoziemców działał od 20.06.1940; Brytyjczycy wyzwolili go 14.09.1943. → Dziś: Museo Internazionale della Memoria w Tarsii. → Linki: Cosenza.
+- **H3 – Ferramonti di Tarsia.** Obóz internowania działał od 20.06.1940 (pierwszą grupą było 160 Żydów z Rzymu); Brytyjczycy wyzwolili go 14.09.1943. → Dziś: Museo Internazionale della Memoria w Tarsii. → Linki: Cosenza.
 - **H4 – Normanowie i ich zamki.** Od Melfi (1059) do Mileto, gdzie w 1101 r. zmarł Roger I. → Dziś: zamki w Cosenzy, Bovie, Gerace i Stilo. → Linki: zamek w Cosenzy, zamek w Bovie, zamek w Gerace, zamek w Stilo, katedra w Tropei. Pisownia: *normański*, nie „normandzki”. **[do weryfikacji]** Mileto jako stolica Rogera I.
-- **H5 – Arboresze.** Albańczycy osiedlali się w Kalabrii od XV w.; od 1919 r. mają własną eparchię w Lungro. → Dziś: Civita, Lungro, San Demetrio Corone. → Linki: Pollino, Dziedzictwo bizantyjskie. **[do weryfikacji]** liczba gmin (źródła: ok. 30) i polska pisownia nazwy.
-- **H6 – Guardia Piemontese.** Waldensi z Piemontu żyli tu od średniowiecza; w nocy 5.06.1561 doszło do masakry, o której przypomina Porta del Sangue. We wsi nadal mówi się po oksytańsku. → Dziś: stare miasto i termy Terme Luigiane. → Linki: Scalea (#4), Cosenza.
+- **H5 – Arboresze.** Albańczycy osiedlali się w Kalabrii od XV w.; od 1919 r. mają własną eparchię w Lungro. → Dziś: Civita, Lungro, San Demetrio Corone. → Linki: Pollino, Dziedzictwo bizantyjskie. Pisownia: *Arboresze* (tak pl.wikipedia). **[do weryfikacji]** liczba gmin (źródła: ok. 30).
+- **H6 – Guardia Piemontese.** W nocy 5.06.1561 doszło tu do masakry waldensów, o której przypomina Porta del Sangue. We wsi nadal mówi się po oksytańsku. → Dziś: stare miasto. **[do weryfikacji]** kiedy waldensi się tu osiedlili. → Linki: Scalea (#4), Cosenza.
 - **H7 – Wieże, piraci i Uluç Ali.** Wieże strażnicze budowano przeciw korsarzom; jeden z nich urodził się około 1519 r. w Le Castella jako Giovan Dionigi Galeni, a pod Lepanto dowodził skrzydłem floty osmańskiej. → Dziś: zamek i popiersie w Le Castella, wieże na Costa degli Dei. → Linki: Plaże Costa degli Dei, Kalabria z biurem podróży.
 - **H8 – Bunt Reggio.** Gdy stolicą regionu wybrano Catanzaro, 14.07.1970 w Reggio wybuchły zamieszki, stłumione do lutego 1971 r. → Dziś: podział władz regionu między Catanzaro i Reggio – ślad tamtego sporu. → Linki: Reggio Calabria, Catanzaro.
 - **H9 – Opuszczone miasteczka.** Pentedattilo (masakra rodu Alberti 16.04.1686; opuszczone do 1971 r.), Roghudi Vecchio (powodzie 1971 i 1973), Africo Vecchio (powódź 1951). → Dziś: jak dojechać i co zobaczyć. → Linki: Bova, Sentiero dell'Inglese, Dziedzictwo grekanickie, Aspromonte.
-- **H10 – Garibaldi w Aspromonte.** 29.08.1862 wojsko Królestwa Włoch zatrzymało marsz Garibaldiego na Rzym i raniło go w nogę. → Dziś: miejsce pamięci w gminie Sant'Eufemia d'Aspromonte, kilka kilometrów od Gambarie. → Linki: Aspromonte.
+- **H10 – Garibaldi w Aspromonte.** 29.08.1862 wojsko Królestwa Włoch zatrzymało marsz Garibaldiego na Rzym; Garibaldi został ranny. → Dziś: miejsce pamięci w gminie Sant'Eufemia d'Aspromonte, kilka kilometrów od Gambarie. → Linki: Aspromonte.
 - **H11 – Wielka emigracja.** Dlaczego wyjeżdżali, dokąd i co zostało w regionie. → Dziś: wyludnione wsie, święta, na które wracają emigranci. → Linki: H9, Tradycje i festiwale. **[do weryfikacji]** liczby – dostępne są tylko dane dla całych Włoch i szacunek „prawie dwa miliony z Kalabrii w latach 1876–1976”.
-- **H12 – Giuseppe Musolino.** Brygant z Santo Stefano in Aspromonte (1876–1956), o którym pisała prasa całej Europy. → Dziś: Santo Stefano i Gambarie. → Linki: Aspromonte, H10.
+- **H12 – Giuseppe Musolino.** Brygant z Santo Stefano in Aspromonte (1876–1956), nazywany „królem Aspromonte”. → Dziś: Santo Stefano i Gambarie. → Linki: Aspromonte, H10.
 
 ### Ludzie (9)
 
 - **L1 – 10 Kalabryjczyków.** Przegląd otwierający serię: Versace, Gattuso, Mia Martini, Rino Gaetano, Campanella, Joachim z Fiore, św. Franciszek z Paoli, Kasjodor, Mattia Preti, Umberto Boccioni. → Linki: do kolejnych wpisów serii w miarę publikacji, Galleria Nazionale w Cosenzy (Preti, Boccioni).
 - **L2 – Św. Franciszek z Paoli.** Pustelnik (1416–1507), od 1962 r. patron Kalabrii, od 1943 r. patron włoskich ludzi morza. → Dziś: sanktuarium w Paoli. → Linki: Cosenza, kościół Piedigrotta (posąg świętego).
-- **L3 – Gattuso.** Ur. 9.01.1978 w Corigliano Calabro, wychowany w rybackiej Schiavonei. → Dziś: Corigliano-Rossano, port w Schiavonei. → Linki: Kalabria z biurem podróży (Rossano). **[do weryfikacji]** aktualna funkcja – w połowie 2026 r. trener Lazio, wcześniej selekcjoner Włoch.
+- **L3 – Gattuso.** Ur. 9.01.1978 w Corigliano Calabro; przydomek „Ringhio” zawdzięcza stylowi gry. → Dziś: Corigliano-Rossano. **[do weryfikacji]** dzielnica Schiavonea, w której miał dorastać. → Linki: Kalabria z biurem podróży (Rossano). **[do weryfikacji]** aktualna funkcja – w połowie 2026 r. trener Lazio, wcześniej selekcjoner Włoch.
 - **L4 – Gianni Versace.** Ur. 2.12.1946 w Reggio Calabria, zginął 15.07.1997 w Miami Beach. Wpis szuka w Reggio tego, co ukształtowało projektanta: pracowni matki i antycznych wzorów z miejscowego muzeum. → Dziś: Reggio, Muzeum Archeologiczne. → Linki: Reggio Calabria, Muzeum Archeologiczne, Weekend w Reggio. **[do weryfikacji]** pracownia krawiecka matki, pochodzenie Meduzy w logo i miejsca związane z rodziną.
 - **L5 – Głosy Kalabrii.** Mia Martini (ur. 1947 w Bagnara Calabra) i jej siostra Loredana Bertè oraz Rino Gaetano (ur. 1950 w Crotone, zm. 1981). → Dziś: Bagnara Calabra, Crotone. → Linki: Costa Viola, Tradycje i festiwale.
 - **L6 – Joachim z Fiore.** Opat i wizjoner (zm. 1202), którego Dante umieścił w XII pieśni „Raju”. → Dziś: opactwo Florense w San Giovanni in Fiore. → Linki: Sila.
-- **L7 – Kasjodor.** Rzymski urzędnik, który u schyłku VI w. założył pod Squillace klasztor Vivarium i kazał mnichom przepisywać księgi. → Dziś: okolice Copanello i Squillace. → Linki: Catanzaro, katedra w Catanzaro (Squillace). **[do weryfikacji]** co z Vivarium da się dziś zobaczyć.
+- **L7 – Kasjodor.** Rzymski urzędnik (zm. ok. 580), który założył pod Squillace klasztor Vivarium. **[do weryfikacji]** data fundacji i rola klasztoru w przepisywaniu ksiąg. → Dziś: okolice Copanello i Squillace. → Linki: Catanzaro, katedra w Catanzaro (Squillace). **[do weryfikacji]** co z Vivarium da się dziś zobaczyć.
 - **L8 – Tommaso Campanella.** Ur. 5.09.1568 w Stilo; po spisku z 1599 r. spędził 27 lat w więzieniu w Neapolu, gdzie napisał „Miasto Słońca”. → Dziś: Stilo. → Linki: Stilo, klasztor San Domenico, Cattolica.
 - **L9 – Angielscy podróżnicy.** Edward Lear (podróż 1847), George Gissing („By the Ionian Sea”, 1901) i Norman Douglas („Old Calabria”, 1915) – co widzieli i co z tego da się zobaczyć dziś. → Linki: Sentiero dell'Inglese, Bova, Reggio Calabria, Cosenza.
 

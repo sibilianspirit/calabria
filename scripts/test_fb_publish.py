@@ -122,3 +122,37 @@ def test_choose_pick(monkeypatch):
     monkeypatch.setenv("PICK", "zzz")
     with pytest.raises(SystemExit):
         fp.choose(rem)
+
+
+# --- wpisy blogowe .md i wyczerpana pula ------------------------------------
+def test_scan_includes_markdown_posts(candidates):
+    paths = {c["path"] for c in candidates}
+    assert "blog/kalabria-co-zobaczyc.md" in paths
+    body = next(c["body"] for c in candidates if c["path"] == "blog/kalabria-co-zobaczyc.md")
+    assert "](" not in body and "{#" not in body and "**" not in body
+
+
+def test_url_for_blog_files():
+    assert fp.url_for("blog/mapa-kalabrii.md") == "https://bestofcalabria.com/pl/blog/mapa-kalabrii/"
+    assert fp.url_for("blog/najlepsze-plaze-kalabrii.html") == "https://bestofcalabria.com/pl/blog/najlepsze-plaze-kalabrii/"
+
+
+def test_is_live():
+    from datetime import date
+
+    today = date(2026, 12, 2)
+    assert fp.is_live({"date": date(2026, 12, 2)}, today)
+    assert not fp.is_live({"date": date(2026, 12, 3)}, today)
+    assert not fp.is_live({"date": "2027-01-15"}, today)
+    assert not fp.is_live({"date": date(2026, 1, 1), "draft": True}, today)
+    assert fp.is_live({}, today)
+
+
+def test_exhausted_pool_exits_cleanly(monkeypatch):
+    called = []
+    monkeypatch.setattr(fp, "scan_candidates", lambda: [{"path": "a"}])
+    monkeypatch.setattr(fp, "load_tracking", lambda: {"posts": [{"path": "a"}]})
+    monkeypatch.setattr(fp, "notify_exhausted", lambda: called.append(1))
+    monkeypatch.delenv("DRY_RUN", raising=False)
+    assert fp.main() == 0
+    assert called == [1]

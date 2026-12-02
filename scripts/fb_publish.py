@@ -1,7 +1,8 @@
 """FB Daily Auto-Publisher – publikuje jedną losową polską stronę bestofcalabria.com na Facebooku.
 
 Przebieg:
-  1. skanuje content/pl/**/*.html i odrzuca strony techniczne,
+  1. skanuje content/pl/**/*.html i *.md (wpisy blogowe), odrzuca strony techniczne,
+     szkice i strony z przyszłą datą,
   2. odfiltrowuje strony już opublikowane (.fb-published.json),
   3. losuje jedną, generuje tekst posta przez OpenAI (Responses API),
   4. publikuje przez Graph API (message + link – podgląd bierze się z Open Graph),
@@ -27,7 +28,7 @@ import re
 import subprocess
 import sys
 import time
-from datetime import datetime, timezone
+from datetime import date, datetime, timezone
 from pathlib import Path
 from typing import Iterable
 
@@ -93,8 +94,34 @@ def is_technical(rel: Path) -> bool:
     return False
 
 
+def strip_markdown(text: str) -> str:
+    text = re.sub(r"!\[[^\]]*\]\([^)]*\)", " ", text)           # obrazki
+    text = re.sub(r"\[([^\]]+)\]\([^)]*\)", r"\1", text)        # linki -> sam tekst
+    text = re.sub(r"\s*\{#[^}]+\}", "", text)                   # {#id} przy nagłówkach
+    text = re.sub(r"^#{1,6}\s+", "", text, flags=re.M)          # znaki nagłówków
+    return re.sub(r"\*{1,2}", "", text)                         # pogrubienia i kursywa
+
+
+def is_live(fm: dict, today: date | None = None) -> bool:
+    """Hugo nie buduje szkiców ani stron z przyszłą datą – takich nie wolno postować."""
+    if fm.get("draft"):
+        return False
+    d = fm.get("date")
+    if isinstance(d, datetime):
+        d = d.date()
+    if isinstance(d, str):
+        try:
+            d = date.fromisoformat(d[:10])
+        except ValueError:
+            return True
+    if isinstance(d, date):
+        return d <= (today or datetime.now(timezone.utc).date())
+    return True
+
+
 def scan_candidates(content_dir: Path = CONTENT_DIR) -> Iterable[dict]:
-    for path in sorted(content_dir.rglob("*.html")):
+    paths = sorted(p for p in content_dir.rglob("*") if p.suffix in (".html", ".md"))
+    for path in paths:
         rel = path.relative_to(content_dir)
         if is_technical(rel):
             continue
@@ -105,6 +132,10 @@ def scan_candidates(content_dir: Path = CONTENT_DIR) -> Iterable[dict]:
             continue
         if not fm.get("title") or not fm.get("description"):
             continue
+        if not is_live(fm):
+            continue
+        if path.suffix == ".md":
+            body = strip_markdown(body)
         text = strip_html(body)
         if len(text) < MIN_BODY_CHARS:
             continue
@@ -118,6 +149,7 @@ def scan_candidates(content_dir: Path = CONTENT_DIR) -> Iterable[dict]:
 
 def url_for(rel_path: str) -> str:
     p = rel_path.replace("_index.html", "").replace("index.html", "")
+    p = re.sub(r"\.(html|md)$", "", p)   # blog/<slug>.html i blog/<slug>.md -> /pl/blog/<slug>/
     p = p.strip("/")
     return f"{BASE_URL}/pl/{p}/" if p else f"{BASE_URL}/pl/"
 
@@ -301,9 +333,22 @@ def notify_exhausted() -> None:
     if not token or not repo:
         print("[warn] brak GITHUB_TOKEN/GITHUB_REPOSITORY – pomijam Issue", file=sys.stderr)
         return
+    headers = {"Authorization": f"Bearer {token}", "Accept": "application/vnd.github+json"}
+    try:  # jedno otwarte zgłoszenie wystarczy – nie zakładamy kolejnego co dzień
+        r = requests.get(
+            f"https://api.github.com/repos/{repo}/issues",
+            headers=headers,
+            params={"state": "open", "labels": "fb-publisher", "per_page": 1},
+            timeout=15,
+        )
+        if r.ok and r.json():
+            print("Zgłoszenie o wyczerpanej puli jest już otwarte – nie zakładam kolejnego.")
+            return
+    except Exception as exc:
+        print(f"[warn] sprawdzenie zgłoszeń: {exc}", file=sys.stderr)
     requests.post(
         f"https://api.github.com/repos/{repo}/issues",
-        headers={"Authorization": f"Bearer {token}", "Accept": "application/vnd.github+json"},
+        headers=headers,
         json={
             "title": "FB publisher: pula treści wyczerpana",
             "body": (
@@ -353,9 +398,11 @@ def main() -> int:
     print(f"Kandydatów: {len(candidates)}, opublikowanych: {len(candidates) - len(remaining)}, zostało: {len(remaining)}")
 
     if not remaining:
-        notify_exhausted()
-        print("Pula wyczerpana.", file=sys.stderr)
-        return 1
+        # To stan oczekiwany, nie awaria: kończymy bez błędu i czekamy na nowe treści.
+        if not dry_run:
+            notify_exhausted()
+        print("Pula wyczerpana – nic do opublikowania.")
+        return 0
 
     pick = choose(remaining)
     url = url_for(pick["path"])

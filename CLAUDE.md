@@ -504,3 +504,11 @@ Format jak we wpisach blogowych: `<figure class="boc-photo">` z `<figcaption>` i
 - `scripts/fb_publish.py` (719a39b): skan `*.html` + `*.md`, pomija `draft: true` i przyszłą `date:` (`is_live`), z treści .md zdejmuje składnię Markdown (`strip_markdown`), `url_for` ucina rozszerzenie pliku (wcześniej wpisy .html dostawały adres `…/slug.html/` – działał dzięki przekierowaniu Cloudflare). Pusta pula = exit 0, jedno Issue (sprawdza, czy otwarte z etykietą `fb-publisher` już istnieje), w dry runie bez Issue. Testy: 17
 - Stan po poprawce: 88 kandydatów, 80 opublikowanych, 8 wpisów blogowych w kolejce (ok. 8 dni); każdy nowy wpis .md trafia do puli sam w dniu z `date:`
 - Dry run z dispatchem: `gh workflow run fb-daily-post.yml -f dry_run=true` (token sibilianspirit w `GH_TOKEN`)
+
+## Stan 2026-12-02 (2) – kontrast tekstu (WCAG AA), CSS v=47
+- Detektor impeccable zgłaszał niski kontrast na każdej stronie; uwagi trafne – przyczyną były kolory tekstu w `static/css/style.css`, nie treść. Po poprawce 0 uwag o kontraście na ok. 60 sprawdzonych stronach PL+EN
+- Kolory **tekstu** na jasnym tle (wszystkie ≥ 4,6:1 na #fff, #FAF8F5 i #F5F1EB): szary pomocniczy `#6F665C` (zastąpił #8C7B6B, #8A8278, #9A8E82, #A89A8C – podpisy zdjęć, tytuły ramek, okruszki, widget pogody, odległości w pigułkach), piaskowy do nadtytułów, dat i numerów spisu treści `#7A6A4F` (zamiast #C8B99A), czerwony `#C93D25` (zamiast #D4432A – przycisk „Zaplanuj wyjazd”, menu mobilne), terakota hover `#B9502F` (zamiast #C75B39), przycisk FB `#166FE5`
+- `#C8B99A` zostaje **tylko jako dekoracja** (linie, ramki, tło kółek z numerami, tytuł ciemnej ramki w sidebarze) – nie używać go jako koloru tekstu na jasnym tle (1,8:1)
+- Numer atrakcji: granat `#1B4D6E` na piaskowym kółku (było: biały, 1,9:1). Nadtytuł w hero ze zdjęciem: `#EDE5D3`. Plakietka na kartach strony głównej: `#EFE6D2` na `rgba(0,0,0,0.6)`. Atrybucja zdjęcia bez `opacity: 0.8`
+- Menu mobilne: po dotknięciu tytuł pozycji i link „Wszystkie…” robiły się białe na jasnym tle (reguły hover z ciemnego menu desktopowego) – dodane nadpisania w `@media (max-width: 960px)`
+- Detektor zgłasza też rzeczy, których NIE ruszano (poza zakresem): `undersized-ui-text` (103), `side-tab` (lewa kreska przy h3, spisie treści, cytacie), `kicker-above-heading`, `overused-font`, `dark-glow`, `skipped-heading` (2)

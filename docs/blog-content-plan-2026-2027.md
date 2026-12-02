@@ -80,7 +80,9 @@ Priorytet = wolumen × szansa na ranking × dopasowanie do monetyzacji (Booking,
 
 Wolumeny dla wpisów 16, 20 i 24 są poniżej progu Senuto, ale pytania te pojawiają się w „people also ask” i domykają tematy, o które pytają czytelnicy planera dojazdu. Traktować jako wsparcie, nie jako priorytet ruchu.
 
-## 4. Kalendarz publikacji (2 wpisy w miesiącu)
+## 4. Kalendarz publikacji (2 wpisy w miesiącu) – ZASTĄPIONY
+
+**Od 2.12.2026 obowiązuje kalendarz tygodniowy: `docs/blog-kalendarz-2026-2027.md`** (52 wpisy, 10.12.2026 → 2.12.2027). Poniższa tabela zostaje tylko jako zapis pierwotnego planu.
 
 Kolejność dopasowana do sezonu wyszukiwań: rezerwacje na lato ruszają w styczniu i lutym, pytania o pogodę i plaże rosną od kwietnia, ruch „na miejscu” (prom, wycieczki, gdzie zjeść) szczytuje w lipcu i sierpniu.
 

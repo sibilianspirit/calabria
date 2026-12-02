@@ -90,7 +90,7 @@ Do tego dochodzi święto patrona – lokalny dzień wolny tylko w danym mieści
 
 **Żywe szopki.** Najbardziej znana odbywa się w Panettieri w górach prowincji Cosenza: 21. edycję zapowiedziano na dni od 25 grudnia 2026 r. do 6 stycznia 2027 r.
 
-**Sylwester.** Większe miasta organizują koncerty na placach – 31 grudnia 2025 r. w Reggio Calabria koncert odbył się na Piazza Indipendenza, a w Cosenzy w centrum miasta. Programy ogłasza się zwykle w grudniu.
+**Sylwester.** Większe miasta organizują koncerty na placach – 31 grudnia 2025 r. w Reggio Calabria grano na Piazza Indipendenza, a w Cosenzy w centrum miasta. Programy ogłasza się zwykle w grudniu.
 
 **Befana, 6 stycznia.** W noc z 5 na 6 stycznia dzieci dostają prezenty od Befany, a w miastach – między innymi w Reggio, Gerace, Tropei i Soverato – urządza się dla nich „wioski Befany”. To dzień wolny od pracy.
 
@@ -100,7 +100,7 @@ Do tego dochodzi święto patrona – lokalny dzień wolny tylko w danym mieści
 
 ## Wielki Tydzień i Wielkanoc (21–30 marca) {#wielki-tydzien}
 
-Pod względem obrzędów to najbogatszy tydzień roku. Każde miasteczko ma własny obrzęd, a daty wynikają wprost z kalendarza.
+Pod względem obrzędów to najbogatszy tydzień roku. Każde miasteczko ma własny zwyczaj, a daty wynikają wprost z kalendarza.
 
 <figure class="wp-block-table"><table><tbody>
 <tr><th>Data w 2027 r.</th><th>Wydarzenie</th><th>Gdzie</th></tr>
@@ -114,7 +114,7 @@ Pod względem obrzędów to najbogatszy tydzień roku. Każde miasteczko ma wła
 
 Kilka uwag do tabeli:
 
-- **Affruntata** to obrzęd, który najłatwiej zobaczyć z wybrzeża – odbywa się w wielu miejscowościach prowincji Vibo Valentia i Reggio Calabria. W Vibo Valentia figury spotykają się na Corso Vittorio Emanuele. Kulminacją jest chwila, gdy z Madonny zdejmuje się czarny welon.
+- **Affruntata** to obrzęd, który najłatwiej zobaczyć, mieszkając na wybrzeżu – odbywa się w wielu miejscowościach prowincji Vibo Valentia i Reggio Calabria. W Vibo Valentia figury spotykają się na Corso Vittorio Emanuele. Kulminacją jest chwila, gdy z Madonny zdejmuje się czarny welon.
 - **Vattienti** nie są widowiskiem dla każdego: uczestnicy naprawdę ranią sobie nogi. Źródła różnią się też co do dnia – najczęściej podają Wielką Sobotę, niektóre Wielki Piątek. Jeśli chcesz to zobaczyć, potwierdź termin na miejscu.
 - **Vallje** tańczy się we wtorek po Wielkanocy, nie w niedzielę.
 

@@ -62,7 +62,7 @@ There is also a caveat about method: the index counts crimes reported, not crime
 
 ## The ’Ndrangheta – what it is and whether it affects visitors {#ndrangheta}
 
-The ’Ndrangheta (pronounced “en-DRAN-geh-ta”) is the Calabrian mafia, and it is built on blood ties. Its basic unit is the *’ndrina*, a family clan that you join by birth or marriage. That kept the organisation watertight for decades: it has produced far fewer state witnesses than the Sicilian Cosa Nostra.
+The ’Ndrangheta (pronounced “n-DRAN-geh-ta”, with no clear vowel at the start) is the Calabrian mafia, and it is built on blood ties. Its basic unit is the *’ndrina*, a family clan that you join by birth or marriage. That kept the organisation watertight for decades: it has produced far fewer state witnesses than the Sicilian Cosa Nostra.
 
 Its money comes above all from wholesale cocaine trafficking on a European scale, together with extortion, public contracts and money laundering through legitimate businesses – in Calabria, in northern Italy and abroad. Italy's Anti-Mafia Investigation Directorate (DIA) documents its reach in its six-monthly reports.
 

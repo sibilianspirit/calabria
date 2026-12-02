@@ -67,7 +67,7 @@ Na samo muzeum wystarczy godzina. Ruiny kartuzji sprzed 1783 r. stoją na tereni
 
 ## Santa Maria del Bosco i staw św. Brunona {#santa-maria-del-bosco}
 
-Około dwóch kilometrów od kartuzji, w lesie jodłowym, jest miejsce pierwszej pustelni. Stoi tu kościół Santa Maria del Bosco – obecny pochodzi z XVII wieku i został odnowiony w latach 1903–1913. Obok jest niewielki staw z kamienną figurą św. Brunona klęczącego w wodzie. Tablica na brzegu wyjaśnia, że staw przypomina legendę o pokucie świętego, który miał się w ten sposób modlić; urządzono go w 1645 r. Z kartuzji prowadzi tu droga przez las – można podjechać samochodem albo przejść pieszo.
+W lesie jodłowym, około dwóch kilometrów od kartuzji, znajdowała się pierwsza pustelnia. Stoi tu kościół Santa Maria del Bosco – obecny pochodzi z XVII wieku i został odnowiony w latach 1903–1913. Obok jest niewielki staw z kamienną figurą św. Brunona klęczącego w wodzie. Tablica na brzegu wyjaśnia, że staw przypomina legendę o pokucie świętego, który miał się w ten sposób modlić; urządzono go w 1645 r. Z kartuzji prowadzi tu droga przez las – można podjechać samochodem albo przejść pieszo.
 
 Dwa razy w roku to miejsce się zapełnia. W poniedziałek po Zesłaniu Ducha Świętego (w 2027 r. będzie to 17 maja) popiersie-relikwiarz św. Brunona jest niesione w procesji z kartuzji do Santa Maria del Bosco, a następnego dnia wraca do klasztoru. 6 października miasteczko obchodzi święto patrona.
 
@@ -85,7 +85,7 @@ Druga mówi, że resztę życia spędził w klasztorze amerykański lotnik, któ
 
 Serra San Bruno leży w prowincji Vibo Valentia, na wysokości około 800 m n.p.m., i ma nieco ponad 6 tys. mieszkańców. Po 1783 r. część kamienia z ruin kartuzji trafiła do miasta: z tego budulca odbudowano kościół Wniebowzięcia (*Chiesa dell’Assunta*) w dzielnicy Terravecchia. Warto zajrzeć też do kościoła św. Błażeja (*San Biagio*) z granitową fasadą i do późnobarokowego kościoła Matki Bożej Bolesnej (*Addolorata*).
 
-Miasteczko słynęło z węglarzy (*carbonai*), którzy wypalali w lesie węgiel drzewny. Dziś zajmuje się tym już tylko kilka rodzin. Przetrwała obróbka kutego żelaza i miedzi, a jesienią okolica jest znana z borowików.
+Miasteczko słynęło z węglarzy (*carbonai*), którzy wypalali w lesie węgiel drzewny. Dziś zajmuje się tym już tylko kilka rodzin. Przetrwała obróbka kutego żelaza i miedzi, a okolica jest znana z jesiennych borowików.
 
 Wokół rozciąga się Regionalny Park Przyrody Serre, utworzony w 2004 r. (ponad 17 tys. ha). Lasy przy kartuzji – Bosco di Santa Maria i Bosco Archiforo – to stare drzewostany jodły białej, objęte ścisłą ochroną. W tym samym parku, ale po stronie jońskiej, leżą [wodospady Marmarico](/pl/kierunki/stilo/wodospady-marmarico/).
 

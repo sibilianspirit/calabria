@@ -48,8 +48,8 @@ Po co przestępcom rycerze? Historyk Enzo Ciconte, autor podstawowych prac o ’
 O początkach organizacji wiadomo głównie z akt sądowych i raportów urzędników. Nie pada w nich słowo „’ndrangheta”. Sędziowie i prefekci piszą o *picciotterii*, o „kamorystach”, czasem o „czcigodnym stowarzyszeniu” (*onorata società*).
 
 - **Lata 60. XIX w.** Enzo Ciconte najstarsze ślady znajduje w dokumentach z 1861 r., czyli z pierwszych miesięcy zjednoczonych Włoch. Według niego i Antonia Nicasa w 1869 r. dekretem królewskim rozwiązano radę miejską Reggio Calabria z powodu wpływów przestępczych.
-- **1887–1888.** Sąd ustala, że w więzieniach okręgu Palmi powstała „sekta kamorystów”, która po wyjściu członków na wolność rozeszła się po okolicznych miejscowościach. W 1888 r. w Nicastro (dziś część miasta Lamezia Terme) znaleziono pierwszy spisany kodeks organizacji.
-- **1890.** Proces 92 członków *picciotterii* z Iatrinoli i Radiceny (dziś obie miejscowości tworzą Taurianovę).
+- **1887–1888.** Dokumenty notują „kamorystów” w Nicastro (dziś część miasta Lamezia Terme); w 1888 r. znaleziono tam pierwszy spisany kodeks organizacji.
+- **1890.** Proces 92 członków *picciotterii* z Iatrinoli i Radiceny (dziś obie miejscowości tworzą Taurianovę). Sędziowie ustalają, że grupa powstała trzy lata wcześniej w miejscowych więzieniach jako „sekta kamorystów”, a po wyjściu członków na wolność rozeszła się po okolicy.
 - **1892.** Przed sądem w Palmi staje grupa 217 osób działająca w okolicach tego miasta oraz w Rosarno, Polistenie i Sinopoli.
 - **1899.** W Palmi staje przed sądem 317 oskarżonych, głównie z Cittanovy i z okolic dzisiejszej Taurianovy.
 
@@ -88,7 +88,7 @@ Dzisiejszy zasięg organizacji opisują półroczne raporty włoskiej Antymafijn
 <tr><th>Co mówi legenda</th><th>Co wiadomo ze źródeł</th></tr>
 <tr><td>Założyciel to hiszpański rycerz Mastrosso z bractwa Garduña</td><td>Garduña to najpewniej fikcja literacka z XIX w.; w archiwach Toledo nie ma po niej śladu</td></tr>
 <tr><td>Organizacja powstała w XV w.</td><td>Najstarsze dokumenty pochodzą z lat 60.–80. XIX w.</td></tr>
-<tr><td>Zasady spisano w więzieniu na Favignanie</td><td>Sąd w 1887 r. wskazał więzienia okręgu Palmi jako miejsce, w którym powstała „sekta kamorystów”</td></tr>
+<tr><td>Zasady spisano w więzieniu na Favignanie</td><td>Sąd w 1890 r. ustalił, że sądzona grupa powstała w 1887 r. w miejscowych więzieniach jako „sekta kamorystów”</td></tr>
 <tr><td>Nazwa jest prastara</td><td>Jako nazwa stowarzyszenia pojawia się w aktach z lat 1920–1921, w prasie ogólnokrajowej – w 1955 r.</td></tr>
 <tr><td>Trzy mafie to siostry z jednego pnia</td><td>W XIX w. członków kalabryjskich grup nazywano „kamorystami”, jak w Neapolu; własną nazwę organizacja przyjęła później</td></tr>
 </tbody></table></figure>

@@ -38,7 +38,7 @@ Nie było to pierwsze ostrzeżenie. W 1783 r. seria pięciu trzęsień w ciągu 
 
 Wielu z tych, którzy wydostali się z gruzów, uciekało na otwartą przestrzeń – czyli na nabrzeże. Morze najpierw się cofnęło. Od pięciu do dziesięciu minut po wstrząsie wróciło jako tsunami: co najmniej trzy fale uderzyły w oba brzegi cieśniny.
 
-Po stronie kalabryjskiej woda była najwyższa na południe od miasta. Według INGV koło Pellaro fala sięgnęła około 13 metrów, a na odcinku od Gallico Marina po Lazzaro – od 6 do 11 metrów. Fala zmiotła nadmorskie osady. Ilu ludzi zabiła sama fala, nie wiadomo: ówczesne raporty mówią o kilkuset ofiarach, późniejsze opracowania o około dwóch tysiącach.
+Po stronie kalabryjskiej woda była najwyższa na południe od miasta. Według INGV koło Pellaro fala sięgnęła około 13 metrów, a na odcinku od Gallico Marina po Lazzaro – od 6 do 11 metrów. Woda zmiotła nadmorskie osady. Ilu ludzi zabiła sama fala, nie wiadomo: ówczesne raporty mówią o kilkuset ofiarach, późniejsze opracowania o około dwóch tysiącach.
 
 ## Bilans: Reggio i wybrzeże {#bilans}
 

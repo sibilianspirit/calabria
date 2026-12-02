@@ -62,9 +62,9 @@ Jest też zastrzeżenie metodologiczne: ranking liczy przestępstwa zgłoszone, 
 
 ## ’Ndrangheta – czym jest i czy dotyczy turystów {#ndrangheta}
 
-’Ndrangheta (wymawiaj: „endrángeta”) to kalabryjska mafia zbudowana na więzach krwi. Jej podstawową komórką jest *’ndrina* – klan rodzinny, do którego wchodzi się przez urodzenie lub małżeństwo. Dlatego organizacja długo pozostawała szczelna: świadków koronnych było tu znacznie mniej niż w sycylijskiej Cosa Nostrze.
+’Ndrangheta (wymawiaj: „ndrángeta”, bez wyraźnego „e” na początku) to kalabryjska mafia zbudowana na więzach krwi. Jej podstawową komórką jest *’ndrina* – klan rodzinny, do którego wchodzi się przez urodzenie lub małżeństwo. Dlatego organizacja długo pozostawała szczelna: świadków koronnych było tu znacznie mniej niż w sycylijskiej Cosa Nostrze.
 
-Źródłem jej pieniędzy jest przede wszystkim hurtowy handel kokainą na skalę europejską, a także wymuszenia, zamówienia publiczne i pranie pieniędzy w legalnych firmach – w Kalabrii, na północy Włoch i za granicą. Włoska Dyrekcja Śledcza do spraw Mafii (DIA) opisuje jej wpływy w kolejnych raportach półrocznych.
+Źródłem jej pieniędzy jest przede wszystkim hurtowy handel kokainą na skalę europejską, a także wymuszenia, zamówienia publiczne i pranie pieniędzy w legalnych firmach – w Kalabrii, na północy Włoch i za granicą. Włoska Antymafijna Dyrekcja Śledcza (DIA) opisuje jej wpływy w kolejnych raportach półrocznych.
 
 Kilka faktów pomagających zachować proporcje:
 

@@ -48,8 +48,8 @@ Why would criminals need knights? The historian Enzo Ciconte, author of the stan
 What we know about the organisation's beginnings comes mainly from court files and officials' reports. The word “’ndrangheta” does not appear in them. Judges and prefects write about the *picciotteria*, about “camorristi”, sometimes about the “honoured society” (*onorata società*).
 
 - **The 1860s.** Enzo Ciconte finds the earliest traces in documents from 1861, the first months of unified Italy. According to him and Antonio Nicaso, in 1869 the city council of Reggio Calabria was dissolved by royal decree because of criminal influence.
-- **1887–1888.** A court establishes that a “sect of camorristi” had formed in the prisons of the Palmi district and spread to nearby towns once its members were released. In 1888 the first written code of the organisation was found in Nicastro (now part of Lamezia Terme).
-- **1890.** Trial of 92 members of the *picciotteria* from Iatrinoli and Radicena (the two towns now form Taurianova).
+- **1887–1888.** Documents record “camorristi” in Nicastro (now part of Lamezia Terme); in 1888 the first written code of the organisation was found there.
+- **1890.** Trial of 92 members of the *picciotteria* from Iatrinoli and Radicena (the two towns now form Taurianova). The judges establish that the group had formed three years earlier in the local prisons as a “sect of camorristi” and spread through the area once its members were released.
 - **1892.** A group of 217 people active around Palmi and in Rosarno, Polistena and Sinopoli stands trial in Palmi.
 - **1899.** 317 defendants appear in court in Palmi, mostly from Cittanova and the area of present-day Taurianova.
 
@@ -88,7 +88,7 @@ The organisation's present reach is described in the half-yearly reports of Ital
 <tr><th>What the legend says</th><th>What the sources show</th></tr>
 <tr><td>The founder was the Spanish knight Mastrosso of the Garduña brotherhood</td><td>The Garduña is most probably 19th-century fiction; there is no trace of it in the Toledo archives</td></tr>
 <tr><td>The organisation dates from the 15th century</td><td>The earliest documents date from the 1860s–1880s</td></tr>
-<tr><td>The rules were written in a prison on Favignana</td><td>In 1887 a court named the prisons of the Palmi district as the place where the “sect of camorristi” formed</td></tr>
+<tr><td>The rules were written in a prison on Favignana</td><td>In 1890 a court established that the group on trial had formed in 1887 in the local prisons as a “sect of camorristi”</td></tr>
 <tr><td>The name is ancient</td><td>As the name of an association it appears in court records of 1920–1921, and in the national press in 1955</td></tr>
 <tr><td>The three mafias are sisters from one trunk</td><td>In the 19th century members of the Calabrian groups were called “camorristi”, as in Naples; the organisation took its own name later</td></tr>
 </tbody></table></figure>
@@ -109,7 +109,7 @@ If you want your money to end up in the right hands, look in shops for olive oil
 <details><summary>When was the ’Ndrangheta founded?</summary><p>In the second half of the 19th century. Historians find the earliest traces in documents from the 1860s, and the first large trials were held before the court in Palmi between 1890 and 1899. The story of medieval origins is a legend.</p></details>
 <details><summary>Who were Osso, Mastrosso and Carcagnosso?</summary><p>Legendary figures: three Spanish knights said to have founded the Sicilian Cosa Nostra, the Calabrian ’Ndrangheta and the Neapolitan Camorra. Historians have found no evidence that they existed. The story serves the organisation as a founding myth and features in the initiation ritual for new members.</p></details>
 <details><summary>What does the word “’ndrangheta” mean?</summary><p>It is most often derived from the Greek <em>andragathía</em> – “manliness, valour” – a hypothesis put forward by the linguist Paolo Martino. Not everyone accepts it: writing for the Accademia della Crusca, Alberto Nocentini proposed an origin in a Sicilian word for entrails.</p></details>
-<details><summary>How do you pronounce “’Ndrangheta”?</summary><p>Roughly “n-DRAHN-geh-tah”: with no clear vowel at the start and the stress on the first “a”. The apostrophe marks a dropped vowel.</p></details>
+<details><summary>How do you pronounce “’Ndrangheta”?</summary><p>Roughly “n-DRAN-geh-ta”: with no clear vowel at the start and the stress on the first “a”. The apostrophe marks a dropped vowel.</p></details>
 <details><summary>Since when has the ’Ndrangheta been named in Italian law?</summary><p>Since 2010, when it was added by name to Article 416-bis of the Criminal Code, which deals with mafia-type associations. In 2016 the Court of Cassation recognised it as a single organisation with a governing body.</p></details>
 <details><summary>Can you visit places linked to the history of the ’Ndrangheta in Calabria?</summary><p>There are no such tours, and we do not recommend looking for them. The sanctuary of Polsi and Montalto in Aspromonte are visited as a pilgrimage site and a mountain walk, not as “mafia attractions”.</p></details>
 </div>

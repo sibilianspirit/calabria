@@ -497,3 +497,10 @@ Format jak we wpisach blogowych: `<figure class="boc-photo">` z `<figcaption>` i
 - **Nie przyjęte z agy**: „tartufo ma IGP” (nie ma go w eAmbrosia – ustalenie z 23.09), „w Lamezii Terme”, „do Mariny di Sibari”, „w Vibo Marinie” (nazwy dwuczłonowe nieodmienne), „Zatoka Sant’Eufemia” wielką literą (drugi człon w mianowniku → mała, jak „półwysep Hel”), dzielnica Sambiase i plaże dostępne tylko z wody (niezweryfikowane)
 - Niezweryfikowane, podane ostrożnie: lista wycieczek TUI na miejscu, dostępność oazy WWF Angitola dla zwiedzających, przewoźnik lotów TUI (godziny pasują do rejsów Ryanaira)
 - TODO bez zmian: publikator FB nie widzi wpisów .md; następne z planu – luty: #5 Lotnisko Lamezia, #13 Gdzie spać
+
+## Stan 2026-12-02 – publikator FB: wyczerpana pula, wpisy .md w puli
+- Od 28.11.2026 workflow `FB Daily Post` kończył się błędem: opublikował wszystkie 80 stron, a skrypt przy pustej puli zwracał exit 1 i co dzień zakładał nowe Issue (#1–#4, zamknięte)
+- Decyzja użytkownika (2.12.2026): **„tylko blog, potem stop”** – do puli wchodzą wpisy blogowe `.md`, drugiej rundy po starych stronach NIE uruchamiać bez polecenia
+- `scripts/fb_publish.py` (719a39b): skan `*.html` + `*.md`, pomija `draft: true` i przyszłą `date:` (`is_live`), z treści .md zdejmuje składnię Markdown (`strip_markdown`), `url_for` ucina rozszerzenie pliku (wcześniej wpisy .html dostawały adres `…/slug.html/` – działał dzięki przekierowaniu Cloudflare). Pusta pula = exit 0, jedno Issue (sprawdza, czy otwarte z etykietą `fb-publisher` już istnieje), w dry runie bez Issue. Testy: 17
+- Stan po poprawce: 88 kandydatów, 80 opublikowanych, 8 wpisów blogowych w kolejce (ok. 8 dni); każdy nowy wpis .md trafia do puli sam w dniu z `date:`
+- Dry run z dispatchem: `gh workflow run fb-daily-post.yml -f dry_run=true` (token sibilianspirit w `GH_TOKEN`)

@@ -351,7 +351,7 @@ body:not(.is-home) .site-main {
 .mega-col-heading {
   display: block;
   font-family: 'Montserrat', sans-serif;
-  font-size: 0.65rem;
+  font-size: 0.7rem;
   font-weight: 600;
   letter-spacing: 0.18em;
   text-transform: uppercase;
@@ -601,7 +601,7 @@ body:not(.is-home) .site-main {
 .editorial-tag {
   display: inline-block;
   font-family: 'Montserrat', sans-serif;
-  font-size: 0.62rem;
+  font-size: 0.7rem;
   font-weight: 700;
   letter-spacing: 0.15em;
   text-transform: uppercase;
@@ -709,7 +709,7 @@ body:not(.is-home) .site-main {
 }
 .blog-card-date {
   font-family: 'Montserrat', sans-serif;
-  font-size: 0.62rem;
+  font-size: 0.7rem;
   font-weight: 700;
   color: #7A6A4F;
   text-transform: uppercase;
@@ -778,7 +778,7 @@ body:not(.is-home) .site-main {
   min-width: 0;
 }
 .author-label {
-  font-size: 0.68rem;
+  font-size: 0.7rem;
   font-weight: 700;
   letter-spacing: 0.15em;
   text-transform: uppercase;
@@ -1632,7 +1632,7 @@ body:not(.is-home) .site-main {
 @media (max-width: 1120px) and (min-width: 961px) {
   .nav-item > a { font-size: 0.74rem; letter-spacing: 0.03em; padding: 1.2rem 0.4rem; }
   .nav-cta { margin-left: 0.2rem; }
-  .nav-cta a { padding: 0.4rem 0.5rem; font-size: 0.66rem; letter-spacing: 0.04em; }
+  .nav-cta a { padding: 0.4rem 0.5rem; font-size: 0.7rem; letter-spacing: 0.04em; }
   .lang-current { padding: 0.5rem 0.3rem; }
   .logo-img { height: 42px; }
 }
@@ -1839,7 +1839,7 @@ body:not(.is-home) .site-main {
 .boc-weather-days { list-style: none; padding: 0.6rem 0 0; margin: 0; display: grid; grid-template-columns: repeat(6, 1fr); gap: 0.2rem; border-top: 1px solid #E0D8CE; }
 .boc-weather-days li { display: flex; flex-direction: column; align-items: center; gap: 0.15rem; font-size: 0.72rem; line-height: 1.2; }
 .boc-weather-days .boc-wi { width: 22px; height: 22px; }
-.boc-weather-day { color: #6F665C; text-transform: uppercase; letter-spacing: 0.04em; font-size: 0.64rem; }
+.boc-weather-day { color: #6F665C; text-transform: uppercase; letter-spacing: 0.04em; font-size: 0.7rem; }
 .boc-weather-hi { font-weight: 700; color: #2A2520; }
 .boc-weather-lo { color: #6F665C; }
 .boc-wi { fill: none; stroke: #1B4D6E; stroke-width: 1.6; stroke-linecap: round; stroke-linejoin: round; }
@@ -1847,7 +1847,7 @@ body:not(.is-home) .site-main {
 .boc-wi-sun path, .boc-wi-partly path:nth-of-type(1) { stroke: #D9A62E; }
 .boc-wi-cloud path, .boc-wi-fog path:first-child, .boc-wi-rain path:first-child, .boc-wi-drizzle path:first-child, .boc-wi-snow path:first-child, .boc-wi-storm path:first-child, .boc-wi-partly path:nth-of-type(2) { fill: #fff; }
 .boc-wi-storm path:last-child { stroke: #D9A62E; stroke-width: 2; }
-.boc-weather-credit { font-size: 0.66rem; color: #6F665C; margin: 0.7rem 0 0; }
+.boc-weather-credit { font-size: 0.7rem; color: #6F665C; margin: 0.7rem 0 0; }
 .boc-weather-credit a { color: #6F665C; text-decoration: underline; }
 @media (max-width: 960px) {
   .boc-weather { grid-column: 1 / -1; }

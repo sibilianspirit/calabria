@@ -145,6 +145,7 @@ def test_is_live():
     assert not fp.is_live({"date": date(2026, 12, 3)}, today)
     assert not fp.is_live({"date": "2027-01-15"}, today)
     assert not fp.is_live({"date": date(2026, 1, 1), "draft": True}, today)
+    assert not fp.is_live({"date": date(2026, 1, 1), "fb": False}, today)
     assert fp.is_live({}, today)
 
 

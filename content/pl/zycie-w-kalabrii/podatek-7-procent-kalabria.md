@@ -3,6 +3,7 @@ title: "Podatek 7% dla zagranicznych emerytów we Włoszech – jak działa w Ka
 slug: podatek-7-procent-kalabria
 date: 2026-12-08
 draft: true
+fb: false
 translationKey: living-flat-tax
 image: /images/own/tropea-klif-arkady.webp
 description: "Zryczałtowany podatek 7% od dochodów zagranicznych dla emerytów, którzy przeniosą się na południe Włoch: kto może skorzystać, próg 30 000 mieszkańców od 7 kwietnia 2026 r. i które miejscowości Kalabrii go spełniają."
@@ -10,7 +11,7 @@ description: "Zryczałtowany podatek 7% od dochodów zagranicznych dla emerytów
 
 **Emeryt, który przeniesie rezydencję podatkową do niewielkiej miejscowości na południu Włoch, może przez maksymalnie dziesięć lat płacić 7% podatku od wszystkich dochodów zagranicznych. Od 7 kwietnia 2026 r. miejscowość może mieć do 30 000 mieszkańców zamiast 20 000, więc ulga objęła też większe miasteczka.** Poniżej opisujemy zasady tak, jak wynikają z ustawy i z wyjaśnień włoskiej administracji skarbowej, oraz to, co oznaczają w Kalabrii.
 
-<p class="boc-note"><strong>Informacja ogólna, nie porada prawna ani podatkowa.</strong> Przepisy się zmieniają, a ich skutki zależą od Twojej sytuacji i od umowy o unikaniu podwójnego opodatkowania między Włochami a państwem, które wypłaca emeryturę. Przed przeprowadzką sprawdź swoją sytuację u doradcy podatkowego. Stan na 8 grudnia 2026 r., według źródeł wymienionych na dole strony.</p>
+<p class="boc-note"><strong>Informacja ogólna, nie porada prawna ani podatkowa.</strong> Przepisy się zmieniają, a ich skutki zależą od Twojej sytuacji i od umowy o unikaniu podwójnego opodatkowania między Włochami a państwem, które wypłaca emeryturę. Przed przeprowadzką omów ją z doradcą podatkowym. Stan na 8 grudnia 2026 r., według źródeł wymienionych na dole strony.</p>
 
 <div class="boc-toc">
 <strong>Spis treści</strong>
@@ -31,7 +32,7 @@ description: "Zryczałtowany podatek 7% od dochodów zagranicznych dla emerytów
 
 Zasady określa art. 24-ter włoskiej ustawy o podatku dochodowym (TUIR). Przepis wprowadziła ustawa budżetowa na 2019 r. (ustawa 145/2018). Osoba, która dostaje emeryturę od zagranicznego płatnika i przeniesie rezydencję podatkową do uprawnionej miejscowości, może wybrać podatek zastępczy w wysokości 7% od dochodów każdego rodzaju uzyskanych za granicą. Chodzi więc o samą emeryturę, ale też o inne dochody zagraniczne, na przykład czynsz, dywidendy czy odsetki.
 
-Te 7% zastępuje włoski podatek dochodowy (IRPEF) od dochodów zagranicznych. Sposób opodatkowania dochodów uzyskanych we Włoszech się nie zmienia.
+Ten podatek zastępuje włoski podatek dochodowy (IRPEF) od dochodów zagranicznych. Sposób opodatkowania dochodów uzyskanych we Włoszech się nie zmienia.
 
 ## Kto może skorzystać {#kto-moze-skorzystac}
 
@@ -42,28 +43,28 @@ Ustawa stawia cztery warunki:
 - przenosisz się z państwa, z którym Włochy mają umowę o współpracy administracyjnej w sprawach podatkowych – według administracji skarbowej to w praktyce państwa europejskie oraz kraje, z którymi Włochy zawarły umowę o unikaniu podwójnego opodatkowania albo o wymianie informacji podatkowych,
 - przenosisz miejsce zamieszkania do miejscowości, która spełnia opisane niżej warunki położenia i liczby ludności.
 
-Przeprowadzka musi być faktyczna. Okólnik włoskiej administracji skarbowej z 2020 r. stwierdza wprost, że ulga wymaga rzeczywistego przeniesienia się do Włoch. Rezydencja podatkowa za dany rok wymaga co do zasady spełniania jej kryteriów przez większą część tego roku, więc termin przeprowadzki w ciągu roku ma znaczenie. Ustal go z doradcą, zanim wybierzesz datę.
+Przeprowadzka musi być faktyczna. Okólnik włoskiej administracji skarbowej z 2020 r. stwierdza wprost, że ulga wymaga rzeczywistego przeniesienia się do Włoch. Rezydentem podatkowym za dany rok jest co do zasady ten, kto spełnia kryteria rezydencji przez większą jego część, więc termin przeprowadzki ma znaczenie. Ustal go z doradcą, zanim wybierzesz datę.
 
 ## Gdzie: próg 30 000 mieszkańców {#gdzie}
 
-Miejscowość musi leżeć w jednym z ośmiu regionów: **na Sycylii, w Kalabrii, na Sardynii, w Kampanii, Bazylikacie, Abruzji, Molise albo Apulii**. Ulga obejmuje też gminy dotknięte trzęsieniami ziemi z 2009 i 2016 r. w środkowych Włoszech. W każdym przypadku gmina może mieć najwyżej 30 000 mieszkańców.
+Miejscowość musi leżeć w jednym z ośmiu regionów: **na Sycylii, w Kalabrii, na Sardynii, w Kampanii, Bazylikacie, Abruzji, Molise albo Apulii**. Ulga obejmuje też gminy dotknięte trzęsieniami ziemi z 2009 r. oraz z lat 2016–2017 w środkowych Włoszech. W każdym przypadku gmina może mieć najwyżej 30 000 mieszkańców.
 
-Do 6 kwietnia 2026 r. próg wynosił 20 000. Zmienił go art. 26 ustawy nr 34 z 11 marca 2026 r., czyli dorocznej ustawy o małych i średnich przedsiębiorstwach: słowa „20 000 mieszkańców” zastąpiono słowami „30 000 mieszkańców”. Ustawę ogłoszono w dzienniku urzędowym Gazzetta Ufficiale 23 marca 2026 r., a weszła w życie 7 kwietnia 2026 r. Tę datę podaje też strona włoskiej administracji skarbowej poświęcona uldze.
+Do 6 kwietnia 2026 r. próg wynosił 20 000. Zmienił go art. 26 ustawy nr 34 z 11 marca 2026 r., czyli dorocznej ustawy o małych i średnich przedsiębiorstwach: słowa „20 000 mieszkańców” zastąpiono słowami „30 000 mieszkańców”. Ustawę ogłoszono w dzienniku urzędowym Gazzetta Ufficiale 23 marca 2026 r., a zmiana weszła w życie 7 kwietnia 2026 r. Tę datę podaje też strona włoskiej administracji skarbowej poświęcona uldze.
 
-Dziennik „Il Sole 24 Ore” podał, że zmiana objęła kolejnych 81 gmin na południu kraju. W Kalabrii warunek spełnia każda gmina do 30 000 mieszkańców – od nadmorskich miejscowości takich jak Tropea po miasteczka na wzgórzach, jak Gerace. Duże miasta regionu, w tym Reggio Calabria, Catanzaro i Cosenza, przekraczają próg.
+Dziennik „Il Sole 24 Ore” podał, że zmiana objęła kolejnych 81 gmin na południu kraju. W Kalabrii warunek spełnia każda gmina licząca najwyżej 30 000 mieszkańców – od nadmorskich miejscowości takich jak Tropea po miasteczka na wzgórzach, jak Gerace. Duże miasta regionu, w tym Reggio Calabria, Catanzaro i Cosenza, przekraczają próg.
 
 ## Która liczba ludności się liczy {#ludnosc}
 
-Administracja skarbowa bierze liczbę mieszkańców publikowaną przez ISTAT, włoski urząd statystyczny, **według stanu na 1 stycznia roku poprzedzającego pierwszy rok obowiązywania ulgi**. Jeśli zostaniesz rezydentem podatkowym w 2027 r., decyduje stan na 1 stycznia 2026 r.
+Administracja skarbowa przyjmuje liczbę mieszkańców publikowaną przez ISTAT, włoski urząd statystyczny, **według stanu na 1 stycznia roku poprzedzającego pierwszy rok obowiązywania ulgi**. Jeśli zostaniesz rezydentem podatkowym w 2027 r., decyduje stan na 1 stycznia 2026 r.
 
-Ta liczba obowiązuje potem przez cały okres ulgi, o ile nie zmienisz gminy. Jeżeli miejscowość urośnie później ponad 30 000 mieszkańców, ulgi nie tracisz. Gdy przeprowadzisz się do innej uprawnionej gminy, jej ludność sprawdza się od nowa.
+Ta liczba obowiązuje potem przez cały okres ulgi, o ile nie zmienisz gminy. Jeżeli liczba mieszkańców przekroczy później 30 000, ulgi nie tracisz. Gdy przeprowadzisz się do innej uprawnionej gminy, jej ludność sprawdza się od nowa.
 
 ## Jak długo to trwa i jak się wybiera ulgę {#jak-to-dziala}
 
 Ulga obejmuje rok podatkowy, w którym zostajesz rezydentem, i dziewięć kolejnych lat – razem najwyżej dziesięć. Nie można jej przedłużyć.
 
 - **Wybór.** Ulgę wybierasz w zeznaniu podatkowym za rok, w którym przeniosłeś rezydencję. Wcześniejszego wniosku się nie składa.
-- **Zapłata.** Podatek 7% płaci się jednorazowo, w terminie dopłaty podatku dochodowego za dany rok.
+- **Zapłata.** Podatek 7% płaci się jednorazowo, w terminie zapłaty rocznego salda podatku dochodowego.
 - **Wyłączenie państw.** Możesz wyłączyć z ulgi dochody z jednego albo kilku państw. Są wtedy opodatkowane na zwykłych zasadach, z zaliczeniem podatku zapłaconego za granicą. Listę wyłączonych państw można później rozszerzyć, ale nie skrócić.
 - **Koniec ulgi.** Z ulgi można zrezygnować. Wygasa też, gdy przestajesz spełniać warunki albo nie zapłacisz podatku w całości i w terminie. Po rezygnacji albo utracie ulgi nie można wybrać jej ponownie.
 
@@ -79,18 +80,16 @@ Nie znaleźliśmy urzędowej interpretacji, która rozstrzygałaby, jak te przep
 
 ## Kalabria: miejscowości opisane w serwisie {#kalabria}
 
-W tabeli są miejscowości, które opisujemy w przewodnikach, z liczbą mieszkańców i informacją, czy mieszczą się w progu.
+W tabeli są miejscowości, które opisujemy w przewodnikach, z liczbą mieszkańców i informacją, czy mieszczą się w limicie 30 000.
 
 {{< flat-tax-towns >}}
 
-## Najczęstsze pytania {#faq}
-
 <div class="boc-faq-box">
-<h2 class="boc-section-title">Najczęstsze pytania</h2>
+<h2 id="faq" class="boc-section-title">Najczęstsze pytania</h2>
 <details><summary>Czy 7% dotyczy tylko emerytury?</summary><p>Nie. Ustawa mówi o dochodach każdego rodzaju uzyskanych za granicą, więc ulga obejmuje zagraniczną emeryturę i inne dochody zagraniczne, na przykład czynsz, dywidendy i odsetki.</p></details>
 <details><summary>Przez ile lat można płacić 7%?</summary><p>Przez rok, w którym zostajesz rezydentem podatkowym Włoch, i dziewięć kolejnych lat podatkowych – najwyżej dziesięć lat. Ulgi nie można przedłużyć.</p></details>
 <details><summary>Co się stanie, jeśli miejscowość przekroczy 30 000 mieszkańców?</summary><p>Według włoskiej administracji skarbowej liczba ludności ustalona na początku obowiązuje przez cały okres ulgi, pod warunkiem że nie przeprowadzisz się do innej gminy.</p></details>
-<details><summary>Czy mogę skorzystać, jeśli trzy lata temu mieszkałem we Włoszech?</summary><p>Nie. W pięciu latach podatkowych przed rokiem, od którego ulga ma działać, nie możesz być rezydentem podatkowym Włoch.</p></details>
+<details><summary>Czy mogę skorzystać, jeśli trzy lata temu mieszkałem we Włoszech?</summary><p>Nie, jeśli byłeś wtedy rezydentem podatkowym Włoch. W żadnym z pięciu lat podatkowych przed rokiem, od którego ulga ma działać, nie mogłeś nim być.</p></details>
 <details><summary>Czy przed przeprowadzką trzeba złożyć wniosek?</summary><p>Nie. Ulgę wybiera się w zeznaniu podatkowym za rok, w którym przenosisz rezydencję.</p></details>
 </div>
 

@@ -45,7 +45,7 @@ The move has to be real. The tax agency's 2020 circular states that the benefit 
 
 ## Where: the 30,000-resident limit {#where}
 
-The town must be in one of eight regions: **Sicily, Calabria, Sardinia, Campania, Basilicata, Abruzzo, Molise or Apulia**. Towns hit by the earthquakes of 2009 and 2016 in central Italy also qualify. In every case the town may have no more than 30,000 residents.
+The town must be in one of eight regions: **Sicily, Calabria, Sardinia, Campania, Basilicata, Abruzzo, Molise or Apulia**. Towns hit by the earthquakes of 2009 and of 2016–2017 in central Italy also qualify. In every case the town may have no more than 30,000 residents.
 
 Until 6 April 2026 the limit was 20,000. Article 26 of Law 34 of 11 March 2026, the annual law on small and medium-sized enterprises, replaced the words “20,000 residents” with “30,000 residents”. The law was published in the Gazzetta Ufficiale on 23 March 2026 and came into force on 7 April 2026. The tax agency's own page on the regime confirms the date.
 
@@ -78,14 +78,12 @@ The table shows the towns we describe in our guides, with their resident populat
 
 {{< flat-tax-towns >}}
 
-## Frequently asked questions {#faq}
-
 <div class="boc-faq-box">
-<h2 class="boc-section-title">Frequently asked questions</h2>
+<h2 id="faq" class="boc-section-title">Frequently asked questions</h2>
 <details><summary>Does the 7% apply only to the pension?</summary><p>No. The law refers to income of any category produced abroad, so the option covers the foreign pension and other foreign income such as rent, dividends and interest.</p></details>
 <details><summary>For how many years can I pay 7%?</summary><p>For the year in which you become tax resident in Italy and the nine tax years after it – ten years at most. The option cannot be renewed.</p></details>
 <details><summary>What happens if my town grows above 30,000 residents?</summary><p>According to the Italian tax agency, the population figure taken at the start counts for the whole period of the option, provided you do not move to another town.</p></details>
-<details><summary>Can I choose the regime if I lived in Italy three years ago?</summary><p>No. You must not have been tax resident in Italy in the five tax years before the option takes effect.</p></details>
+<details><summary>Can I choose the regime if I lived in Italy three years ago?</summary><p>Not if you were tax resident in Italy at the time. You must not have been tax resident there in any of the five tax years before the option takes effect.</p></details>
 <details><summary>Do I have to apply before I move?</summary><p>No. The option is exercised in the income tax return for the year in which you transfer your residence.</p></details>
 </div>
 

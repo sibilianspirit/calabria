@@ -103,8 +103,8 @@ def strip_markdown(text: str) -> str:
 
 
 def is_live(fm: dict, today: date | None = None) -> bool:
-    """Hugo nie buduje szkiców ani stron z przyszłą datą – takich nie wolno postować."""
-    if fm.get("draft"):
+    """Hugo nie buduje szkiców ani stron z przyszłą datą – takich nie wolno postować. `fb: false` we frontmatterze wyłącza stronę z puli."""
+    if fm.get("draft") or fm.get("fb") is False:
         return False
     d = fm.get("date")
     if isinstance(d, datetime):

@@ -44,7 +44,7 @@ Caronte & Tourist is the operator most visitors use. It guarantees a departure e
 
 ## With a car: prices {#by-car}
 
-Caronte & Tourist charges per vehicle. The fare for a car covers the driver and up to five passengers. The amounts below were valid from 1 to 31 October 2026.
+Caronte & Tourist charges per vehicle. The fare for a car covers up to five passengers travelling with it. The amounts below were valid from 1 to 31 October 2026.
 
 <div class="boc-table-wrap">
 <table>

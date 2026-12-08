@@ -44,7 +44,7 @@ Większość turystów płynie z Caronte & Tourist. Przewoźnik gwarantuje odjaz
 
 ## Samochodem: ceny {#samochodem}
 
-Caronte & Tourist liczy opłatę za pojazd. Bilet na samochód osobowy obejmuje kierowcę i do pięciu pasażerów. Kwoty poniżej obowiązywały od 1 do 31 października 2026 r.
+Caronte & Tourist liczy opłatę za pojazd. Bilet na samochód osobowy obejmuje do pięciu osób jadących tym autem. Kwoty poniżej obowiązywały od 1 do 31 października 2026 r.
 
 <div class="boc-table-wrap">
 <table>

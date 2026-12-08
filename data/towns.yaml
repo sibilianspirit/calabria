@@ -6,7 +6,7 @@ publish: false
 limit: 30000   # art. 24-ter TUIR po zmianie z L. 34/2026, w życie 7.04.2026
 source:
   name: "ISTAT – Popolazione residente al 1° gennaio"
-  url: "https://demo.istat.it/"
+  url: "https://esploradati.istat.it/databrowser/"
   label_en: "ISTAT provisional estimate for 1 January 2026"
   label_pl: "szacunek ISTAT na 1 stycznia 2026 r."
   applies_to_year: 2027   # liczy się stan na 1 stycznia roku poprzedzającego pierwszy rok ulgi (Agenzia delle Entrate)

@@ -26,7 +26,7 @@
 <tr><th>{{ if $pl }}Próg ulgi 7%{{ else }}Limit for the 7% regime{{ end }}</th><td>{{ $limit }} – {{ if $ok }}{{ if $pl }}gmina spełnia warunek{{ else }}the town is within it{{ end }}{{ else }}{{ if $pl }}gmina przekracza próg{{ else }}the town is above it{{ end }}{{ end }}</td></tr>
 <tr><th>{{ if $pl }}Położenie{{ else }}Area{{ end }}</th><td>{{ if $pl }}{{ $t.area_pl }}{{ else }}{{ $t.area_en }}{{ end }}</td></tr>
 {{- with $t.airport }}
-<tr><th>{{ if $pl }}Najbliższe lotnisko{{ else }}Nearest airport{{ end }}</th><td>{{ if $pl }}{{ .name_pl | default .name }}{{ else }}{{ .name }}{{ end }} ({{ .code }}){{ with .km }} – {{ . }} km{{ end }}{{ with .min }}, {{ if $pl }}ok. {{ . }} min samochodem{{ else }}about {{ . }} min by car{{ end }}{{ end }}</td></tr>
+<tr><th>{{ if $pl }}Najbliższe lotnisko (według czasu przejazdu){{ else }}Nearest airport by driving time{{ end }}</th><td>{{ if $pl }}{{ .name_pl | default .name }}{{ else }}{{ .name }}{{ end }} ({{ .code }}){{ with .km }} – {{ . }} km{{ end }}{{ with .min }}, {{ if $pl }}ok. {{ . }} min samochodem{{ else }}about {{ . }} min by car{{ end }}{{ end }}</td></tr>
 {{- end }}
 {{- with $t.hospital }}
 <tr><th>{{ if $pl }}Najbliższy szpital z izbą przyjęć (pronto soccorso){{ else }}Nearest hospital with an emergency department (pronto soccorso){{ end }}</th><td>{{ .name }}{{ with .town }}, {{ . }}{{ end }}{{ with .km }} – {{ . }} km{{ end }}{{ with .min }}, {{ if $pl }}ok. {{ . }} min samochodem{{ else }}about {{ . }} min by car{{ end }}{{ end }}</td></tr>

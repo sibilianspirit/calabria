@@ -65,17 +65,17 @@ Ulga obejmuje rok podatkowy, w którym zostajesz rezydentem, i dziewięć kolejn
 - **Wybór.** Ulgę wybierasz w zeznaniu podatkowym za rok, w którym przeniosłeś rezydencję. Wcześniejszego wniosku się nie składa.
 - **Zapłata.** Podatek 7% płaci się jednorazowo, w terminie dopłaty podatku dochodowego za dany rok.
 - **Wyłączenie państw.** Możesz wyłączyć z ulgi dochody z jednego albo kilku państw. Są wtedy opodatkowane na zwykłych zasadach, z zaliczeniem podatku zapłaconego za granicą. Listę wyłączonych państw można później rozszerzyć, ale nie skrócić.
-- **Koniec ulgi.** Z ulgi można zrezygnować. Wygasa też, gdy przestajesz spełniać warunki albo nie zapłacisz podatku w całości i w terminie.
+- **Koniec ulgi.** Z ulgi można zrezygnować. Wygasa też, gdy przestajesz spełniać warunki albo nie zapłacisz podatku w całości i w terminie. Po rezygnacji albo utracie ulgi nie można wybrać jej ponownie.
 
 ## Co jeszcze zmienia ten wybór {#co-jeszcze}
 
-W odniesieniu do państw objętych ulgą nie musisz wykazywać w zeznaniu majątku zagranicznego (część „RW”) i nie płacisz dwóch włoskich podatków od majątku za granicą: IVIE od nieruchomości oraz IVAFE od aktywów finansowych. Zwolnienie nie dotyczy państw, które sam wyłączyłeś.
+Dla państw objętych ulgą nie musisz wykazywać zagranicznych aktywów i inwestycji (*monitoraggio fiscale*) i nie płacisz dwóch włoskich podatków od majątku za granicą: IVIE od nieruchomości oraz IVAFE od aktywów finansowych. Zwolnienie nie dotyczy państw, które sam wyłączyłeś.
 
 ## Emerytura z Polski {#emerytura-z-polski}
 
 O tym, czy Włochy w ogóle mogą opodatkować Twoją emeryturę, rozstrzyga umowa o unikaniu podwójnego opodatkowania. Umowa między Polską a Włochami, podpisana w Rzymie 21 czerwca 1985 r., stanowi w art. 18, że emerytury i podobne świadczenia wypłacane z tytułu wcześniejszego zatrudnienia są opodatkowane tylko w państwie, w którym mieszka ich odbiorca. Wyjątek z art. 19 dotyczy emerytur za pracę na rzecz państwa lub władz lokalnych – te opodatkowuje co do zasady państwo, które je wypłaca.
 
-Nie znaleźliśmy urzędowej interpretacji, która rozstrzygałaby, jak te przepisy stosować do konkretnych świadczeń z ZUS w połączeniu z ulgą 7%. Tę kwestię trzeba ustalić z doradcą podatkowym, zanim zmienisz rezydencję.
+Nie znaleźliśmy urzędowej interpretacji, która rozstrzygałaby, jak te przepisy stosować do konkretnych świadczeń z ZUS w połączeniu z ulgą 7%. Ustal to z doradcą podatkowym, zanim zmienisz rezydencję.
 
 ## Kalabria: miejscowości opisane w serwisie {#kalabria}
 
@@ -102,9 +102,10 @@ W tabeli są miejscowości, które opisujemy w przewodnikach, z liczbą mieszka�
   <li><a href="https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:2026-03-11;34~art26" target="_blank" rel="noopener nofollow">Normattiva – ustawa nr 34 z 11 marca 2026 r., art. 26</a> <span class="boc-source-note">– podniesienie progu z 20 000 do 30 000; w życie 7 kwietnia 2026 r.</span></li>
   <li><a href="https://www.gazzettaufficiale.it/eli/id/2026/03/23/26G00050/sg" target="_blank" rel="noopener nofollow">Gazzetta Ufficiale nr 68 z 23 marca 2026 r.</a> <span class="boc-source-note">– ogłoszenie ustawy 34/2026</span></li>
   <li><a href="https://www.agenziaentrate.gov.it/portale/schede/agevolazioni/regime-opzionale-per-i-pensionati-esteri-che-cose-cittadini" target="_blank" rel="noopener nofollow">Agenzia delle Entrate – Regime opzionale per i pensionati esteri</a> <span class="boc-source-note">– regiony, zasada liczenia ludności; aktualizacja 8 maja 2026 r.</span></li>
+  <li><a href="https://www.agenziaentrate.gov.it/portale/schede/agevolazioni/regime-opzionale-per-i-pensionati-esteri/come-si-perfeziona-l-opzione-cittadini" target="_blank" rel="noopener nofollow">Agenzia delle Entrate – Come si perfeziona l’opzione</a> <span class="boc-source-note">– wybór ulgi w zeznaniu podatkowym</span></li>
   <li><a href="https://www.agenziaentrate.gov.it/portale/documents/20143/2570162/Circolare+n.+21E+del+17.07.2020.pdf/96191701-87ef-ce63-e163-a8a6e37e64ad" target="_blank" rel="noopener nofollow">Agenzia delle Entrate – Circolare 21/E z 17 lipca 2020 r.</a> <span class="boc-source-note">– kto może skorzystać, wybór ulgi, zapłata, wyłączenie państw, IVIE i IVAFE (PDF)</span></li>
   <li><a href="https://www.infor.pl/akt-prawny/DZU.1989.062.0000374,.html" target="_blank" rel="noopener nofollow">Umowa Polska–Włochy o unikaniu podwójnego opodatkowania (Dz.U. 1989 nr 62 poz. 374)</a> <span class="boc-source-note">– art. 18 i 19</span></li>
   <li><a href="https://en.ilsole24ore.com/art/pensioners-arriving-from-abroad-south-flat-tax-other-81-municipalities-AIV1Y92C" target="_blank" rel="noopener nofollow">Il Sole 24 Ore – Pensioners arriving from abroad</a> <span class="boc-source-note">– liczba gmin objętych zmianą</span></li>
-  <li><a href="https://demo.istat.it/" target="_blank" rel="noopener nofollow">ISTAT – Demo</a> <span class="boc-source-note">– ludność gmin</span></li>
+  <li><a href="https://esploradati.istat.it/databrowser/" target="_blank" rel="noopener nofollow">ISTAT – IstatData</a> <span class="boc-source-note">– ludność gmin według stanu na 1 stycznia (dane pobrane 8 grudnia 2026 r.)</span></li>
 </ul>
 </div>

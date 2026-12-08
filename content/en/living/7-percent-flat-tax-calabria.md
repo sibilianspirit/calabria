@@ -64,11 +64,11 @@ The option covers the tax year in which you become resident and the nine years t
 - **Opting in.** You choose the regime in the income tax return for the year in which you moved your residence. There is no application in advance.
 - **Paying.** The 7% is paid in a single instalment, by the deadline for the balance of income tax.
 - **Leaving countries out.** You may exclude income from one or more countries. That income is then taxed under the ordinary rules, with credit for tax paid abroad. The list of excluded countries can later be extended but not reduced.
-- **Ending it.** You can revoke the option. It also lapses if the conditions are no longer met or the tax is not paid in full and on time.
+- **Ending it.** You can revoke the option. It also lapses if the conditions are no longer met or the tax is not paid in full and on time. After a revocation or a lapse you cannot opt in again.
 
 ## What else the option changes {#what-else}
 
-For the countries covered by the option you are exempt from reporting foreign assets in the tax return (the “RW” section) and from the two Italian taxes on assets held abroad: IVIE on property and IVAFE on financial assets. The exemption does not apply to countries you have chosen to leave out.
+For the countries covered by the option you are exempt from the obligation to report foreign assets and investments (*monitoraggio fiscale*) and from the two Italian taxes on assets held abroad: IVIE on property and IVAFE on financial assets. The exemption does not apply to countries you have chosen to leave out.
 
 Whether Italy may tax your pension at all is decided by the tax treaty with the paying country. Many treaties give the right to tax private pensions to the country of residence and government-service pensions to the paying country. If your pension stays taxable only in the country that pays it, the 7% regime does not change that.
 
@@ -97,8 +97,9 @@ The table shows the towns we describe in our guides, with their resident populat
   <li><a href="https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:2026-03-11;34~art26" target="_blank" rel="noopener nofollow">Normattiva – Law 34 of 11 March 2026, Article 26</a> <span class="boc-source-note">– limit raised from 20,000 to 30,000; in force from 7 April 2026</span></li>
   <li><a href="https://www.gazzettaufficiale.it/eli/id/2026/03/23/26G00050/sg" target="_blank" rel="noopener nofollow">Gazzetta Ufficiale no. 68 of 23 March 2026</a> <span class="boc-source-note">– publication of Law 34/2026</span></li>
   <li><a href="https://www.agenziaentrate.gov.it/portale/schede/agevolazioni/regime-opzionale-per-i-pensionati-esteri-che-cose-cittadini" target="_blank" rel="noopener nofollow">Agenzia delle Entrate – Regime opzionale per i pensionati esteri</a> <span class="boc-source-note">– regions, population rule, page updated 8 May 2026</span></li>
+  <li><a href="https://www.agenziaentrate.gov.it/portale/schede/agevolazioni/regime-opzionale-per-i-pensionati-esteri/come-si-perfeziona-l-opzione-cittadini" target="_blank" rel="noopener nofollow">Agenzia delle Entrate – Come si perfeziona l’opzione</a> <span class="boc-source-note">– opting in through the tax return</span></li>
   <li><a href="https://www.agenziaentrate.gov.it/portale/documents/20143/2570162/Circolare+n.+21E+del+17.07.2020.pdf/96191701-87ef-ce63-e163-a8a6e37e64ad" target="_blank" rel="noopener nofollow">Agenzia delle Entrate – Circolare 21/E of 17 July 2020</a> <span class="boc-source-note">– who qualifies, opting in, payment, excluded countries, IVIE and IVAFE (PDF)</span></li>
   <li><a href="https://en.ilsole24ore.com/art/pensioners-arriving-from-abroad-south-flat-tax-other-81-municipalities-AIV1Y92C" target="_blank" rel="noopener nofollow">Il Sole 24 Ore – Pensioners arriving from abroad</a> <span class="boc-source-note">– number of towns added</span></li>
-  <li><a href="https://demo.istat.it/" target="_blank" rel="noopener nofollow">ISTAT – Demo</a> <span class="boc-source-note">– resident population of municipalities</span></li>
+  <li><a href="https://esploradati.istat.it/databrowser/" target="_blank" rel="noopener nofollow">ISTAT – IstatData</a> <span class="boc-source-note">– resident population of municipalities at 1 January (data retrieved 8 December 2026)</span></li>
 </ul>
 </div>

@@ -9,7 +9,7 @@ description: "How to get from Lamezia Terme airport (SUF) to Tropea: the airport
 
 **Tropea is about 55 km from Lamezia Terme airport (SUF). By car the drive takes about an hour. By public transport you take the airport bus to Lamezia Terme Centrale station and a regional train from there, about 1 hour 10 to 1 hour 20 minutes in total.** The airport has no railway station of its own.
 
-<p class="boc-note">Times and prices were checked on 8 December 2026 against the sources at the bottom of the page. Train timetables change in mid-December and again in June, so check your connection for the day you travel.</p>
+<p class="boc-note">The airport bus price was checked on 8 December 2026 and train journey times in September 2026; the sources are at the bottom of the page. Train timetables change in mid-December and again in June, so check your connection for the day you travel.</p>
 
 <div class="boc-toc">
 <strong>Contents</strong>

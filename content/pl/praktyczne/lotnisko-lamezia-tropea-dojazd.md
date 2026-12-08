@@ -9,7 +9,7 @@ description: "Jak dojechać z lotniska Lamezia Terme (SUF) do Tropei: autobus lo
 
 **Z lotniska Lamezia Terme (SUF) do Tropei jest około 55 km. Samochodem jedzie się mniej więcej godzinę. Komunikacją publiczną dojedziesz autobusem lotniskowym do stacji Lamezia Terme Centrale, a stamtąd pociągiem regionalnym – łącznie około 1 godz. 10 min – 1 godz. 20 min.** Lotnisko nie ma własnej stacji kolejowej.
 
-<p class="boc-note">Czasy i ceny sprawdziliśmy 8 grudnia 2026 r. w źródłach wymienionych na dole strony. Rozkład pociągów zmienia się w połowie grudnia i ponownie w czerwcu – sprawdź połączenie na dzień podróży.</p>
+<p class="boc-note">Cenę autobusu lotniskowego sprawdziliśmy 8 grudnia 2026 r., a czasy przejazdu pociągiem we wrześniu 2026 r.; źródła są na dole strony. Rozkład pociągów zmienia się w połowie grudnia i ponownie w czerwcu – sprawdź połączenie na dzień podróży.</p>
 
 <div class="boc-toc">
 <strong>Spis treści</strong>
@@ -40,7 +40,7 @@ description: "Jak dojechać z lotniska Lamezia Terme (SUF) do Tropei: autobus lo
 
 Terminal ze stacją Lamezia Terme Centrale łączy autobus Lamezia Airlink. Obsługuje go spółka Lamezia Multiservizi, a przystanek jest przy Viale Rodolfo Imbrogno, 50 metrów od wyjścia z hali przylotów.
 
-Autobus kupujesz razem z pociągiem: w kanałach sprzedaży Trenitalii jako początek podróży wybierz lotnisko, a jako cel Tropeę. Autobus podnosi cenę biletu kolejowego o 1,80 €.
+Bilet na autobus kupujesz razem z biletem kolejowym: kupując w Trenitalii, jako początek podróży wybierz lotnisko, a jako cel Tropeę. Autobus podnosi cenę biletu kolejowego o 1,80 €.
 
 Z Lamezia Terme Centrale pociąg regionalny jedzie do Tropei 50–57 minut. Tropea leży na nadmorskiej odnodze głównej linii. Frecciarossa i dzienne Intercity jadą trasą w głębi lądu przez stację Vibo Valentia-Pizzo i w Tropei się nie zatrzymują – szukaj pociągu Regionale.
 

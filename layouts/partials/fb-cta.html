@@ -1,6 +1,6 @@
 {{/* Ramka „Skomentuj na Facebooku” + udostępnij – pod treścią, nad author-boxem. Pomijana na stronach informacyjnych. */}}
 {{ $fb := .Site.Params.facebook }}
-{{ $skip := slice "o-nas" "kontakt" "wspolpraca" "about" "contact" "partnership" }}
+{{ $skip := slice "o-nas" "kontakt" "wspolpraca" "linki-afiliacyjne" "about" "contact" "partnership" "affiliate-disclosure" }}
 {{ if and $fb .Section (not (in $skip .Section)) (in (slice "page" "section") .Kind) }}
 {{ $pl := eq .Lang "pl" }}
 <aside class="boc-fb-cta">

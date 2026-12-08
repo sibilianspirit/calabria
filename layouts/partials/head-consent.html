@@ -1,0 +1,15 @@
+{{- /* Miejsce na platformę zgód (CMP) i skrypt AdSense. Przy params.ads.enabled = false nie renderuje nic.
+
+       TODO(CMP): dla ruchu z EOG, Wielkiej Brytanii i Szwajcarii Google wymaga CMP z certyfikatem Google,
+       zintegrowanej z TCF i Consent Mode v2. Wybór narzędzia należy do właściciela serwisu.
+       Kolejność w <head> po wyborze:
+         1. domyślny stan zgód (gtag('consent', 'default', {… 'denied' …})) – PRZED jakimkolwiek skryptem Google,
+         2. skrypt wybranej CMP,
+         3. dopiero potem skrypt AdSense poniżej.
+       Do czasu wpięcia CMP nie włączać params.ads.enabled na produkcji. */ -}}
+{{- $ads := site.Params.ads | default dict -}}
+{{- $pub := $ads.publisherId | default "" -}}
+{{- if and $ads.enabled $pub (not (hasPrefix (upper $pub) "TODO")) }}
+  {{/* TODO(CMP): tu wkleić domyślny stan zgód i skrypt CMP */}}
+  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-{{ $pub }}" crossorigin="anonymous"></script>
+{{- end -}}

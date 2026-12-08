@@ -1,0 +1,4 @@
+# bestofcalabria.com – ads.txt
+# Serwis nie sprzedaje jeszcze powierzchni reklamowej (brak autoryzowanych sprzedawców).
+# Po akceptacji konta AdSense odkomentuj wiersz poniżej i wpisz swój identyfikator wydawcy w miejsce TODO_PUB_ID:
+# google.com, pub-TODO_PUB_ID, DIRECT, f08c47fec0942fa0

@@ -38,7 +38,7 @@ import requests
 BASE_URL = "https://bestofcalabria.com"
 CONTENT_DIR = Path("content/pl")
 TRACKING_FILE = Path(".fb-published.json")
-UTILITY_DIRS = {"kontakt", "o-nas", "wspolpraca"}
+UTILITY_DIRS = {"kontakt", "o-nas", "wspolpraca", "linki-afiliacyjne"}
 MIN_BODY_CHARS = 1500
 FB_API_VERSION = "v21.0"
 OPENROUTER_URL = "https://openrouter.ai/api/v1/chat/completions"

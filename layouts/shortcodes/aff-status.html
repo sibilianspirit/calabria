@@ -1,0 +1,24 @@
+{{- /* Stan faktyczny do strony „Linki afiliacyjne”: lista czynnych partnerów i informacja o reklamach.
+       Czytane z hugo.toml, więc strona nie rozjedzie się z konfiguracją. */ -}}
+{{- $pl := eq .Page.Lang "pl" -}}
+{{- $names := slice -}}
+{{- range $key, $cfg := (site.Params.affiliates | default dict) -}}
+  {{- $id := $cfg.id | default "" -}}
+  {{- if and $id (not (hasPrefix (upper $id) "TODO")) -}}
+    {{- $names = $names | append ($cfg.name | default $key) -}}
+  {{- end -}}
+{{- end -}}
+{{- $ads := and site.Params.ads site.Params.ads.enabled -}}
+<p>
+{{- if $names -}}
+  {{- if $pl }}Programy partnerskie, w których obecnie uczestniczymy: {{ else }}Affiliate programmes we currently take part in: {{ end -}}
+  <strong>{{ delimit (sort $names) ", " }}</strong>.
+{{- else -}}
+  {{- if $pl }}Obecnie nie uczestniczymy w żadnym programie partnerskim – w serwisie nie ma linków afiliacyjnych.{{ else }}We do not currently take part in any affiliate programme – there are no affiliate links on the site.{{ end -}}
+{{- end }}
+{{ if $ads -}}
+  {{- if $pl }}Na stronach wyświetlamy reklamy Google AdSense.{{ else }}We show Google AdSense adverts on our pages.{{ end -}}
+{{- else -}}
+  {{- if $pl }}Nie wyświetlamy też reklam.{{ else }}We do not show adverts either.{{ end -}}
+{{- end -}}
+</p>

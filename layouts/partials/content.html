@@ -1,9 +1,14 @@
-{{- /* Treść strony z uzupełnionymi znacznikami obrazów (img):
-       – width/height z pliku (rezerwacja miejsca, brak przesunięć układu – CLS),
-       – loading="lazy" na wszystkich obrazach poza pierwszym.
-       Obrazy leżą w static/ i są wpisane w treści surowym HTML-em, więc poprawiamy je przy renderze,
-       bez zmian w plikach content/. */ -}}
+{{- /* Treść strony po obróbce przy renderze (pliki content/ zostają bez zmian):
+       1. obrazy (img): width/height z pliku – rezerwacja miejsca, brak przesunięć układu (CLS);
+          loading="lazy" na wszystkich obrazach poza pierwszym;
+       2. notka o linkach afiliacyjnych nad treścią – tylko gdy shortcode aff wyrenderował
+          na tej stronie link z prawdziwym identyfikatorem partnera;
+       3. sloty reklamowe – tylko przy params.ads.enabled = true: po 2. akapicie wstępu
+          (albo przed pierwszą sekcją), przed środkową sekcją i przed ramką źródeł. Nigdy nad H1
+          (H1 jest w hero, poza treścią). Wyłączenie na jednej stronie: `ads: false` we frontmatterze. */ -}}
 {{- $content := .Content -}}
+
+{{- /* 1. Obrazy */ -}}
 {{- $i := 0 -}}
 {{- range (findRE `<img\b[^>]*>` $content | uniq) -}}
   {{- $tag := . -}}
@@ -21,5 +26,48 @@
   {{- end -}}
   {{- if ne $new $tag -}}{{- $content = replace $content $tag $new -}}{{- end -}}
   {{- $i = add $i 1 -}}
+{{- end -}}
+
+{{- /* 3. Sloty reklamowe (przed notką, żeby notka nie liczyła się jako akapit wstępu) */ -}}
+{{- $ads := site.Params.ads | default dict -}}
+{{- $noAds := slice "about" "contact" "partnership" "affiliate-disclosure" "o-nas" "kontakt" "wspolpraca" "linki-afiliacyjne" -}}
+{{- if and $ads.enabled (ne .Params.ads false) (not (in $noAds .Section)) -}}
+  {{- /* Znacznik przed każdym nagłówkiem sekcji; nagłówki ramek (class="boc-…") pomijamy. */ -}}
+  {{- $mark := "<!--boc-h2-->" -}}
+  {{- $c := replace $content "<h2" (print $mark "<h2") -}}
+  {{- $c = replace $c (print $mark `<h2 class="boc-`) `<h2 class="boc-` -}}
+  {{- $parts := split $c $mark -}}
+  {{- $n := sub (len $parts) 1 -}}
+  {{- if ge $n 2 -}}
+    {{- $top := partial "ad-slot.html" (dict "page" . "slot" "top") -}}
+    {{- $middle := partial "ad-slot.html" (dict "page" . "slot" "middle") -}}
+    {{- $bottom := partial "ad-slot.html" (dict "page" . "slot" "bottom") -}}
+    {{- $intro := index $parts 0 -}}
+    {{- $beforeToc := index (split $intro "boc-toc") 0 -}}
+    {{- $topDone := false -}}
+    {{- if ge (strings.Count "</p>" $beforeToc) 2 -}}
+      {{- $intro = replaceRE `(?s)^((?:.*?</p>){2})` (print "${1}" $top) $intro 1 -}}
+      {{- $topDone = true -}}
+    {{- end -}}
+    {{- $k := add (div $n 2) 1 -}}
+    {{- $out := $intro -}}
+    {{- range $idx, $part := $parts -}}
+      {{- if gt $idx 0 -}}
+        {{- if and (eq $idx 1) (not $topDone) -}}{{- $out = print $out $top -}}{{- end -}}
+        {{- if and (ge $n 4) (eq $idx $k) -}}{{- $out = print $out $middle -}}{{- end -}}
+        {{- $out = print $out $part -}}
+      {{- end -}}
+    {{- end -}}
+    {{- $content = replace $out `<div class="boc-sources-box"` (print $bottom `<div class="boc-sources-box"`) 1 -}}
+  {{- end -}}
+{{- end -}}
+
+{{- /* 2. Notka o linkach afiliacyjnych */ -}}
+{{- if .Store.Get "affActive" -}}
+  {{- $note := `<p class="boc-aff-note">This page contains affiliate links: if you book through them, we may earn a commission at no extra cost to you. <a href="/affiliate-disclosure/">How it works</a></p>` -}}
+  {{- if eq .Lang "pl" -}}
+    {{- $note = `<p class="boc-aff-note">Na tej stronie są linki afiliacyjne: jeśli zarezerwujesz przez nie, możemy dostać prowizję – Ty płacisz tyle samo. <a href="/pl/linki-afiliacyjne/">Jak to działa</a></p>` -}}
+  {{- end -}}
+  {{- $content = print $note $content -}}
 {{- end -}}
 {{- $content | safeHTML -}}

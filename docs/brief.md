@@ -33,6 +33,14 @@ Pracuj fazami w podanej kolejności. Po każdej fazie: `hugo --gc --minify` bez 
 ### Postęp
 
 - **Faza 0 – zrobiona 8.12.2026.** `functions/_middleware.js`: 301 z `calabria.pages.dev` (z zachowaniem ścieżki i parametrów), wdrożenia podglądowe `*.calabria.pages.dev` zostają z `noindex`. Partial `hreflang.html` (tylko strony z tłumaczeniem; `x-default` → EN) + `xhtml:link` w sitemapie. Schema: kierunki → `TouristDestination`, natura i kultura → `TouristAttraction`, praktyczne → `Article`, strony główne sekcji bez znacznika miejsca. Obrazy: partial `content.html` dopisuje przy renderze `width`/`height` (z pliku) i `loading="lazy"` poza pierwszym obrazem – bez zmian w `content/`.
+- **Faza 1 – zrobiona 8.12.2026.**
+  - Shortcode `{{</* aff partner="…" url="…" text="…" */>}}` (`layouts/shortcodes/aff.html`), partnerzy w `[params.affiliates]` w `hugo.toml` (discovercars, booking, getyourguide – wszystkie z `TODO_PARTNER_ID`). **Przy placeholderze link jest zwykłym linkiem zewnętrznym** (`rel="nofollow noopener"`, bez notki) – po wpisaniu prawdziwego identyfikatora sam dostaje parametr partnera, `rel="sponsored nofollow noopener"`, a strona notkę `.boc-aff-note` nad treścią. Nazwy parametrów (`a_aid`, `aid`, `partner_id`) do potwierdzenia w panelach partnerów; dla sieci afiliacyjnych jest pole `deeplink`.
+  - Pierwsze użycie: trzy linki DiscoverCars na stronach wynajmu samochodu (PL+EN).
+  - Strona `/affiliate-disclosure/` i `/pl/linki-afiliacyjne/` + link w stopce; stan faktyczny (lista czynnych partnerów, reklamy tak/nie) generuje shortcode `aff-status` z `hugo.toml`, więc strona jest prawdziwa i dziś, i po włączeniu. Na „O nas” i „Współpraca” po jednym zdaniu z odesłaniem – deklaracja niezależności zostaje.
+  - AdSense wyłączony (`params.ads.enabled = false`): `static/ads.txt` (sam komentarz z `TODO_PUB_ID`), partial `ad-slot.html`, wstawianie slotów w `content.html` (po 2. akapicie wstępu albo przed pierwszą sekcją, przed środkową sekcją przy ≥ 4 sekcjach, przed ramką źródeł), rezerwacja wysokości w CSS `.boc-ad` (v=49), wyłączenie na stronie: `ads: false`. Miejsce na CMP: `layouts/partials/head-consent.html` (`TODO(CMP)`).
+  - Test lokalny stanu „włączone”: `$env:HUGO_PARAMS_ADS_ENABLED='true'; $env:HUGO_PARAMS_AFFILIATES_DISCOVERCARS_ID='test123'; hugo --destination fact-checker/tmp_brief_on` – 152 strony z 3 slotami, 0 slotów wewnątrz ramek.
+  - Publikator FB i ramka „Skomentuj na Facebooku” pomijają stronę o linkach afiliacyjnych.
+- **Do zrobienia przed włączeniem reklam (poza briefem):** polityka prywatności / cookies (wymóg AdSense), wybór CMP.
 - **Odstępstwo od briefu (do decyzji):** bez `srcset` i bez Hugo image processing. Wymagałoby to przeniesienia ok. 300 plików do `assets/` i przepisania ok. 825 znaczników; `resources/_gen` nie jest w repo, więc Cloudflare generowałby warianty przy każdym buildzie. Obrazy są już w WebP, maks. 1600 px.
 
 ## Faza 0 – Techniczne SEO (najpierw, przed nowymi treściami)

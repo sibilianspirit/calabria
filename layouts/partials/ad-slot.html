@@ -1,0 +1,16 @@
+{{- /* Slot reklamowy AdSense. Wywołanie: partial "ad-slot.html" (dict "page" . "slot" "top|middle|bottom").
+       Renderuje się tylko przy params.ads.enabled = true. Wysokość jest zarezerwowana w CSS (.boc-ad),
+       więc doładowanie reklamy nie przesuwa treści (CLS). Bez prawdziwego publisherId zostaje sama rezerwacja. */ -}}
+{{- $ads := site.Params.ads | default dict -}}
+{{- if $ads.enabled -}}
+{{- $pub := $ads.publisherId | default "" -}}
+{{- $slotId := index ($ads.slots | default dict) .slot | default "" -}}
+{{- $live := and $pub $slotId (not (hasPrefix (upper $pub) "TODO")) (not (hasPrefix (upper $slotId) "TODO")) -}}
+<div class="boc-ad boc-ad-{{ .slot }}">
+  <span class="boc-ad-label">{{ if eq .page.Lang "pl" }}Reklama{{ else }}Advertisement{{ end }}</span>
+  {{- if $live }}
+  <ins class="adsbygoogle" style="display:block" data-ad-client="ca-{{ $pub }}" data-ad-slot="{{ $slotId }}" data-ad-format="auto" data-full-width-responsive="true"></ins>
+  <script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+  {{- end }}
+</div>
+{{- end -}}

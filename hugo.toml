@@ -33,3 +33,36 @@ enableGitInfo = true
 [params]
   facebook = "https://www.facebook.com/poznajkalabrie/"
   description = "Discover the best of Calabria – stunning beaches, ancient towns, and authentic Italian cuisine in southern Italy's hidden gem."
+
+  # ── Reklamy (AdSense) ────────────────────────────────────────────────
+  # Wyłączone. Przed włączeniem: (1) wybrać i wpiąć platformę zgód – CMP z certyfikatem Google
+  # (Consent Mode v2, wymagane dla ruchu z EOG) w layouts/partials/head-consent.html,
+  # (2) wpisać publisherId (pub-…) i identyfikatory slotów, (3) uzupełnić static/ads.txt.
+  [params.ads]
+    enabled = false
+    publisherId = "TODO_PUB_ID"
+    [params.ads.slots]
+      top = "TODO_SLOT_ID"
+      middle = "TODO_SLOT_ID"
+      bottom = "TODO_SLOT_ID"
+
+  # ── Partnerzy afiliacyjni (shortcode aff) ────────────────────────────
+  # id = TODO_… → link renderuje się jako zwykły link zewnętrzny, bez „sponsored” i bez notki.
+  # Po wpisaniu prawdziwego id: rel="sponsored nofollow noopener" + notka o linkach afiliacyjnych
+  # na stronie + partner na liście na stronie „Linki afiliacyjne”.
+  # param = nazwa parametru z identyfikatorem w adresie – POTWIERDZIĆ w panelu partnera.
+  # Gdy partner działa przez sieć (Awin, CJ, Travelpayouts), zamiast param podać
+  # deeplink = "https://…{id}…{url}" ({url} zostanie zakodowany).
+  [params.affiliates]
+    [params.affiliates.discovercars]
+      name = "DiscoverCars"
+      id = "TODO_PARTNER_ID"
+      param = "a_aid"
+    [params.affiliates.booking]
+      name = "Booking.com"
+      id = "TODO_PARTNER_ID"
+      param = "aid"
+    [params.affiliates.getyourguide]
+      name = "GetYourGuide"
+      id = "TODO_PARTNER_ID"
+      param = "partner_id"

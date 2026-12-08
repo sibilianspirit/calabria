@@ -33,7 +33,8 @@
   {{- end }}
   <meta name="google-site-verification" content="c2RDmRK6ok8KM46aO7ftlzPvl2RN5ZyyJ9UvK_fVh5w" />
   <link rel="icon" href="/favicon.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="/css/style.css?v=48">
+  {{- partial "head-consent.html" . }}
+  <link rel="stylesheet" href="/css/style.css?v=49">
   {{ partial "schema-website.html" . }}
   {{ partial "schema-organization.html" . }}
 </head>
@@ -309,6 +310,7 @@
             <a href="/about/">About</a>
             <a href="/contact/">Contact</a>
             <a href="/partnership/">Partnership</a>
+            <a href="/affiliate-disclosure/">Affiliate links</a>
           </div>
           {{ else }}
           <div class="footer-col">
@@ -329,6 +331,7 @@
             <a href="/pl/o-nas/">O nas</a>
             <a href="/pl/kontakt/">Kontakt</a>
             <a href="/pl/wspolpraca/">Współpraca</a>
+            <a href="/pl/linki-afiliacyjne/">Linki afiliacyjne</a>
           </div>
           {{ end }}
         </div>

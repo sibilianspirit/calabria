@@ -1,0 +1,14 @@
+  <url>
+    <loc>{{ .Permalink }}</loc>
+    {{- if .IsTranslated }}
+    {{- range .AllTranslations }}
+    <xhtml:link rel="alternate" hreflang="{{ .Lang }}" href="{{ .Permalink }}"/>
+    {{- end }}
+    {{- range .AllTranslations }}{{ if eq .Lang "en" }}
+    <xhtml:link rel="alternate" hreflang="x-default" href="{{ .Permalink }}"/>
+    {{- end }}{{ end }}
+    {{- end }}
+    {{ if not .Lastmod.IsZero }}<lastmod>{{ .Lastmod.UTC.Format "2006-01-02T15:04:05+00:00" }}</lastmod>{{ end }}
+    <changefreq>weekly</changefreq>
+    <priority>{{ if .IsHome }}1.0{{ else if .IsSection }}0.8{{ else }}0.5{{ end }}</priority>
+  </url>

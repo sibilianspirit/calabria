@@ -1,8 +1,13 @@
 {{ define "main" }}
 {{ partial "schema-breadcrumb.html" . }}
 {{ partial "schema-faq.html" . }}
+{{/* Strony praktyczne to poradniki – Article; pozostałe – WebPage */}}
+{{ if or (eq .Section "practical") (eq .Section "praktyczne") }}
+{{ partial "schema-article.html" . }}
+{{ else }}
 {{ partial "schema-webpage.html" . }}
-{{/* TouristDestination for destination, nature, culture sections */}}
+{{ end }}
+{{/* TouristDestination (kierunki) / TouristAttraction (natura, kultura) */}}
 {{ if or (eq .Section "destinations") (eq .Section "kierunki") (eq .Section "nature") (eq .Section "natura") (eq .Section "culture") (eq .Section "kultura") }}
 {{ partial "schema-place.html" . }}
 {{ end }}
@@ -12,7 +17,7 @@
 
 <div class="content-with-sidebar container-wide">
   <article class="page-content">
-    {{ .Content }}
+    {{ partial "content.html" . }}
     {{ partial "page-updated.html" . }}
     {{ partial "fb-cta.html" . }}
     {{ partial "author-box.html" . }}

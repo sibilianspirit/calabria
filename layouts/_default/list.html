@@ -11,7 +11,7 @@
 
 <div class="content-with-sidebar container-wide">
   <article class="page-content">
-    {{ .Content }}
+    {{ partial "content.html" . }}
     {{ partial "page-updated.html" . }}
     {{ partial "fb-cta.html" . }}
     {{ partial "author-box.html" . }}

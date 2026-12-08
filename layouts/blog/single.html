@@ -11,7 +11,7 @@
     <div class="blog-post-meta">
       <time>{{ partial "date-format.html" . }}</time>
     </div>
-    {{ .Content }}
+    {{ partial "content.html" . }}
     {{ partial "fb-cta.html" . }}
     {{ partial "author-box.html" . }}
     {{ partial "related-posts.html" . }}

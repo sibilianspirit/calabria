@@ -1,0 +1,14 @@
+{{- /* Zwraca atrybuty ` width="…" height="…"` dla obrazu ze static/ (ścieżka zaczynająca się od /images/).
+       Wymiary czytane z nagłówka pliku przy buildzie; gdy pliku nie ma – pusty napis.
+       Użycie: <img src="{{ $src }}"{{ partialCached "img-size.html" $src $src | safeHTMLAttr }}> */ -}}
+{{- $out := "" -}}
+{{- $src := . -}}
+{{- if hasPrefix $src "/images/" -}}
+  {{- $path := printf "static%s" $src -}}
+  {{- if fileExists $path -}}
+    {{- with imageConfig $path -}}
+      {{- $out = printf ` width="%d" height="%d"` .Width .Height -}}
+    {{- end -}}
+  {{- end -}}
+{{- end -}}
+{{- return $out -}}

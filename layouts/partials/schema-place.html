@@ -1,11 +1,19 @@
-{{/* Schema.org TouristDestination JSON-LD for destination/nature/culture pages */}}
+{{/* Schema.org JSON-LD dla miejsc:
+     – kierunki (destinations/kierunki) → TouristDestination,
+     – natura i kultura → TouristAttraction.
+     Strona główna sekcji (lista) nie opisuje jednego miejsca, więc nie dostaje tego znacznika. */}}
+{{ $isTopSection := and .IsSection .Parent .Parent.IsHome }}
+{{ if not $isTopSection }}
+{{ $type := "TouristAttraction" }}
+{{ if or (eq .Section "destinations") (eq .Section "kierunki") }}{{ $type = "TouristDestination" }}{{ end }}
 {{ $description := .Description }}
 {{ if not $description }}{{ $description = .Summary | plainify | truncate 160 }}{{ end }}
-{{ $image := "" }}
-{{ with .Params.image }}{{ $image = printf "%s%s" ($.Site.BaseURL | strings.TrimRight "/") . }}{{ end }}
+{{ $base := .Site.BaseURL | strings.TrimRight "/" }}
+{{ $image := .Params.image | default (partial "hero-image.html" .) }}
+{{ if and $image (not (hasPrefix $image "http")) }}{{ $image = printf "%s%s" $base $image }}{{ end }}
 {{ $schema := dict
   "@context" "https://schema.org"
-  "@type" "TouristDestination"
+  "@type" $type
   "name" .Title
   "description" $description
   "url" .Permalink
@@ -22,3 +30,4 @@
 <script type="application/ld+json">
 {{ $schema | jsonify (dict "indent" "  ") | safeJS }}
 </script>
+{{ end }}

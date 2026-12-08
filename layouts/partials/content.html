@@ -1,0 +1,25 @@
+{{- /* Treść strony z uzupełnionymi znacznikami obrazów (img):
+       – width/height z pliku (rezerwacja miejsca, brak przesunięć układu – CLS),
+       – loading="lazy" na wszystkich obrazach poza pierwszym.
+       Obrazy leżą w static/ i są wpisane w treści surowym HTML-em, więc poprawiamy je przy renderze,
+       bez zmian w plikach content/. */ -}}
+{{- $content := .Content -}}
+{{- $i := 0 -}}
+{{- range (findRE `<img\b[^>]*>` $content | uniq) -}}
+  {{- $tag := . -}}
+  {{- $new := . -}}
+  {{- $src := "" -}}
+  {{- with findRESubmatch `\ssrc="([^"]+)"` $tag 1 -}}{{- $src = index (index . 0) 1 -}}{{- end -}}
+  {{- if and $src (not (findRE `\swidth=` $tag)) -}}
+    {{- $size := partialCached "img-size.html" $src $src -}}
+    {{- if $size -}}{{- $new = replaceRE `^<img` (printf "<img%s" $size) $new -}}{{- end -}}
+  {{- end -}}
+  {{- if eq $i 0 -}}
+    {{- $new = replaceRE `\s+loading="lazy"` "" $new -}}
+  {{- else if not (findRE `\sloading=` $new) -}}
+    {{- $new = replaceRE `^<img` `<img loading="lazy"` $new -}}
+  {{- end -}}
+  {{- if ne $new $tag -}}{{- $content = replace $content $tag $new -}}{{- end -}}
+  {{- $i = add $i 1 -}}
+{{- end -}}
+{{- $content | safeHTML -}}

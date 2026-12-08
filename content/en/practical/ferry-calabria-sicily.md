@@ -2,7 +2,6 @@
 title: "Ferry from Calabria to Sicily: Villa San Giovanni to Messina"
 slug: ferry-calabria-sicily
 date: 2026-12-08
-draft: true
 translationKey: ferry-calabria-sicily
 description: "Crossing the Strait of Messina from Villa San Giovanni: operators, how often the ferries run, prices for a car and on foot, tickets and taking the train across."
 ---

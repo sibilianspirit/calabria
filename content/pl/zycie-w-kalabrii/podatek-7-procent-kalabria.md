@@ -2,7 +2,6 @@
 title: "Podatek 7% dla zagranicznych emerytów we Włoszech – jak działa w Kalabrii"
 slug: podatek-7-procent-kalabria
 date: 2026-12-08
-draft: true
 fb: false
 translationKey: living-flat-tax
 image: /images/own/tropea-klif-arkady.webp

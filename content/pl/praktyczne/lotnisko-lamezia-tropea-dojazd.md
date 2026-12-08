@@ -2,7 +2,6 @@
 title: "Z lotniska Lamezia Terme do Tropei: pociąg, samochód, transfer"
 slug: lotnisko-lamezia-tropea-dojazd
 date: 2026-12-08
-draft: true
 fb: false
 translationKey: lamezia-airport-to-tropea
 description: "Jak dojechać z lotniska Lamezia Terme (SUF) do Tropei: autobus lotniskowy i pociąg regionalny, czas przejazdu samochodem oraz taksówka i prywatny transfer."

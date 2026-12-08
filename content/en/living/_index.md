@@ -2,7 +2,6 @@
 title: "Living in Calabria"
 slug: living
 date: 2026-12-08
-draft: true
 translationKey: living
 description: "Living in Calabria: taxes, buying property and the practical side of moving to southern Italy."
 ---

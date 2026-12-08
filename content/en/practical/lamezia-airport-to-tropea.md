@@ -2,7 +2,6 @@
 title: "Lamezia Terme airport to Tropea: train, car and transfer"
 slug: lamezia-airport-to-tropea
 date: 2026-12-08
-draft: true
 translationKey: lamezia-airport-to-tropea
 description: "How to get from Lamezia Terme airport (SUF) to Tropea: the airport bus and regional train, driving time by car, and what to know about taxis and private transfers."
 ---

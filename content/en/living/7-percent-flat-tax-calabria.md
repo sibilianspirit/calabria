@@ -2,7 +2,6 @@
 title: "Italy's 7% flat tax for foreign pensioners: how it works in Calabria"
 slug: 7-percent-flat-tax-calabria
 date: 2026-12-08
-draft: true
 translationKey: living-flat-tax
 image: /images/own/tropea-klif-arkady.webp
 description: "The 7% substitute tax on foreign income for pensioners who move to southern Italy: who qualifies, the 30,000-resident limit in force since 7 April 2026 and which Calabrian towns fall under it."

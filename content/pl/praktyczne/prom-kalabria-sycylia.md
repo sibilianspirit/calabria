@@ -2,7 +2,6 @@
 title: "Prom z Kalabrii na Sycylię: Villa San Giovanni – Mesyna"
 slug: prom-kalabria-sycylia
 date: 2026-12-08
-draft: true
 fb: false
 translationKey: ferry-calabria-sicily
 description: "Przeprawa przez Cieśninę Mesyńską z Villa San Giovanni: przewoźnicy, częstotliwość kursów, ceny dla samochodu i pieszych, bilety i przejazd pociągiem."

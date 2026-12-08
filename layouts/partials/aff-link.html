@@ -1,0 +1,28 @@
+{{- /* Link partnerski – wspólna logika dla shortcode'u aff i ramek w szablonach.
+       Wywołanie: partial "aff-link.html" (dict "page" $page "partner" "booking" "url" "https://…" "text" "…")
+
+       Partnerzy i identyfikatory: [params.affiliates] w hugo.toml.
+       – Identyfikator prawdziwy → link dostaje parametr partnera, rel="sponsored nofollow noopener",
+         a strona – notkę o linkach afiliacyjnych nad treścią (partial content.html).
+       – Identyfikator pusty albo zaczynający się od TODO → zwykły link zewnętrzny, bez „sponsored” i bez notki,
+         żeby nie ujawniać afiliacji, której jeszcze nie ma. */ -}}
+{{- $partner := .partner -}}
+{{- $url := .url -}}
+{{- $cfg := index (site.Params.affiliates | default dict) $partner -}}
+{{- if not $cfg -}}
+  {{- errorf "aff: nieznany partner %q – dopisz go w [params.affiliates] w hugo.toml (%s)" $partner .page.Path -}}
+{{- end -}}
+{{- $id := "" -}}
+{{- with $cfg -}}{{- $id = .id | default "" -}}{{- end -}}
+{{- $active := and $id (not (hasPrefix (upper $id) "TODO")) -}}
+{{- $href := $url -}}
+{{- if $active -}}
+  {{- with $cfg.deeplink -}}
+    {{- $href = replace (replace . "{id}" $id) "{url}" (urlquery $url) -}}
+  {{- else -}}
+    {{- $href = printf "%s%s%s=%s" $url (cond (in $url "?") "&" "?") $cfg.param $id -}}
+  {{- end -}}
+  {{- .page.Store.Set "affActive" true -}}
+{{- end -}}
+<a href="{{ $href | safeURL }}" target="_blank" rel="{{ if $active }}sponsored {{ end }}nofollow noopener"{{ if $active }} class="boc-aff-link" data-partner="{{ $partner }}"{{ end }}>{{ .text | safeHTML }}</a>
+{{- /**/ -}}

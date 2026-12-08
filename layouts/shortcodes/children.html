@@ -1,0 +1,9 @@
+{{- /* Lista podstron bieżącej sekcji – tylko strony, które faktycznie się budują (bez linków do wersji roboczych). */ -}}
+{{- $pages := .Page.Pages -}}
+{{- with $pages -}}
+<ul>
+{{- range .ByTitle }}
+<li><a href="{{ .RelPermalink }}">{{ .Title }}</a>{{ with .Description }} – {{ . }}{{ end }}</li>
+{{- end }}
+</ul>
+{{- end -}}

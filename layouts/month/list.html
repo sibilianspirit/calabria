@@ -1,0 +1,25 @@
+{{ define "main" }}
+{{ partial "schema-breadcrumb.html" . }}
+{{ partial "schema-webpage.html" . }}
+<!-- Page Hero -->
+{{ partial "page-hero.html" . }}
+{{ partial "breadcrumbs.html" . }}
+
+<div class="content-with-sidebar container-wide">
+  <article class="page-content">
+    {{ $pl := eq .Lang "pl" }}
+    <p>{{ .Description }}</p>
+    <ul>
+      {{ range sort .Pages "Params.month" }}
+      <li><a href="{{ .RelPermalink }}">{{ .Title }}</a></li>
+      {{ end }}
+    </ul>
+    {{ with site.GetPage (cond $pl "/blog/pogoda-w-kalabrii" "/blog/calabria-weather-by-month") }}
+    <p>{{ if $pl }}Cały rok w jednym miejscu:{{ else }}The whole year in one place:{{ end }} <a href="{{ .RelPermalink }}">{{ .Title }}</a>.</p>
+    {{ end }}
+    {{ partial "author-box.html" . }}
+  </article>
+
+  {{ partial "sidebar.html" . }}
+</div>
+{{ end }}

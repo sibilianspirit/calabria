@@ -68,6 +68,12 @@
 {{ else if or (eq $sectionName "practical") (eq $sectionName "praktyczne") }}
   {{ $section = "PRACTICAL" }}
   {{ $sectionPL = "PRAKTYCZNE" }}
+{{ else if or (eq $sectionName "living") (eq $sectionName "zycie-w-kalabrii") }}
+  {{ $section = "LIVING" }}
+  {{ $sectionPL = "ŻYCIE W KALABRII" }}
+{{ else if or (eq $sectionName "when-to-visit") (eq $sectionName "kiedy-jechac") }}
+  {{ $section = "WHEN TO VISIT" }}
+  {{ $sectionPL = "KIEDY JECHAĆ" }}
 {{ else if eq $sectionName "blog" }}
   {{ $section = "BLOG" }}
   {{ $sectionPL = "BLOG" }}

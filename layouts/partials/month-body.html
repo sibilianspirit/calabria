@@ -1,0 +1,67 @@
+{{- /* Treść strony miesiąca: tekst redakcyjny z data/months.yaml + tabela z data/climate.yaml.
+       Każda liczba pochodzi z pliku danych; pól bez danych nie wypełniamy. */ -}}
+{{- $pl := eq .Lang "pl" -}}
+{{- $n := int .Params.month -}}
+{{- $climate := site.Data.climate -}}
+{{- $all := site.Data.months.months -}}
+{{- $cfg := index (where $all "num" $n) 0 -}}
+{{- $section := cond $pl "/kiedy-jechac" "/when-to-visit" -}}
+{{- $slugKey := cond $pl "slug_pl" "slug_en" -}}
+{{- $intro := cond $pl $cfg.intro_pl $cfg.intro_en -}}
+
+{{- if $intro }}
+<p>{{ $intro | safeHTML }}</p>
+{{- else }}
+<p><em>{{ if $pl }}TODO(redakcja): brak tekstu wstępnego – ta strona nie zbuduje się na produkcji, dopóki go nie ma.{{ else }}TODO(editorial): no intro text yet – this page is not built in production until it has one.{{ end }}</em></p>
+{{- end }}
+
+<h2 id="{{ if $pl }}pogoda{{ else }}weather{{ end }}">{{ if $pl }}Pogoda w Kalabrii {{ $cfg.in_pl }}{{ else }}Weather in Calabria in {{ $cfg.name_en }}{{ end }}</h2>
+<figure class="wp-block-table"><table><tbody>
+<tr>{{ if $pl }}<th>Miejsce</th><th>W dzień</th><th>W nocy</th><th>Opady w miesiącu</th><th>Morze</th>{{ else }}<th>Place</th><th>Daytime high</th><th>Night-time low</th><th>Rain in the month</th><th>Sea</th>{{ end }}</tr>
+{{- range $climate.places }}
+{{- $m := index .months (sub $n 1) }}
+<tr><td><strong>{{ .name }}</strong> ({{ if $pl }}{{ .zone_pl }}{{ else }}{{ .zone_en }}{{ end }})</td><td>{{ math.Round $m.tmax }}°C</td><td>{{ math.Round $m.tmin }}°C</td><td>{{ $m.rain_mm }} mm</td><td>{{ with $m.sea }}{{ math.Round . }}°C{{ else }}–{{ end }}</td></tr>
+{{- end }}
+</tbody></table></figure>
+<p>{{ if $pl }}{{ $climate.source.note_pl }} W poszczególnych dniach i latach bywa wyraźnie cieplej albo chłodniej.{{ else }}{{ $climate.source.note_en }} Individual days and years can be markedly warmer or cooler.{{ end }}</p>
+
+{{- with $cfg.events }}
+<h2 id="{{ if $pl }}wydarzenia{{ else }}events{{ end }}">{{ if $pl }}Wydarzenia {{ $cfg.in_pl }}{{ else }}Events in {{ $cfg.name_en }}{{ end }}</h2>
+<ul>
+{{- range . }}
+<li><strong>{{ if $pl }}{{ .name_pl }}{{ else }}{{ .name_en }}{{ end }}</strong> – {{ if $pl }}{{ .when_pl }}{{ else }}{{ .when_en }}{{ end }}{{ with .url }} (<a href="{{ . }}"{{ if hasPrefix . "http" }} target="_blank" rel="noopener nofollow"{{ end }}>{{ if $pl }}więcej{{ else }}more{{ end }}</a>){{ end }}</li>
+{{- end }}
+</ul>
+{{- end }}
+
+{{- with (cond $pl $cfg.closed_pl $cfg.closed_en) }}
+<h2 id="{{ if $pl }}co-jest-zamkniete{{ else }}what-is-closed{{ end }}">{{ if $pl }}Co jest zamknięte{{ else }}What is closed{{ end }}</h2>
+<p>{{ . | safeHTML }}</p>
+{{- end }}
+
+<h2 id="{{ if $pl }}inne-miesiace{{ else }}other-months{{ end }}">{{ if $pl }}Inne miesiące{{ else }}Other months{{ end }}</h2>
+<ul>
+{{- $ctx := . }}
+{{- range $all }}
+{{- if ne (int .num) $n }}
+{{- with site.GetPage (printf "%s/%s" $section (index . $slugKey)) }}
+<li><a href="{{ .RelPermalink }}">{{ if $pl }}Kalabria {{ index (index (where $all "num" (int .Params.month)) 0) "in_pl" }}{{ else }}Calabria in {{ index (index (where $all "num" (int .Params.month)) 0) "name_en" }}{{ end }}</a></li>
+{{- end }}
+{{- end }}
+{{- end }}
+{{- with site.GetPage (cond $pl "/blog/pogoda-w-kalabrii" "/blog/calabria-weather-by-month") }}
+<li><a href="{{ .RelPermalink }}">{{ .Title }}</a></li>
+{{- end }}
+{{- with site.GetPage (cond $pl "/praktyczne/jak-dojechac" "/practical/getting-there") }}
+<li><a href="{{ .RelPermalink }}">{{ .Title }}</a></li>
+{{- end }}
+</ul>
+
+<div class="boc-sources-box">
+<h2 class="boc-section-title">{{ if $pl }}Źródła{{ else }}Sources{{ end }}</h2>
+<p class="boc-sources-intro">{{ if $pl }}Liczby na tej stronie pochodzą z poniższych źródeł:{{ else }}The figures on this page come from the following sources:{{ end }}</p>
+<ul class="boc-sources-list">
+  <li><a href="{{ $climate.source.air.url }}" target="_blank" rel="noopener nofollow">{{ $climate.source.air.name }}</a> <span class="boc-source-note">– {{ if $pl }}temperatury powietrza i opady, średnie {{ $climate.source.air.period }} (dane pobrane {{ $climate.source.retrieved }}){{ else }}air temperatures and rainfall, {{ $climate.source.air.period }} averages (data retrieved {{ $climate.source.retrieved }}){{ end }}</span></li>
+  <li><a href="{{ $climate.source.sea.url }}" target="_blank" rel="noopener nofollow">{{ $climate.source.sea.name }}</a> <span class="boc-source-note">– {{ if $pl }}temperatura powierzchni morza, średnia {{ $climate.source.sea.period }}{{ else }}sea surface temperature, {{ $climate.source.sea.period }} average{{ end }}</span></li>
+</ul>
+</div>

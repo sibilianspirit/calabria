@@ -1,0 +1,39 @@
+{{/* Strony gmin /pl/zycie-w-kalabrii/gminy/{gmina}/ z data/towns.yaml (faza 2.2 briefu).
+     Strona powstaje tylko dla gminy z population i population_source.
+     Bramka: na produkcji dopiero przy publish: true w data/towns.yaml; w hugo -D – zawsze. */}}
+{{ $d := site.Data.towns }}
+{{ if $d }}
+  {{ if or $d.publish site.BuildDrafts }}
+    {{ $rows := slice }}
+    {{ range $d.towns }}
+      {{ if and .population .population_source }}{{ $rows = $rows | append . }}{{ end }}
+    {{ end }}
+    {{ if $rows }}
+      {{ $date := time.AsTime $d.source.retrieved }}
+      {{ $.AddPage (dict
+          "kind" "section"
+          "type" "town"
+          "path" "gminy"
+          "title" "Podatek 7%: gminy Kalabrii a próg 30 000 mieszkańców"
+          "translationKey" "living-flat-tax-towns"
+          "dates" (dict "date" $date "lastmod" $date)
+          "description" "Ludność gmin Kalabrii opisanych w serwisie i informacja, czy mieszczą się w progu 30 000 mieszkańców ulgi 7% dla zagranicznych emerytów."
+      ) }}
+      {{ range $rows }}
+        {{ $name := .name_pl | default .name }}
+        {{ $.AddPage (dict
+            "kind" "page"
+            "type" "town"
+            "path" (printf "gminy/%s" .slug)
+            "title" (printf "%s a podatek 7%% dla emerytów: ludność i próg" $name)
+            "translationKey" (printf "living-town-%s" .slug)
+            "dates" (dict "date" $date "lastmod" $date)
+            "description" (printf "%s, %s: ludność według ISTAT i informacja, czy gmina mieści się w progu 30 000 mieszkańców ulgi 7%% dla zagranicznych emerytów." $name .area_pl)
+            "params" (dict
+                "town" .slug
+            )
+        ) }}
+      {{ end }}
+    {{ end }}
+  {{ end }}
+{{ end }}

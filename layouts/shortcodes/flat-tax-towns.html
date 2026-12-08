@@ -1,0 +1,38 @@
+{{- /* Tabela gmin z data/towns.yaml: ludność wg ISTAT i warunek progu z data/towns.yaml → limit.
+       Spełnienie progu liczone tutaj, nigdy wpisywane ręcznie. Gmina bez population i population_source nie trafia do tabeli. */ -}}
+{{- $d := site.Data.towns -}}
+{{- $pl := eq .Page.Lang "pl" -}}
+{{- $rows := slice -}}
+{{- if $d -}}
+  {{- range $d.towns -}}
+    {{- if and .population .population_source -}}{{- $rows = $rows | append . -}}{{- end -}}
+  {{- end -}}
+{{- end -}}
+{{- if $rows -}}
+<div class="boc-table-wrap">
+<table>
+<thead><tr>
+<th>{{ if $pl }}Gmina{{ else }}Municipality{{ end }}</th>
+<th>{{ if $pl }}Prowincja{{ else }}Province{{ end }}</th>
+<th>{{ if $pl }}Ludność{{ else }}Residents{{ end }}</th>
+<th>{{ if $pl }}Próg 30 000{{ else }}30,000 limit{{ end }}</th>
+</tr></thead>
+<tbody>
+{{- range sort $rows "population" }}
+{{- $town := site.GetPage (printf "/%s/%s" (cond $pl "zycie-w-kalabrii/gminy" "living/flat-tax-towns") .slug) }}
+{{- $guide := site.GetPage (cond $pl .guide_pl .guide_en) }}
+{{- $name := cond $pl (.name_pl | default .name) .name }}
+<tr>
+<td>{{ with $town }}<a href="{{ .RelPermalink }}">{{ $name }}</a>{{ else }}{{ with $guide }}<a href="{{ .RelPermalink }}">{{ $name }}</a>{{ else }}{{ $name }}{{ end }}{{ end }}</td>
+<td>{{ .province }}</td>
+<td>{{ lang.FormatNumberCustom 0 .population (cond $pl "- ,  " "- . ,") }}</td>
+<td>{{ if le (int .population) (int $d.limit) }}{{ if $pl }}spełnia{{ else }}within the limit{{ end }}{{ else }}{{ if $pl }}przekracza{{ else }}above the limit{{ end }}{{ end }}</td>
+</tr>
+{{- end }}
+</tbody>
+</table>
+</div>
+<p class="boc-table-note">{{ if $pl }}Ludność: {{ $d.source.label_pl }}. Dla osoby, która zostanie rezydentem podatkowym w {{ $d.source.applies_to_year }} r., liczy się właśnie ten stan.{{ else }}Residents: {{ $d.source.label_en }}. This is the figure that counts for someone who becomes tax resident in {{ $d.source.applies_to_year }}.{{ end }}</p>
+{{- else -}}
+<!-- TODO(źródło): data/towns.yaml bez danych o ludności – tabela się nie buduje -->
+{{- end -}}

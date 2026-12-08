@@ -1,0 +1,33 @@
+{{/* Strony „Kalabria w {miesiącu}” generowane z data/months.yaml + data/climate.yaml.
+     Bramka: na produkcji tylko przy publish: true i z tekstem redakcyjnym (intro_pl); w hugo -D – wszystkie. */}}
+{{ $cfg := site.Data.months }}
+{{ $climate := site.Data.climate }}
+{{ if and $cfg $climate }}
+  {{ $drafts := site.BuildDrafts }}
+  {{ if or $cfg.publish $drafts }}
+    {{ $.AddPage (dict
+        "kind" "section"
+        "type" "month"
+        "path" "."
+        "title" "Kiedy jechać do Kalabrii"
+        "translationKey" "when-to-visit"
+        "description" "Kalabria miesiąc po miesiącu: temperatura powietrza i morza, opady i to, na co nadaje się każdy miesiąc."
+    ) }}
+  {{ end }}
+  {{ range $cfg.months }}
+    {{ if or $drafts (and $cfg.publish .intro_pl) }}
+      {{ $.AddPage (dict
+          "kind" "page"
+          "type" "month"
+          "path" .slug_pl
+          "title" (printf "Kalabria %s – pogoda, temperatura morza i czego się spodziewać" .in_pl)
+          "dates" (dict "date" (time.AsTime $climate.source.retrieved) "lastmod" (time.AsTime $climate.source.retrieved))
+          "translationKey" (printf "month-%d" .num)
+          "description" (printf "Kalabria %s: średnie temperatury powietrza i morza oraz opady w Tropei, Reggio Calabria, Soverato i w górach Sila." .in_pl)
+          "params" (dict
+              "month" .num
+          )
+      ) }}
+    {{ end }}
+  {{ end }}
+{{ end }}

@@ -1,0 +1,33 @@
+{{/* Strony „Calabria in {month}” generowane z data/months.yaml + data/climate.yaml.
+     Bramka: na produkcji tylko przy publish: true i z tekstem redakcyjnym (intro_en); w hugo -D – wszystkie. */}}
+{{ $cfg := site.Data.months }}
+{{ $climate := site.Data.climate }}
+{{ if and $cfg $climate }}
+  {{ $drafts := site.BuildDrafts }}
+  {{ if or $cfg.publish $drafts }}
+    {{ $.AddPage (dict
+        "kind" "section"
+        "type" "month"
+        "path" "."
+        "title" "When to visit Calabria"
+        "translationKey" "when-to-visit"
+        "description" "Calabria month by month: air and sea temperatures, rainfall and what each month is good for."
+    ) }}
+  {{ end }}
+  {{ range $cfg.months }}
+    {{ if or $drafts (and $cfg.publish .intro_en) }}
+      {{ $.AddPage (dict
+          "kind" "page"
+          "type" "month"
+          "path" .slug_en
+          "title" (printf "Calabria in %s: weather, sea temperature and what to expect" .name_en)
+          "dates" (dict "date" (time.AsTime $climate.source.retrieved) "lastmod" (time.AsTime $climate.source.retrieved))
+          "translationKey" (printf "month-%d" .num)
+          "description" (printf "Calabria in %s: average air and sea temperatures and rainfall for Tropea, Reggio Calabria, Soverato and the Sila mountains." .name_en)
+          "params" (dict
+              "month" .num
+          )
+      ) }}
+    {{ end }}
+  {{ end }}
+{{ end }}

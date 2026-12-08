@@ -1,0 +1,21 @@
+{{ define "main" }}
+{{ partial "schema-breadcrumb.html" . }}
+{{ partial "schema-webpage.html" . }}
+<!-- Page Hero -->
+{{ partial "page-hero.html" . }}
+{{ partial "breadcrumbs.html" . }}
+
+<div class="content-with-sidebar container-wide">
+  <article class="page-content">
+    {{ $pl := eq .Lang "pl" }}
+    <p>{{ .Description }}</p>
+    {{ partial "content.html" (dict "page" . "html" (partial "town-list.html" .)) }}
+    {{ with site.GetPage (cond $pl "/zycie-w-kalabrii/podatek-7-procent-kalabria" "/living/7-percent-flat-tax-calabria") }}
+    <p>{{ if $pl }}Zasady ulgi opisujemy tutaj:{{ else }}The rules of the regime are set out here:{{ end }} <a href="{{ .RelPermalink }}">{{ .Title }}</a>.</p>
+    {{ end }}
+    {{ partial "author-box.html" . }}
+  </article>
+
+  {{ partial "sidebar.html" . }}
+</div>
+{{ end }}

@@ -1,0 +1,18 @@
+{{ define "main" }}
+{{ partial "schema-breadcrumb.html" . }}
+{{ partial "schema-article.html" . }}
+<!-- Page Hero -->
+{{ partial "page-hero.html" . }}
+{{ partial "breadcrumbs.html" . }}
+
+<div class="content-with-sidebar container-wide">
+  <article class="page-content">
+    {{ partial "content.html" (dict "page" . "html" (partial "month-body.html" .)) }}
+    {{ partial "page-updated.html" . }}
+    {{ partial "fb-cta.html" . }}
+    {{ partial "author-box.html" . }}
+  </article>
+
+  {{ partial "sidebar.html" . }}
+</div>
+{{ end }}

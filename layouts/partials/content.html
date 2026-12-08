@@ -3,10 +3,14 @@
           loading="lazy" na wszystkich obrazach poza pierwszym;
        2. notka o linkach afiliacyjnych nad treścią – tylko gdy shortcode aff wyrenderował
           na tej stronie link z prawdziwym identyfikatorem partnera;
+       4. ramka „Gdzie spać” (partial stay-box.html) przed ramką „W pobliżu” – tylko przy params.stayBox.enabled;
        3. sloty reklamowe – tylko przy params.ads.enabled = true: po 2. akapicie wstępu
           (albo przed pierwszą sekcją), przed środkową sekcją i przed ramką źródeł. Nigdy nad H1
           (H1 jest w hero, poza treścią). Wyłączenie na jednej stronie: `ads: false` we frontmatterze. */ -}}
-{{- $content := .Content -}}
+{{- $page := . -}}
+{{- $content := "" -}}
+{{- /* Wywołanie: partial "content.html" .  albo  partial "content.html" (dict "page" . "html" $html) */ -}}
+{{- if reflect.IsMap . -}}{{- $page = .page -}}{{- $content = .html -}}{{- else -}}{{- $content = .Content -}}{{- end -}}
 
 {{- /* 1. Obrazy */ -}}
 {{- $i := 0 -}}
@@ -28,10 +32,21 @@
   {{- $i = add $i 1 -}}
 {{- end -}}
 
+{{- /* 4. Ramka „Gdzie spać” na stronach miejscowości */ -}}
+{{- with partial "stay-box.html" $page -}}
+  {{- if in $content `<div class="boc-nearby-box"` -}}
+    {{- $content = replace $content `<div class="boc-nearby-box"` (print . "\n" `<div class="boc-nearby-box"`) 1 -}}
+  {{- else if in $content `<div class="boc-sources-box"` -}}
+    {{- $content = replace $content `<div class="boc-sources-box"` (print . "\n" `<div class="boc-sources-box"`) 1 -}}
+  {{- else -}}
+    {{- $content = print $content . -}}
+  {{- end -}}
+{{- end -}}
+
 {{- /* 3. Sloty reklamowe (przed notką, żeby notka nie liczyła się jako akapit wstępu) */ -}}
 {{- $ads := site.Params.ads | default dict -}}
 {{- $noAds := slice "about" "contact" "partnership" "affiliate-disclosure" "o-nas" "kontakt" "wspolpraca" "linki-afiliacyjne" -}}
-{{- if and $ads.enabled (ne .Params.ads false) (not (in $noAds .Section)) -}}
+{{- if and $ads.enabled (ne $page.Params.ads false) (not (in $noAds $page.Section)) -}}
   {{- /* Znacznik przed każdym nagłówkiem sekcji; nagłówki ramek (class="boc-…") pomijamy. */ -}}
   {{- $mark := "<!--boc-h2-->" -}}
   {{- $c := replace $content "<h2" (print $mark "<h2") -}}
@@ -39,9 +54,9 @@
   {{- $parts := split $c $mark -}}
   {{- $n := sub (len $parts) 1 -}}
   {{- if ge $n 2 -}}
-    {{- $top := partial "ad-slot.html" (dict "page" . "slot" "top") -}}
-    {{- $middle := partial "ad-slot.html" (dict "page" . "slot" "middle") -}}
-    {{- $bottom := partial "ad-slot.html" (dict "page" . "slot" "bottom") -}}
+    {{- $top := partial "ad-slot.html" (dict "page" $page "slot" "top") -}}
+    {{- $middle := partial "ad-slot.html" (dict "page" $page "slot" "middle") -}}
+    {{- $bottom := partial "ad-slot.html" (dict "page" $page "slot" "bottom") -}}
     {{- $intro := index $parts 0 -}}
     {{- $beforeToc := index (split $intro "boc-toc") 0 -}}
     {{- $topDone := false -}}
@@ -63,9 +78,9 @@
 {{- end -}}
 
 {{- /* 2. Notka o linkach afiliacyjnych */ -}}
-{{- if .Store.Get "affActive" -}}
+{{- if $page.Store.Get "affActive" -}}
   {{- $note := `<p class="boc-aff-note">This page contains affiliate links: if you book through them, we may earn a commission at no extra cost to you. <a href="/affiliate-disclosure/">How it works</a></p>` -}}
-  {{- if eq .Lang "pl" -}}
+  {{- if eq $page.Lang "pl" -}}
     {{- $note = `<p class="boc-aff-note">Na tej stronie są linki afiliacyjne: jeśli zarezerwujesz przez nie, możemy dostać prowizję – Ty płacisz tyle samo. <a href="/pl/linki-afiliacyjne/">Jak to działa</a></p>` -}}
   {{- end -}}
   {{- $content = print $note $content -}}

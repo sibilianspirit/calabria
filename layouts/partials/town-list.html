@@ -1,0 +1,6 @@
+{{- /* Lista stron gmin (sekcja flat-tax-towns / gminy): tylko strony, które się budują. */ -}}
+<ul>
+{{- range .Pages.ByTitle }}
+<li><a href="{{ .RelPermalink }}">{{ .Title }}</a></li>
+{{- end }}
+</ul>

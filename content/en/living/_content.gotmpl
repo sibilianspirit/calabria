@@ -1,0 +1,38 @@
+{{/* Strony gmin /living/flat-tax-towns/{town}/ z data/towns.yaml (faza 2.2 briefu).
+     Strona powstaje tylko dla gminy z population i population_source.
+     Bramka: na produkcji dopiero przy publish: true w data/towns.yaml; w hugo -D – zawsze. */}}
+{{ $d := site.Data.towns }}
+{{ if $d }}
+  {{ if or $d.publish site.BuildDrafts }}
+    {{ $rows := slice }}
+    {{ range $d.towns }}
+      {{ if and .population .population_source }}{{ $rows = $rows | append . }}{{ end }}
+    {{ end }}
+    {{ if $rows }}
+      {{ $date := time.AsTime $d.source.retrieved }}
+      {{ $.AddPage (dict
+          "kind" "section"
+          "type" "town"
+          "path" "flat-tax-towns"
+          "title" "7% flat tax: Calabrian towns and the 30,000-resident limit"
+          "translationKey" "living-flat-tax-towns"
+          "dates" (dict "date" $date "lastmod" $date)
+          "description" "Resident population of the Calabrian towns described on this site and whether each is within the 30,000 limit of Italy's 7% regime for foreign pensioners."
+      ) }}
+      {{ range $rows }}
+        {{ $.AddPage (dict
+            "kind" "page"
+            "type" "town"
+            "path" (printf "flat-tax-towns/%s" .slug)
+            "title" (printf "%s and Italy's 7%% flat tax for pensioners: population and the limit" .name)
+            "translationKey" (printf "living-town-%s" .slug)
+            "dates" (dict "date" $date "lastmod" $date)
+            "description" (printf "%s, %s: resident population according to ISTAT and whether the town is within the 30,000 limit of Italy's 7%% flat tax for foreign pensioners." .name .area_en)
+            "params" (dict
+                "town" .slug
+            )
+        ) }}
+      {{ end }}
+    {{ end }}
+  {{ end }}
+{{ end }}

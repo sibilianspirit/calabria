@@ -1,0 +1,158 @@
+# Gminy Kalabrii opisane w serwisie – dane do klastra „living” (faza 2.2 briefu).
+# Generowane: fact-checker/brief/towns_yaml.py (poza repo). Nie wpisywać liczb ręcznie.
+# Spełnienie progu ulgi 7% liczy szablon (population <= limit) – w tym pliku go nie ma.
+# publish: false → strony gmin powstają tylko w hugo -D. Zmienić na true dopiero po decyzji o publikacji.
+publish: false
+limit: 30000   # art. 24-ter TUIR po zmianie z L. 34/2026, w życie 7.04.2026
+source:
+  name: "ISTAT – Popolazione residente al 1° gennaio"
+  url: "https://demo.istat.it/"
+  label_en: "ISTAT provisional estimate for 1 January 2026"
+  label_pl: "szacunek ISTAT na 1 stycznia 2026 r."
+  applies_to_year: 2027   # liczy się stan na 1 stycznia roku poprzedzającego pierwszy rok ulgi (Agenzia delle Entrate)
+  retrieved: 2026-12-08
+  distances: "OSRM (router.project-osrm.org), dane OpenStreetMap; centrum gminy → terminal lotniska / szpital; 2026-12-08"
+towns:
+  - slug: tropea
+    name: "Tropea"
+    istat_code: "102044"
+    province: "Vibo Valentia"
+    area_en: "province of Vibo Valentia"
+    area_pl: "prowincja Vibo Valentia"
+    population: 5668   # 1.01.2026, flaga ISTAT "e" (szacunek)
+    population_final_2025: 5706   # 1.01.2025, dane ostateczne – liczą się przy przeniesieniu rezydencji w 2026 r.
+    population_source: "https://esploradati.istat.it/SDMXWS/rest/data/IT1,22_289,1.0/A.102044.JAN.9.TOTAL.99?startPeriod=2024"
+    guide_en: "/destinations/tropea"
+    guide_pl: "/kierunki/tropea"
+    airport: { code: SUF, name: "Lamezia Terme", km: 55, min: 60 }   # OSRM: 55.0 km, 61 min
+    # hospital: TODO(źródło) – najbliższy szpital z pronto soccorso niepotwierdzony na stronie urzędowej (ASP/szpital); nie wpisywać z katalogów
+  - slug: ricadi
+    name: "Ricadi"
+    istat_code: "102030"
+    province: "Vibo Valentia"
+    area_en: "province of Vibo Valentia"
+    area_pl: "prowincja Vibo Valentia"
+    population: 5048   # 1.01.2026, flaga ISTAT "e" (szacunek)
+    population_final_2025: 5044   # 1.01.2025, dane ostateczne – liczą się przy przeniesieniu rezydencji w 2026 r.
+    population_source: "https://esploradati.istat.it/SDMXWS/rest/data/IT1,22_289,1.0/A.102030.JAN.9.TOTAL.99?startPeriod=2024"
+    guide_en: "/nature/capo-vaticano"
+    guide_pl: "/natura/capo-vaticano"
+    airport: { code: SUF, name: "Lamezia Terme", km: 65, min: 70 }   # OSRM: 66.0 km, 72 min
+    # hospital: TODO(źródło) – najbliższy szpital z pronto soccorso niepotwierdzony na stronie urzędowej (ASP/szpital); nie wpisywać z katalogów
+  - slug: pizzo
+    name: "Pizzo"
+    istat_code: "102027"
+    province: "Vibo Valentia"
+    area_en: "province of Vibo Valentia"
+    area_pl: "prowincja Vibo Valentia"
+    population: 8668   # 1.01.2026, flaga ISTAT "e" (szacunek)
+    population_final_2025: 8744   # 1.01.2025, dane ostateczne – liczą się przy przeniesieniu rezydencji w 2026 r.
+    population_source: "https://esploradati.istat.it/SDMXWS/rest/data/IT1,22_289,1.0/A.102027.JAN.9.TOTAL.99?startPeriod=2024"
+    guide_en: "/destinations/pizzo"
+    guide_pl: "/kierunki/pizzo"
+    airport: { code: SUF, name: "Lamezia Terme", km: 25, min: 30 }   # OSRM: 26.1 km, 31 min
+    # hospital: TODO(źródło) – najbliższy szpital z pronto soccorso niepotwierdzony na stronie urzędowej (ASP/szpital); nie wpisywać z katalogów
+  - slug: scilla
+    name: "Scilla"
+    istat_code: "080085"
+    province: "Reggio Calabria"
+    area_en: "Metropolitan City of Reggio Calabria"
+    area_pl: "miasto metropolitalne Reggio Calabria"
+    population: 4405   # 1.01.2026, flaga ISTAT "e" (szacunek)
+    population_final_2025: 4450   # 1.01.2025, dane ostateczne – liczą się przy przeniesieniu rezydencji w 2026 r.
+    population_source: "https://esploradati.istat.it/SDMXWS/rest/data/IT1,22_289,1.0/A.080085.JAN.9.TOTAL.99?startPeriod=2024"
+    guide_en: "/destinations/scilla"
+    guide_pl: "/kierunki/scilla"
+    airport: { code: REG, name: "Reggio Calabria", km: 30, min: 25 }   # OSRM: 28.8 km, 25 min
+    # hospital: TODO(źródło) – najbliższy szpital z pronto soccorso niepotwierdzony na stronie urzędowej (ASP/szpital); nie wpisywać z katalogów
+  - slug: reggio-calabria
+    name: "Reggio Calabria"
+    istat_code: "080063"
+    province: "Reggio Calabria"
+    area_en: "Metropolitan City of Reggio Calabria"
+    area_pl: "miasto metropolitalne Reggio Calabria"
+    population: 167925   # 1.01.2026, flaga ISTAT "e" (szacunek)
+    population_final_2025: 168779   # 1.01.2025, dane ostateczne – liczą się przy przeniesieniu rezydencji w 2026 r.
+    population_source: "https://esploradati.istat.it/SDMXWS/rest/data/IT1,22_289,1.0/A.080063.JAN.9.TOTAL.99?startPeriod=2024"
+    guide_en: "/destinations/reggio-calabria"
+    guide_pl: "/kierunki/reggio-calabria"
+    airport: { code: REG, name: "Reggio Calabria", km: 10, min: 10 }   # OSRM: 10.1 km, 11 min
+    # hospital: TODO(źródło) – najbliższy szpital z pronto soccorso niepotwierdzony na stronie urzędowej (ASP/szpital); nie wpisywać z katalogów
+  - slug: bova
+    name: "Bova"
+    istat_code: "080011"
+    province: "Reggio Calabria"
+    area_en: "Metropolitan City of Reggio Calabria"
+    area_pl: "miasto metropolitalne Reggio Calabria"
+    population: 460   # 1.01.2026, flaga ISTAT "e" (szacunek)
+    population_final_2025: 454   # 1.01.2025, dane ostateczne – liczą się przy przeniesieniu rezydencji w 2026 r.
+    population_source: "https://esploradati.istat.it/SDMXWS/rest/data/IT1,22_289,1.0/A.080011.JAN.9.TOTAL.99?startPeriod=2024"
+    guide_en: "/destinations/bova"
+    guide_pl: "/kierunki/bova"
+    airport: { code: REG, name: "Reggio Calabria", km: 45, min: 60 }   # OSRM: 47.2 km, 58 min
+    # hospital: TODO(źródło) – najbliższy szpital z pronto soccorso niepotwierdzony na stronie urzędowej (ASP/szpital); nie wpisywać z katalogów
+  - slug: gerace
+    name: "Gerace"
+    istat_code: "080036"
+    province: "Reggio Calabria"
+    area_en: "Metropolitan City of Reggio Calabria"
+    area_pl: "miasto metropolitalne Reggio Calabria"
+    population: 2275   # 1.01.2026, flaga ISTAT "e" (szacunek)
+    population_final_2025: 2309   # 1.01.2025, dane ostateczne – liczą się przy przeniesieniu rezydencji w 2026 r.
+    population_source: "https://esploradati.istat.it/SDMXWS/rest/data/IT1,22_289,1.0/A.080036.JAN.9.TOTAL.99?startPeriod=2024"
+    guide_en: "/destinations/gerace"
+    guide_pl: "/kierunki/gerace"
+    airport: { code: REG, name: "Reggio Calabria", km: 95, min: 90 }   # OSRM: 97.4 km, 90 min
+    hospital: { name: "Ospedale di Locri", town: "Locri", km: 8, min: 10, source: "https://www.asprc.it/amministrazione/presidi-ospedalieri/ospedale-spoke---locri/" }   # OSRM: 7.6 km, 12 min
+  - slug: locri
+    name: "Locri"
+    istat_code: "080043"
+    province: "Reggio Calabria"
+    area_en: "Metropolitan City of Reggio Calabria"
+    area_pl: "miasto metropolitalne Reggio Calabria"
+    population: 11856   # 1.01.2026, flaga ISTAT "e" (szacunek)
+    population_final_2025: 11870   # 1.01.2025, dane ostateczne – liczą się przy przeniesieniu rezydencji w 2026 r.
+    population_source: "https://esploradati.istat.it/SDMXWS/rest/data/IT1,22_289,1.0/A.080043.JAN.9.TOTAL.99?startPeriod=2024"
+    guide_en: "/destinations/locri"
+    guide_pl: "/kierunki/locri"
+    airport: { code: REG, name: "Reggio Calabria", km: 120, min: 95 }   # OSRM: 118.0 km, 95 min
+    hospital: { name: "Ospedale di Locri", town: "Locri", km: 3, min: 6, source: "https://www.asprc.it/amministrazione/presidi-ospedalieri/ospedale-spoke---locri/" }   # OSRM: 2.9 km, 6 min
+  - slug: stilo
+    name: "Stilo"
+    istat_code: "080092"
+    province: "Reggio Calabria"
+    area_en: "Metropolitan City of Reggio Calabria"
+    area_pl: "miasto metropolitalne Reggio Calabria"
+    population: 2306   # 1.01.2026, flaga ISTAT "e" (szacunek)
+    population_final_2025: 2306   # 1.01.2025, dane ostateczne – liczą się przy przeniesieniu rezydencji w 2026 r.
+    population_source: "https://esploradati.istat.it/SDMXWS/rest/data/IT1,22_289,1.0/A.080092.JAN.9.TOTAL.99?startPeriod=2024"
+    guide_en: "/destinations/stilo"
+    guide_pl: "/kierunki/stilo"
+    airport: { code: SUF, name: "Lamezia Terme", km: 100, min: 105 }   # OSRM: 100.3 km, 103 min
+    # hospital: TODO(źródło) – najbliższy szpital z pronto soccorso niepotwierdzony na stronie urzędowej (ASP/szpital); nie wpisywać z katalogów
+  - slug: catanzaro
+    name: "Catanzaro"
+    istat_code: "079023"
+    province: "Catanzaro"
+    area_en: "province of Catanzaro"
+    area_pl: "prowincja Catanzaro"
+    population: 82708   # 1.01.2026, flaga ISTAT "e" (szacunek)
+    population_final_2025: 83313   # 1.01.2025, dane ostateczne – liczą się przy przeniesieniu rezydencji w 2026 r.
+    population_source: "https://esploradati.istat.it/SDMXWS/rest/data/IT1,22_289,1.0/A.079023.JAN.9.TOTAL.99?startPeriod=2024"
+    guide_en: "/destinations/catanzaro"
+    guide_pl: "/kierunki/catanzaro"
+    airport: { code: SUF, name: "Lamezia Terme", km: 40, min: 35 }   # OSRM: 37.8 km, 37 min
+    # hospital: TODO(źródło) – najbliższy szpital z pronto soccorso niepotwierdzony na stronie urzędowej (ASP/szpital); nie wpisywać z katalogów
+  - slug: cosenza
+    name: "Cosenza"
+    istat_code: "078045"
+    province: "Cosenza"
+    area_en: "province of Cosenza"
+    area_pl: "prowincja Cosenza"
+    population: 63449   # 1.01.2026, flaga ISTAT "e" (szacunek)
+    population_final_2025: 63240   # 1.01.2025, dane ostateczne – liczą się przy przeniesieniu rezydencji w 2026 r.
+    population_source: "https://esploradati.istat.it/SDMXWS/rest/data/IT1,22_289,1.0/A.078045.JAN.9.TOTAL.99?startPeriod=2024"
+    guide_en: "/destinations/cosenza"
+    guide_pl: "/kierunki/cosenza"
+    airport: { code: SUF, name: "Lamezia Terme", km: 70, min: 65 }   # OSRM: 68.7 km, 63 min
+    # hospital: TODO(źródło) – najbliższy szpital z pronto soccorso niepotwierdzony na stronie urzędowej (ASP/szpital); nie wpisywać z katalogów

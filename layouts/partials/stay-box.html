@@ -1,0 +1,17 @@
+{{- /* Ramka „Gdzie spać” na stronach miejscowości (faza 3 briefu).
+       Wywołanie: partial "stay-box.html" $page – zwraca HTML albo pusty tekst.
+       Pokazuje się tylko przy [params.stayBox] enabled = true i tylko na stronie głównej miejscowości
+       (kierunki/X, destinations/X). Link do partnera noclegowego idzie przez aff-link.html:
+       bez prawdziwego identyfikatora to zwykły link zewnętrzny, bez „sponsored”. */ -}}
+{{- $cfg := site.Params.stayBox | default dict -}}
+{{- $isTown := and (eq .Kind "section") (in (slice "destinations" "kierunki") .Section) (ne .Path .FirstSection.Path) -}}
+{{- if and $cfg.enabled $isTown (ne .Params.stayBox false) -}}
+{{- $pl := eq .Lang "pl" -}}
+{{- $town := .Params.stayName | default .Title -}}
+{{- $guide := site.GetPage (cond $pl "/praktyczne/noclegi" "/practical/accommodation") -}}
+{{- $url := printf "https://www.booking.com/searchresults.html?ss=%s" (urlquery (printf "%s, Calabria, Italy" $town)) -}}
+<div class="boc-info-box boc-stay-box">
+<h2 class="boc-section-title">{{ if $pl }}Noclegi: {{ $town }}{{ else }}Where to stay in {{ $town }}{{ end }}</h2>
+<p>{{ with $guide }}{{ if $pl }}Jak wybrać okolicę i rodzaj noclegu, opisujemy w poradniku <a href="{{ .RelPermalink }}">{{ .Title }}</a>. {{ else }}How to choose an area and a type of accommodation is covered in our guide <a href="{{ .RelPermalink }}">{{ .Title }}</a>. {{ end }}{{ end }}{{ if $pl }}Aktualne ceny i wolne terminy:{{ else }}Current prices and availability:{{ end }} {{ partial "aff-link.html" (dict "page" . "partner" "booking" "url" $url "text" (cond $pl (printf "noclegi – %s w Booking.com" $town) (printf "places to stay in %s on Booking.com" $town))) }}.</p>
+</div>
+{{- end -}}

@@ -1,0 +1,62 @@
+{{- /* Treść strony gminy w klastrze „living”: wszystko z data/towns.yaml.
+       Spełnienie progu liczone z population i limit; pola bez danych są pomijane, niczego nie dopowiadamy. */ -}}
+{{- $pl := eq .Lang "pl" -}}
+{{- $d := site.Data.towns -}}
+{{- $t := index (where $d.towns "slug" .Params.town) 0 -}}
+{{- $ok := le (int $t.population) (int $d.limit) -}}
+{{- $fmt := cond $pl "- ,  " "- . ," -}}
+{{- $pop := lang.FormatNumberCustom 0 $t.population $fmt -}}
+{{- $limit := lang.FormatNumberCustom 0 $d.limit $fmt -}}
+{{- $name := cond $pl ($t.name_pl | default $t.name) $t.name -}}
+{{- $hub := site.GetPage (cond $pl "/zycie-w-kalabrii/podatek-7-procent-kalabria" "/living/7-percent-flat-tax-calabria") -}}
+{{- $guide := site.GetPage (cond $pl $t.guide_pl $t.guide_en) -}}
+
+{{- if $pl }}
+<p><strong>Gmina {{ $name }} ({{ $t.area_pl }}) ma {{ $pop }} mieszkańców – {{ $d.source.label_pl }}. {{ if $ok }}To mniej niż {{ $limit }}, więc gmina spełnia warunek ludności dla ulgi 7% dla zagranicznych emerytów.{{ else }}To więcej niż {{ $limit }}, więc gmina nie spełnia warunku ludności dla ulgi 7% dla zagranicznych emerytów.{{ end }}</strong></p>
+<p class="boc-note"><strong>Informacja ogólna, nie porada prawna ani podatkowa.</strong> Liczba ludności to tylko jeden z warunków ulgi. Pozostałe dotyczą Ciebie: emerytury z zagranicy i braku rezydencji podatkowej we Włoszech w pięciu poprzednich latach.{{ with $hub }} Opisujemy je w artykule <a href="{{ .RelPermalink }}">{{ .Title }}</a>.{{ end }}</p>
+{{- else }}
+<p><strong>The municipality of {{ $name }} ({{ $t.area_en }}) has {{ $pop }} residents – {{ $d.source.label_en }}. {{ if $ok }}That is below {{ $limit }}, so it meets the population condition of the 7% regime for foreign pensioners.{{ else }}That is above {{ $limit }}, so it does not meet the population condition of the 7% regime for foreign pensioners.{{ end }}</strong></p>
+<p class="boc-note"><strong>General information, not legal or tax advice.</strong> Population is only one of the conditions. The others concern you: a pension paid from abroad and no Italian tax residence in the previous five years.{{ with $hub }} We set them out in <a href="{{ .RelPermalink }}">{{ .Title }}</a>.{{ end }}</p>
+{{- end }}
+
+<h2 id="{{ if $pl }}dane{{ else }}facts{{ end }}">{{ if $pl }}{{ $name }} w liczbach{{ else }}{{ $name }} in figures{{ end }}</h2>
+<div class="boc-table-wrap">
+<table><tbody>
+<tr><th>{{ if $pl }}Ludność{{ else }}Residents{{ end }}</th><td>{{ $pop }} ({{ if $pl }}{{ $d.source.label_pl }}{{ else }}{{ $d.source.label_en }}{{ end }})</td></tr>
+<tr><th>{{ if $pl }}Próg ulgi 7%{{ else }}Limit for the 7% regime{{ end }}</th><td>{{ $limit }} – {{ if $ok }}{{ if $pl }}gmina spełnia warunek{{ else }}the town is within it{{ end }}{{ else }}{{ if $pl }}gmina przekracza próg{{ else }}the town is above it{{ end }}{{ end }}</td></tr>
+<tr><th>{{ if $pl }}Położenie{{ else }}Area{{ end }}</th><td>{{ if $pl }}{{ $t.area_pl }}{{ else }}{{ $t.area_en }}{{ end }}</td></tr>
+{{- with $t.airport }}
+<tr><th>{{ if $pl }}Najbliższe lotnisko{{ else }}Nearest airport{{ end }}</th><td>{{ if $pl }}{{ .name_pl | default .name }}{{ else }}{{ .name }}{{ end }} ({{ .code }}){{ with .km }} – {{ . }} km{{ end }}{{ with .min }}, {{ if $pl }}ok. {{ . }} min samochodem{{ else }}about {{ . }} min by car{{ end }}{{ end }}</td></tr>
+{{- end }}
+{{- with $t.hospital }}
+<tr><th>{{ if $pl }}Najbliższy szpital z izbą przyjęć (pronto soccorso){{ else }}Nearest hospital with an emergency department (pronto soccorso){{ end }}</th><td>{{ .name }}{{ with .town }}, {{ . }}{{ end }}{{ with .km }} – {{ . }} km{{ end }}{{ with .min }}, {{ if $pl }}ok. {{ . }} min samochodem{{ else }}about {{ . }} min by car{{ end }}{{ end }}</td></tr>
+{{- end }}
+</tbody></table>
+</div>
+{{- if or $t.airport $t.hospital }}
+<p class="boc-table-note">{{ if $pl }}Odległości i czasy przejazdu policzone po drogach (OpenStreetMap, OSRM); w sezonie i w godzinach szczytu przejazd trwa dłużej.{{ else }}Distances and driving times are calculated along roads (OpenStreetMap, OSRM); allow more in high season and at rush hour.{{ end }}</p>
+{{- end }}
+
+<h2 id="{{ if $pl }}ktora-liczba{{ else }}which-figure{{ end }}">{{ if $pl }}Która liczba ludności się liczy{{ else }}Which population figure counts{{ end }}</h2>
+{{- if $pl }}
+<p>Włoska administracja skarbowa bierze liczbę mieszkańców publikowaną przez ISTAT według stanu na 1 stycznia roku poprzedzającego pierwszy rok obowiązywania ulgi. Liczba podana wyżej dotyczy więc osoby, która zostanie rezydentem podatkowym w {{ $d.source.applies_to_year }} r. Potem obowiązuje przez cały okres ulgi, o ile nie zmienisz gminy.</p>
+{{- else }}
+<p>The Italian tax agency uses the resident population published by ISTAT as at 1 January of the year before the first year in which the option is valid. The figure above therefore applies to someone who becomes tax resident in {{ $d.source.applies_to_year }}. It then holds for the whole period of the option, as long as you stay in the same town.</p>
+{{- end }}
+
+{{- with $guide }}
+<h2 id="{{ if $pl }}przewodnik{{ else }}guide{{ end }}">{{ if $pl }}Jak wygląda {{ $name }}{{ else }}What {{ $name }} is like{{ end }}</h2>
+<p>{{ if $pl }}Miejscowość, to, co warto w niej zobaczyć, i dojazd opisujemy w przewodniku:{{ else }}The place itself, what to see and how to get there are covered in our guide:{{ end }} <a href="{{ .RelPermalink }}">{{ .Title }}</a>.</p>
+{{- end }}
+
+<div class="boc-sources-box">
+<h2 class="boc-section-title">{{ if $pl }}Źródła{{ else }}Sources{{ end }}</h2>
+<p class="boc-sources-intro">{{ if $pl }}Informacje na tej stronie zweryfikowaliśmy w poniższych źródłach:{{ else }}We checked the information on this page against the following sources:{{ end }}</p>
+<ul class="boc-sources-list">
+  <li><a href="{{ $d.source.url }}" target="_blank" rel="noopener nofollow">{{ $d.source.name }}</a> <span class="boc-source-note">– {{ if $pl }}ludność gminy ({{ $d.source.label_pl }}); dane pobrane {{ $d.source.retrieved }}{{ else }}resident population ({{ $d.source.label_en }}); data retrieved {{ $d.source.retrieved }}{{ end }}</span></li>
+  <li><a href="https://www.agenziaentrate.gov.it/portale/schede/agevolazioni/regime-opzionale-per-i-pensionati-esteri-che-cose-cittadini" target="_blank" rel="noopener nofollow">Agenzia delle Entrate – Regime opzionale per i pensionati esteri</a> <span class="boc-source-note">– {{ if $pl }}próg 30 000 mieszkańców i zasada liczenia ludności{{ else }}the 30,000 limit and the population rule{{ end }}</span></li>
+  {{- with $t.hospital }}{{ with .source }}
+  <li><a href="{{ . }}" target="_blank" rel="noopener nofollow">{{ $t.hospital.name }}</a> <span class="boc-source-note">– {{ if $pl }}szpital z izbą przyjęć{{ else }}hospital with an emergency department{{ end }}</span></li>
+  {{- end }}{{ end }}
+</ul>
+</div>

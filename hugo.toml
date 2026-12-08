@@ -46,6 +46,11 @@ enableGitInfo = true
       middle = "TODO_SLOT_ID"
       bottom = "TODO_SLOT_ID"
 
+  # Ramka „Gdzie spać” na stronach miejscowości (faza 3 briefu). Wyłączona do decyzji:
+  # bez identyfikatora partnera noclegowego byłby to zwykły link do Booking.com.
+  [params.stayBox]
+    enabled = false
+
   # ── Partnerzy afiliacyjni (shortcode aff) ────────────────────────────
   # id = TODO_… → link renderuje się jako zwykły link zewnętrzny, bez „sponsored” i bez notki.
   # Po wpisaniu prawdziwego id: rel="sponsored nofollow noopener" + notka o linkach afiliacyjnych

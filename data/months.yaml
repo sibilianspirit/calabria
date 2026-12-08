@@ -1,0 +1,24 @@
+# Strony „Calabria in {month}” / „Kalabria w {miesiącu}” (faza 4 briefu).
+# Liczby pochodzą z data/climate.yaml. Tutaj: nazwy, adresy i część redakcyjna.
+#
+# BRAMKA JAKOŚCI: strona miesiąca buduje się na produkcji tylko wtedy, gdy
+#   1) publish: true (przełącznik poniżej) ORAZ
+#   2) miesiąc ma intro_en i intro_pl (bez tekstu byłaby samą tabelą – cienka treść).
+# W podglądzie roboczym (hugo -D) budują się wszystkie, z widocznym znacznikiem braków.
+#
+# events: tylko wydarzenia ze źródłem. Pola: name_en, name_pl, when_en, when_pl, url (strona serwisu albo źródło).
+# closed_en / closed_pl: co jest zamknięte poza sezonem – tylko ze źródłem; puste = sekcja się nie pokazuje.
+publish: false
+months:
+  - {num: 1,  slug_en: calabria-in-january,   slug_pl: kalabria-w-styczniu,      name_en: January,   name_pl: styczeń,     in_pl: "w styczniu",     intro_en: "", intro_pl: "", events: [], closed_en: "", closed_pl: ""}
+  - {num: 2,  slug_en: calabria-in-february,  slug_pl: kalabria-w-lutym,         name_en: February,  name_pl: luty,        in_pl: "w lutym",        intro_en: "", intro_pl: "", events: [], closed_en: "", closed_pl: ""}
+  - {num: 3,  slug_en: calabria-in-march,     slug_pl: kalabria-w-marcu,         name_en: March,     name_pl: marzec,      in_pl: "w marcu",        intro_en: "", intro_pl: "", events: [], closed_en: "", closed_pl: ""}
+  - {num: 4,  slug_en: calabria-in-april,     slug_pl: kalabria-w-kwietniu,      name_en: April,     name_pl: kwiecień,    in_pl: "w kwietniu",     intro_en: "", intro_pl: "", events: [], closed_en: "", closed_pl: ""}
+  - {num: 5,  slug_en: calabria-in-may,       slug_pl: kalabria-w-maju,          name_en: May,       name_pl: maj,         in_pl: "w maju",         intro_en: "", intro_pl: "", events: [], closed_en: "", closed_pl: ""}
+  - {num: 6,  slug_en: calabria-in-june,      slug_pl: kalabria-w-czerwcu,       name_en: June,      name_pl: czerwiec,    in_pl: "w czerwcu",      intro_en: "", intro_pl: "", events: [], closed_en: "", closed_pl: ""}
+  - {num: 7,  slug_en: calabria-in-july,      slug_pl: kalabria-w-lipcu,         name_en: July,      name_pl: lipiec,      in_pl: "w lipcu",        intro_en: "", intro_pl: "", events: [], closed_en: "", closed_pl: ""}
+  - {num: 8,  slug_en: calabria-in-august,    slug_pl: kalabria-w-sierpniu,      name_en: August,    name_pl: sierpień,    in_pl: "w sierpniu",     intro_en: "", intro_pl: "", events: [], closed_en: "", closed_pl: ""}
+  - {num: 9,  slug_en: calabria-in-september, slug_pl: kalabria-we-wrzesniu,     name_en: September, name_pl: wrzesień,    in_pl: "we wrześniu",    intro_en: "", intro_pl: "", events: [], closed_en: "", closed_pl: ""}
+  - {num: 10, slug_en: calabria-in-october,   slug_pl: kalabria-w-pazdzierniku,  name_en: October,   name_pl: październik, in_pl: "w październiku", intro_en: "", intro_pl: "", events: [], closed_en: "", closed_pl: ""}
+  - {num: 11, slug_en: calabria-in-november,  slug_pl: kalabria-w-listopadzie,   name_en: November,  name_pl: listopad,    in_pl: "w listopadzie",  intro_en: "", intro_pl: "", events: [], closed_en: "", closed_pl: ""}
+  - {num: 12, slug_en: calabria-in-december,  slug_pl: kalabria-w-grudniu,       name_en: December,  name_pl: grudzień,    in_pl: "w grudniu",      intro_en: "", intro_pl: "", events: [], closed_en: "", closed_pl: ""}

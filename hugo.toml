@@ -61,7 +61,7 @@ enableGitInfo = true
   [params.affiliates]
     [params.affiliates.discovercars]
       name = "DiscoverCars"
-      id = "TODO_PARTNER_ID"
+      id = "sibilian"
       param = "a_aid"
     [params.affiliates.booking]
       name = "Booking.com"

@@ -19,6 +19,10 @@
 {{ if $ads -}}
   {{- if $pl }}Na stronach wyświetlamy reklamy Google AdSense.{{ else }}We show Google AdSense adverts on our pages.{{ end -}}
 {{- else -}}
-  {{- if $pl }}Nie wyświetlamy też reklam.{{ else }}We do not show adverts either.{{ end -}}
+  {{- if $names -}}
+    {{- if $pl }}Reklam nie wyświetlamy.{{ else }}We do not show adverts.{{ end -}}
+  {{- else -}}
+    {{- if $pl }}Nie wyświetlamy też reklam.{{ else }}We do not show adverts either.{{ end -}}
+  {{- end -}}
 {{- end -}}
 </p>

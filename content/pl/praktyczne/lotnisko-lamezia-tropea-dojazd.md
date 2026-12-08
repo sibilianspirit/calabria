@@ -52,7 +52,7 @@ Jeśli lądujesz wieczorem, sprawdź godzinę ostatniego pociągu jeszcze przed 
 
 Trasa ma około 55 km i zajmuje mniej więcej godzinę. Zwykle jedzie się drogą SS18, a potem drogą nadmorską przez Pizzo i Briatico (dawna SS522), bez autostrady A2. W okolicach Ferragosto, w połowie sierpnia, dolicz więcej czasu – droga nadmorska się korkuje.
 
-Wypożyczalnie mają stanowiska na lotnisku. Ceny porównaj przed wylotem: {{< aff partner="discovercars" url="https://www.discovercars.com/italy-mainland/lamezia-terme/suf" text="wynajem samochodu na lotnisku Lamezia Terme w DiscoverCars" >}}. O kaucjach, ubezpieczeniu i parkowaniu w Tropei piszemy w poradniku [Wynajem samochodu](/pl/praktyczne/wynajem-samochodu/).
+Wypożyczalnie mają stanowiska na lotnisku. Ceny porównaj przed wylotem: {{< aff partner="discovercars" url="https://www.discovercars.com/pl/italy-mainland/lamezia-terme/suf" text="wynajem samochodu na lotnisku Lamezia Terme w DiscoverCars" >}}. O kaucjach, ubezpieczeniu i parkowaniu w Tropei piszemy w poradniku [Wynajem samochodu](/pl/praktyczne/wynajem-samochodu/).
 
 ## Taksówka i prywatny transfer {#taksowka-transfer}
 

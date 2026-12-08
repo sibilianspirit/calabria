@@ -1,0 +1,20 @@
+{{- /* Skrypt Travelpayouts (potwierdzenie własności strony w panelu partnera; kod wklejony przez właściciela 8.12.2026).
+       To nie jest sam znacznik weryfikacyjny: skrypt doładowuje moduł, który – zależnie od ustawień w panelu
+       Travelpayouts – może podmieniać linki do marek partnerskich na linki tp.media i wstawiać widżety,
+       a treść strony wysyła na serwery Travelpayouts. Dlatego:
+         – [params.travelpayouts] script = false wyłącza go w całym serwisie,
+         – scope = "home" ładuje go tylko na stronie głównej (PL i EN), scope = "all" – wszędzie.
+       Linki partnerskie w treści idą przez shortcode aff (deeplink w [params.affiliates]) i tego skryptu nie potrzebują.
+       Nie rozszerzać na "all" bez sprawdzenia w przeglądarce, że linki z a_aid (DiscoverCars) zostają nietknięte. */ -}}
+{{- $tp := site.Params.travelpayouts | default dict -}}
+{{- if and $tp.script (or (eq $tp.scope "all") .IsHome) }}
+<script nowprocket data-noptimize="1" data-cfasync="false" data-wpfc-render="false" seraph-accel-crit="1" data-no-defer="1" data-cmp-ab="2">
+  (function () {
+      var script = document.createElement("script");
+      script.async = 1;
+      script.setAttribute("data-cmp-ab","2");
+      script.src = 'https://emrldtp.com/NjE0MDM0.js?t=614034';
+      document.head.appendChild(script);
+  })();
+</script>
+{{- end -}}

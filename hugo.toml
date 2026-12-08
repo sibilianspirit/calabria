@@ -51,6 +51,12 @@ enableGitInfo = true
   [params.stayBox]
     enabled = false
 
+  # ── Skrypt Travelpayouts (potwierdzenie strony w panelu; opis w partialu head-travelpayouts.html) ──
+  # scope: "home" = tylko strona główna, "all" = wszystkie strony. script = false wyłącza całkiem.
+  [params.travelpayouts]
+    script = true
+    scope = "home"
+
   # ── Partnerzy afiliacyjni (shortcode aff) ────────────────────────────
   # id = TODO_… → link renderuje się jako zwykły link zewnętrzny, bez „sponsored” i bez notki.
   # Po wpisaniu prawdziwego id: rel="sponsored nofollow noopener" + notka o linkach afiliacyjnych

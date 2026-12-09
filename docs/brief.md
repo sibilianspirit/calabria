@@ -159,3 +159,4 @@ Rozbuduj `/practical/`:
 - Polityka prywatności PL+EN napisana jako wersja robocza (`/pl/polityka-prywatnosci/`, `/privacy-policy/`, `draft: true`). Do publikacji brakuje: działającej skrzynki `contact@bestofcalabria.com`, imienia i nazwiska administratora oraz kraju, decyzji o skrypcie Travelpayouts, akceptacji tekstu. Lista warunków: CLAUDE.md, „Stan 2026-12-09”.
 - Poczta: domena nie ma rekordów MX; Email Routing włącza właściciel w panelu Cloudflare (z tego komputera wrangler widzi inne konto).
 - Nadal przed AdSense: wybór CMP, decyzja o licencji Open-Meteo.
+- **9.12.2026, później:** polityka prywatności opublikowana PL+EN (administrator: Karina Wiśniewska), link w stopce; poczta `contact@bestofcalabria.com` działa (Cloudflare Email Routing); skrypt Travelpayouts wyłączony (`script = false`). Stan i sposób cofnięcia: CLAUDE.md, „Stan 2026-12-09 (2)”.

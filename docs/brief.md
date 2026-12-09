@@ -151,3 +151,11 @@ Rozbuduj `/practical/`:
 - Nie generuj masowo stron bez danych (ryzyko „scaled content abuse”).
 - Nie wpisuj prawdziwych ID partnerów ani kodu AdSense – zostaw placeholdery.
 - Nie usuwaj istniejących treści i tłumaczeń PL.
+
+
+## Postęp 9.12.2026 – przygotowanie do kroku 4 (AdSense)
+
+- Filmy YouTube ładują się z `youtube-nocookie.com` – strony z filmem nie zapisują już plików cookie (zmierzone na produkcji).
+- Polityka prywatności PL+EN napisana jako wersja robocza (`/pl/polityka-prywatnosci/`, `/privacy-policy/`, `draft: true`). Do publikacji brakuje: działającej skrzynki `contact@bestofcalabria.com`, imienia i nazwiska administratora oraz kraju, decyzji o skrypcie Travelpayouts, akceptacji tekstu. Lista warunków: CLAUDE.md, „Stan 2026-12-09”.
+- Poczta: domena nie ma rekordów MX; Email Routing włącza właściciel w panelu Cloudflare (z tego komputera wrangler widzi inne konto).
+- Nadal przed AdSense: wybór CMP, decyzja o licencji Open-Meteo.

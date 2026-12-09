@@ -54,7 +54,7 @@ enableGitInfo = true
   # ── Skrypt Travelpayouts (potwierdzenie strony w panelu; opis w partialu head-travelpayouts.html) ──
   # scope: "home" = tylko strona główna, "all" = wszystkie strony. script = false wyłącza całkiem.
   [params.travelpayouts]
-    script = true
+    script = false
     scope = "home"
 
   # ── Partnerzy afiliacyjni (shortcode aff) ────────────────────────────

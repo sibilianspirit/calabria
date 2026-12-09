@@ -160,3 +160,4 @@ Rozbuduj `/practical/`:
 - Poczta: domena nie ma rekordów MX; Email Routing włącza właściciel w panelu Cloudflare (z tego komputera wrangler widzi inne konto).
 - Nadal przed AdSense: wybór CMP, decyzja o licencji Open-Meteo.
 - **9.12.2026, później:** polityka prywatności opublikowana PL+EN (administrator: Karina Wiśniewska), link w stopce; poczta `contact@bestofcalabria.com` działa (Cloudflare Email Routing); skrypt Travelpayouts wyłączony (`script = false`). Stan i sposób cofnięcia: CLAUDE.md, „Stan 2026-12-09 (2)”.
+- **9.12.2026, krok 3 wstrzymany:** Travelpayouts odrzucił projekt w przeglądzie programów dodatkowych (m.in. Booking.com i GetYourGuide) – za mały ruch; ponowny wniosek po trzech kolejnych miesiącach stabilnego ruchu, czyli najwcześniej w marcu 2027. Szczegóły: CLAUDE.md, „Stan 2026-12-09 (3)”.

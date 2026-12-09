@@ -32,6 +32,10 @@
   {{- $i = add $i 1 -}}
 {{- end -}}
 
+{{- /* 5. Filmy YouTube w trybie rozszerzonej prywatności: odtwarzacz z youtube-nocookie.com nie ustawia
+       plików cookie przy samym załadowaniu ramki (pomiar 9.12.2026: 0 cookie zamiast 5, bez doubleclick.net). */ -}}
+{{- $content = replace $content "https://www.youtube.com/embed/" "https://www.youtube-nocookie.com/embed/" -}}
+
 {{- /* 4. Ramka „Gdzie spać” na stronach miejscowości */ -}}
 {{- with partial "stay-box.html" $page -}}
   {{- if in $content `<div class="boc-nearby-box"` -}}
@@ -45,7 +49,7 @@
 
 {{- /* 3. Sloty reklamowe (przed notką, żeby notka nie liczyła się jako akapit wstępu) */ -}}
 {{- $ads := site.Params.ads | default dict -}}
-{{- $noAds := slice "about" "contact" "partnership" "affiliate-disclosure" "o-nas" "kontakt" "wspolpraca" "linki-afiliacyjne" -}}
+{{- $noAds := slice "about" "contact" "partnership" "affiliate-disclosure" "o-nas" "kontakt" "wspolpraca" "linki-afiliacyjne" "privacy-policy" "polityka-prywatnosci" -}}
 {{- if and $ads.enabled (ne $page.Params.ads false) (not (in $noAds $page.Section)) -}}
   {{- /* Znacznik przed każdym nagłówkiem sekcji; nagłówki ramek (class="boc-…") pomijamy. */ -}}
   {{- $mark := "<!--boc-h2-->" -}}

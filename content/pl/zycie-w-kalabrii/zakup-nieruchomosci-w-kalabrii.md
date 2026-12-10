@@ -2,7 +2,6 @@
 title: "Zakup nieruchomości w Kalabrii przez cudzoziemca"
 slug: zakup-nieruchomosci-w-kalabrii
 date: 2026-12-10
-draft: true
 fb: false
 translationKey: living-buying-property
 image: /images/own/tropea-klif-arkady.webp
@@ -102,7 +101,7 @@ Agenzia delle Entrate opisuje też warunki dotyczące innych nieruchomości, kt�
 
 Ulgę traci się między innymi wtedy, gdy nie przeniesiesz zameldowania w terminie albo sprzedasz dom przed upływem pięciu lat i w ciągu roku nie kupisz innego na własne mieszkanie. Urząd żąda wtedy dopłaty zaoszczędzonego podatku z odsetkami oraz kary w wysokości 30% tego podatku.
 
-Dla kupującego z Polski wniosek jest prosty: dom na wakacje to stawka 9%, a dom, do którego się przeprowadzasz, to 2%. Jeśli przenosisz się na emeryturę, sprawdź też [zryczałtowany podatek 7% od dochodów zagranicznych](/pl/zycie-w-kalabrii/podatek-7-procent-kalabria/) – zależy on od wielkości gminy, w której zamieszkasz.
+Dla kupującego z Polski wniosek jest prosty: dom na wakacje to stawka 9%, a dom, do którego się przeprowadzasz, to 2%. Jeśli przenosisz się na emeryturę, sprawdź też [zryczałtowany podatek 7% od dochodów zagranicznych](/pl/zycie-w-kalabrii/podatek-7-procent-kalabria/) – zależy on od wielkości gminy, w której zamieszkasz. Formalności po przyjeździe opisujemy w [liście kontrolnej przeprowadzki](/pl/zycie-w-kalabrii/przeprowadzka-do-kalabrii-lista/).
 
 ## Po zakupie: podatek IMU {#imu}
 

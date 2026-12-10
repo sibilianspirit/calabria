@@ -83,6 +83,8 @@ W tabeli są miejscowości, które opisujemy w przewodnikach, z liczbą mieszka�
 
 {{< flat-tax-towns >}}
 
+Jeśli planujesz przeprowadzkę, zobacz też [listę kontrolną przeprowadzki do Kalabrii](/pl/zycie-w-kalabrii/przeprowadzka-do-kalabrii-lista/) i poradnik o [zakupie nieruchomości](/pl/zycie-w-kalabrii/zakup-nieruchomosci-w-kalabrii/).
+
 <div class="boc-faq-box">
 <h2 id="faq" class="boc-section-title">Najczęstsze pytania</h2>
 <details><summary>Czy 7% dotyczy tylko emerytury?</summary><p>Nie. Ustawa mówi o dochodach każdego rodzaju uzyskanych za granicą, więc ulga obejmuje zagraniczną emeryturę i inne dochody zagraniczne, na przykład czynsz, dywidendy i odsetki.</p></details>

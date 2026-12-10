@@ -2,7 +2,6 @@
 title: "Przeprowadzka do Kalabrii: lista kontrolna"
 slug: przeprowadzka-do-kalabrii-lista
 date: 2026-12-10
-draft: true
 fb: false
 translationKey: living-moving-checklist
 image: /images/own/tropea-klif-arkady.webp
@@ -33,7 +32,7 @@ description: "Przeprowadzka do Kalabrii krok po kroku: zameldowanie w gminie, do
 - **Emeryt lub rencista: wniosek o dokument S1.** Na podstawie dokumentu S1 rejestrujesz się we włoskiej służbie zdrowia jako osoba ubezpieczona w Polsce. NFZ wydaje go osobom, które mają prawo do świadczeń w Polsce i nie stracą go po przeprowadzce. Wniosek wysyła się do właściwego oddziału wojewódzkiego NFZ; może to zrobić także osoba upoważniona.
 - **Zgłoszenie wyjazdu.** Jeśli wyjeżdżasz na stałe albo na dłużej niż sześć miesięcy, zgłoś wyjazd najpóźniej w dniu, w którym opuszczasz Polskę – przez internet albo w urzędzie gminy.
 - **Zawiadomienie ZUS.** Zmianę miejsca zamieszkania zgłasza się do ZUS za pośrednictwem płatnika składek. Dla emeryta i rencisty płatnikiem jest ZUS, jeśli to on wypłaca świadczenie.
-- **Włoski numer podatkowy.** *Codice fiscale* jest potrzebny między innymi do umowy najmu i zakupu domu. Nadaje go włoski urząd skarbowy, Agenzia delle Entrate; wniosek składa się na formularzu AA4/8.
+- **Włoski numer podatkowy.** *Codice fiscale* jest potrzebny między innymi do umowy najmu i [zakupu domu](/pl/zycie-w-kalabrii/zakup-nieruchomosci-w-kalabrii/). Nadaje go włoski urząd skarbowy, Agenzia delle Entrate; wniosek składa się na formularzu AA4/8.
 - **Dokumenty.** Do zameldowania potrzebujesz ważnego paszportu albo dowodu osobistego oraz dokumentów opisanych w następnym punkcie. O to, w jakiej formie gmina przyjmie polskie akty stanu cywilnego, zapytaj w jej urzędzie przed wyjazdem.
 
 ## Zameldowanie w gminie {#zameldowanie}

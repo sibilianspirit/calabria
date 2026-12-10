@@ -77,6 +77,8 @@ The table shows the towns we describe in our guides, with their resident populat
 
 {{< flat-tax-towns >}}
 
+If you are planning the move, see also our [checklist for moving to Calabria](/living/moving-to-calabria-checklist/) and the guide to [buying property](/living/buying-property-calabria-foreigner/).
+
 <div class="boc-faq-box">
 <h2 id="faq" class="boc-section-title">Frequently asked questions</h2>
 <details><summary>Does the 7% apply only to the pension?</summary><p>No. The law refers to income of any category produced abroad, so the option covers the foreign pension and other foreign income such as rent, dividends and interest.</p></details>

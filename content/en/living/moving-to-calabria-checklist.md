@@ -2,7 +2,6 @@
 title: "Moving to Calabria: a checklist"
 slug: moving-to-calabria-checklist
 date: 2026-12-10
-draft: true
 translationKey: living-moving-checklist
 image: /images/own/tropea-klif-arkady.webp
 description: "Moving to Calabria as an EU citizen, step by step: registering with the municipality, the S1 form for pensioners, driving licence, a car on foreign plates and tax residence."
@@ -30,7 +29,7 @@ description: "Moving to Calabria as an EU citizen, step by step: registering wit
 
 - **Pensioners: ask about the S1 form.** The S1 form lets you register for healthcare in the country where you live on the strength of your insurance in another EU country. You request it from the health insurance institution in the country that pays your pension and register it with the local health institution after you arrive.
 - **Your home country’s formalities.** Check whether you must report your departure or change of address, and tell the body that pays your pension.
-- **The Italian tax code.** You need a *codice fiscale* for a rental contract and a house purchase, among other things. It is issued by the Italian tax authority, the Agenzia delle Entrate; the application is made on form AA4/8.
+- **The Italian tax code.** You need a *codice fiscale* for a rental contract and a [house purchase](/living/buying-property-calabria-foreigner/), among other things. It is issued by the Italian tax authority, the Agenzia delle Entrate; the application is made on form AA4/8.
 - **Documents.** To register you need a valid passport or identity card and the documents described in the next section. Ask the municipality before you move in what form it accepts civil-status certificates from your country.
 
 ## Registering with the municipality {#registration}

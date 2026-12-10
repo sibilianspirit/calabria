@@ -2,7 +2,6 @@
 title: "Buying property in Calabria as a foreigner"
 slug: buying-property-calabria-foreigner
 date: 2026-12-10
-draft: true
 translationKey: living-buying-property
 image: /images/own/tropea-klif-arkady.webp
 description: "How to buy a house in Calabria: who can buy, the codice fiscale, the preliminary contract, purchase taxes at the notary (9% or 2%), the prezzo-valore rule and IMU property tax."
@@ -101,7 +100,7 @@ The Agenzia delle Entrate also sets conditions about other property you already 
 
 You lose the relief if, among other things, you do not move your registered residence in time, or you sell the home within five years and do not buy another to live in within a year. The tax office then demands the tax you saved, with interest, plus a penalty of 30% of that tax.
 
-For a buyer from abroad the conclusion is simple: a holiday home means the 9% rate, and a home you move into means 2%. If you are retiring to Calabria, look also at the [7% flat tax on foreign income](/living/7-percent-flat-tax-calabria/) – it depends on the size of the municipality you settle in.
+For a buyer from abroad the conclusion is simple: a holiday home means the 9% rate, and a home you move into means 2%. If you are retiring to Calabria, look also at the [7% flat tax on foreign income](/living/7-percent-flat-tax-calabria/) – it depends on the size of the municipality you settle in. The formalities after you arrive are in our [moving checklist](/living/moving-to-calabria-checklist/).
 
 ## After the purchase: IMU {#imu}
 

@@ -2,7 +2,6 @@
 title: "Skąd się wzięła ’Ndrangheta – legenda i fakty"
 slug: "skad-sie-wziela-ndrangheta"
 date: 2026-12-10
-draft: true
 translationKey: "blog-skad-sie-wziela-ndrangheta"
 image: "/images/commons/blog-skad-sie-wziela-ndrangheta-1.webp"
 description: "Skąd się wzięła ’Ndrangheta? Legenda o trzech hiszpańskich rycerzach, pierwsze procesy z XIX wieku, spór o pochodzenie nazwy i wyrok z 2016 r. – co jest mitem, a co faktem."

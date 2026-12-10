@@ -2,7 +2,6 @@
 title: "Where did the ’Ndrangheta come from? The legend and the facts"
 slug: "origins-of-the-ndrangheta"
 date: 2026-12-10
-draft: true
 translationKey: "blog-skad-sie-wziela-ndrangheta"
 image: "/images/commons/blog-skad-sie-wziela-ndrangheta-1.webp"
 description: "The origins of the ’Ndrangheta: the legend of three Spanish knights, the first trials of the 19th century, the dispute over the name and the 2016 ruling – myth and fact side by side."

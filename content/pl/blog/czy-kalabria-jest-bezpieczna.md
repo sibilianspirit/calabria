@@ -151,6 +151,8 @@ Jednolity numer 112 uruchomiono w Kalabrii w grudniu 2023 r. i w kolejnych miesi
 
 Kradzież dokumentów zgłoś na posterunku karabinierów lub policji i poproś o kopię protokołu (*denuncia*) – będzie potrzebna do ubezpieczenia i do wyrobienia paszportu tymczasowego. Kalabria podlega Wydziałowi Konsularnemu Ambasady RP w Rzymie. Przed wyjazdem warto zarejestrować podróż w serwisie MSZ Odyseusz.
 
+Skąd wzięła się sama organizacja i jej nazwa, opisujemy we wpisie [Skąd się wzięła ’Ndrangheta – legenda i fakty](/pl/blog/skad-sie-wziela-ndrangheta/).
+
 Jeśli dopiero planujesz wyjazd, zajrzyj do zestawienia [25 miejsc, które warto zobaczyć w Kalabrii](/pl/blog/kalabria-co-zobaczyc/), i do poradnika o [noclegach](/pl/praktyczne/noclegi/).
 
 <div class="boc-faq-box">

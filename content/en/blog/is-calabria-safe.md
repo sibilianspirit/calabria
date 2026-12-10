@@ -151,6 +151,8 @@ The single 112 number was switched on in Calabria in December 2023 and extended 
 
 Report stolen documents at a Carabinieri or police station and ask for a copy of the report (*denuncia*) – you will need it for your insurer and for an emergency travel document. Your embassy in Rome handles consular matters for Calabria.
 
+Where the organisation and its name come from is a separate story, told in [Where did the ’Ndrangheta come from? The legend and the facts](/blog/origins-of-the-ndrangheta/).
+
 If you are still at the planning stage, have a look at our list of [25 places worth the trip in Calabria](/blog/things-to-do-in-calabria/) and the guide to [where to stay](/practical/accommodation/).
 
 <div class="boc-faq-box">

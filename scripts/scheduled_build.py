@@ -72,7 +72,8 @@ def due_posts(content_root: Path = CONTENT_ROOT, today: date | None = None) -> l
 def recent_attempts() -> int:
     """Ile pustych commitów publikacyjnych zrobiono w oknie – zabezpieczenie przed zapętleniem."""
     out = subprocess.run(
-        ["git", "log", f"--since={WINDOW_DAYS} days ago", f"--grep=^{COMMIT_PREFIX}", "--oneline"],
+        # z dwukropkiem: tylko puste commity tego skryptu, nie zwykłe commity o podobnym tytule
+        ["git", "log", f"--since={WINDOW_DAYS} days ago", f"--grep=^{COMMIT_PREFIX}: ", "--oneline"],
         capture_output=True, text=True,
     )
     return len([line for line in out.stdout.splitlines() if line.strip()])

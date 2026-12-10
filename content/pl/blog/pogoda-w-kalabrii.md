@@ -116,7 +116,7 @@ Czasem nad Kalabrię dociera scirocco – gorący wiatr z Afryki, który przynos
 
 ## Jesień (wrzesień–listopad) {#jesien}
 
-Wrzesień w Kalabrii to wciąż lato: 26–28°C w dzień i morze o temperaturze około 26°C. **Dla wielu osób to najlepszy miesiąc na wakacje w Kalabrii** – woda jest najcieplejsza w roku, a włoscy turyści wyjeżdżają po pierwszym tygodniu miesiąca, przed początkiem roku szkolnego. Pod koniec września pojawiają się pierwsze jesienne burze.
+Wrzesień w Kalabrii to wciąż lato: 26–28°C w dzień i morze o temperaturze około 26°C. **Dla wielu osób to najlepszy miesiąc na wakacje w Kalabrii** – woda jest wciąż bardzo ciepła, a włoscy turyści wyjeżdżają po pierwszym tygodniu miesiąca, przed początkiem roku szkolnego. Pod koniec września pojawiają się pierwsze jesienne burze.
 
 Październik jest ciepły (22–23°C) i nadal pozwala na kąpiele, bo morze ma 23–24°C. Trzeba jednak liczyć się z deszczowymi dniami, a na wybrzeżu jońskim – z krótkimi, ale intensywnymi ulewami. W Soverato październik jest średnio najbardziej mokrym miesiącem jesieni. Część płatnych kąpielisk (wł. *lidi*) kończy sezon już w drugiej połowie września.
 
@@ -153,7 +153,7 @@ Nie ma jednego „najlepszego” terminu – wszystko zależy od tego, po co jed
 <tr><td>Niskie ceny, spokój</td><td>kwiecień, maj, październik</td><td>część kurortów już lub jeszcze zamknięta</td></tr>
 </tbody></table></figure>
 
-Jeśli masz wolny wybór, celuj w **drugą połowę maja lub pierwszą połowę września**. Planując trasę, zajrzyj też do przewodników [jak dojechać do Kalabrii](/pl/praktyczne/jak-dojechac/) i [gdzie szukać noclegów](/pl/praktyczne/noclegi/).
+Jeśli masz wolny wybór, celuj w **drugą połowę maja lub pierwszą połowę września**. Planując trasę, zajrzyj też do przewodników [jak dojechać do Kalabrii](/pl/praktyczne/jak-dojechac/) i [gdzie szukać noclegów](/pl/praktyczne/noclegi/). Każdy miesiąc osobno – z temperaturami, opadami i wydarzeniami – opisujemy w dziale [Kiedy jechać do Kalabrii](/pl/kiedy-jechac/).
 
 <div class="boc-faq-box">
 <h2 class="boc-section-title">Najczęściej zadawane pytania</h2>

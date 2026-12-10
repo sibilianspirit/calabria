@@ -6,19 +6,464 @@
 #   2) miesiąc ma intro_en i intro_pl (bez tekstu byłaby samą tabelą – cienka treść).
 # W podglądzie roboczym (hugo -D) budują się wszystkie, z widocznym znacznikiem braków.
 #
-# events: tylko wydarzenia ze źródłem. Pola: name_en, name_pl, when_en, when_pl, url (strona serwisu albo źródło).
+# intro_*: liczby muszą zgadzać się z tabelą na stronie (zaokrąglenia jak w szablonie);
+#   stwierdzenia opisowe tylko takie, jakie są we wpisie „Pogoda w Kalabrii miesiąc po miesiącu”.
+# events: tylko wydarzenia ze źródłem (wpis „Kalendarz świąt i festiwali”). Pola: name_en, name_pl,
+#   when_en, when_pl, url_en, url_pl (strona serwisu; pomijamy, gdy jej nie ma). Daty stałe bez dnia
+#   tygodnia; daty ruchome zawsze z rokiem.
 # closed_en / closed_pl: co jest zamknięte poza sezonem – tylko ze źródłem; puste = sekcja się nie pokazuje.
-publish: false
+publish: true
 months:
-  - {num: 1,  slug_en: calabria-in-january,   slug_pl: kalabria-w-styczniu,      name_en: January,   name_pl: styczeń,     in_pl: "w styczniu",     intro_en: "", intro_pl: "", events: [], closed_en: "", closed_pl: ""}
-  - {num: 2,  slug_en: calabria-in-february,  slug_pl: kalabria-w-lutym,         name_en: February,  name_pl: luty,        in_pl: "w lutym",        intro_en: "", intro_pl: "", events: [], closed_en: "", closed_pl: ""}
-  - {num: 3,  slug_en: calabria-in-march,     slug_pl: kalabria-w-marcu,         name_en: March,     name_pl: marzec,      in_pl: "w marcu",        intro_en: "", intro_pl: "", events: [], closed_en: "", closed_pl: ""}
-  - {num: 4,  slug_en: calabria-in-april,     slug_pl: kalabria-w-kwietniu,      name_en: April,     name_pl: kwiecień,    in_pl: "w kwietniu",     intro_en: "", intro_pl: "", events: [], closed_en: "", closed_pl: ""}
-  - {num: 5,  slug_en: calabria-in-may,       slug_pl: kalabria-w-maju,          name_en: May,       name_pl: maj,         in_pl: "w maju",         intro_en: "", intro_pl: "", events: [], closed_en: "", closed_pl: ""}
-  - {num: 6,  slug_en: calabria-in-june,      slug_pl: kalabria-w-czerwcu,       name_en: June,      name_pl: czerwiec,    in_pl: "w czerwcu",      intro_en: "", intro_pl: "", events: [], closed_en: "", closed_pl: ""}
-  - {num: 7,  slug_en: calabria-in-july,      slug_pl: kalabria-w-lipcu,         name_en: July,      name_pl: lipiec,      in_pl: "w lipcu",        intro_en: "", intro_pl: "", events: [], closed_en: "", closed_pl: ""}
-  - {num: 8,  slug_en: calabria-in-august,    slug_pl: kalabria-w-sierpniu,      name_en: August,    name_pl: sierpień,    in_pl: "w sierpniu",     intro_en: "", intro_pl: "", events: [], closed_en: "", closed_pl: ""}
-  - {num: 9,  slug_en: calabria-in-september, slug_pl: kalabria-we-wrzesniu,     name_en: September, name_pl: wrzesień,    in_pl: "we wrześniu",    intro_en: "", intro_pl: "", events: [], closed_en: "", closed_pl: ""}
-  - {num: 10, slug_en: calabria-in-october,   slug_pl: kalabria-w-pazdzierniku,  name_en: October,   name_pl: październik, in_pl: "w październiku", intro_en: "", intro_pl: "", events: [], closed_en: "", closed_pl: ""}
-  - {num: 11, slug_en: calabria-in-november,  slug_pl: kalabria-w-listopadzie,   name_en: November,  name_pl: listopad,    in_pl: "w listopadzie",  intro_en: "", intro_pl: "", events: [], closed_en: "", closed_pl: ""}
-  - {num: 12, slug_en: calabria-in-december,  slug_pl: kalabria-w-grudniu,       name_en: December,  name_pl: grudzień,    in_pl: "w grudniu",      intro_en: "", intro_pl: "", events: [], closed_en: "", closed_pl: ""}
+  - num: 1
+    slug_en: calabria-in-january
+    slug_pl: kalabria-w-styczniu
+    name_en: January
+    name_pl: styczeń
+    in_pl: "w styczniu"
+    intro_pl: >-
+      Styczeń to najchłodniejszy miesiąc roku w Kalabrii, ale na wybrzeżu zima jest łagodna: w dzień średnio 14°C, w nocy 8–9°C.
+      To deszczowy miesiąc – na wybrzeżu spada od 92 mm opadów w Reggio Calabria do 113 mm w Tropei – a morze ma około 16°C.
+      W górach trwa prawdziwa zima: w Camigliatello Silano na <a href="/pl/natura/sila/">płaskowyżu Sila</a> jest średnio 5°C w dzień i −2°C w nocy, a gdy spadnie śnieg, można jeździć na nartach.
+      Nadmorskie kurorty są o tej porze puste, wiele hoteli i restauracji jest zamkniętych. Miasta – Reggio Calabria, Cosenza, Catanzaro – żyją normalnie.
+    intro_en: >-
+      January is the coldest month of the year in Calabria, but winter on the coast is mild: on average 14°C by day and 8–9°C at night.
+      It is a wet month – the coast gets from 92 mm of rain in Reggio Calabria to 113 mm in Tropea – and the sea is around 16°C.
+      The mountains have a real winter: Camigliatello Silano on the <a href="/nature/sila/">Sila plateau</a> averages 5°C by day and −2°C at night, and when snow falls you can ski.
+      The seaside resorts are empty at this time of year and many hotels and restaurants are closed. The cities – Reggio Calabria, Cosenza, Catanzaro – carry on as normal.
+    events:
+      - name_pl: "Nowy Rok"
+        name_en: "New Year’s Day"
+        when_pl: "1 stycznia, dzień wolny od pracy"
+        when_en: "1 January, a public holiday"
+      - name_pl: "Trzech Króli i Befana"
+        name_en: "Epiphany and the Befana"
+        when_pl: "6 stycznia, dzień wolny od pracy; w noc z 5 na 6 stycznia dzieci dostają prezenty, a w miastach – między innymi w Reggio Calabria, Gerace, Tropei i Soverato – urządza się dla nich „wioski Befany”"
+        when_en: "6 January, a public holiday; children get presents on the night of 5–6 January, and towns including Reggio Calabria, Gerace, Tropea and Soverato set up “Befana villages” for them"
+      - name_pl: "Żywa szopka w Panettieri"
+        name_en: "Living nativity in Panettieri"
+        when_pl: "w górach prowincji Cosenza; 21. edycję zapowiedziano na dni od 25 grudnia 2026 r. do 6 stycznia 2027 r."
+        when_en: "in the mountains of Cosenza province; the 21st edition was announced for 25 December 2026 to 6 January 2027"
+    closed_en: ""
+    closed_pl: ""
+
+  - num: 2
+    slug_en: calabria-in-february
+    slug_pl: kalabria-w-lutym
+    name_en: February
+    name_pl: luty
+    in_pl: "w lutym"
+    intro_pl: >-
+      W lutym na wybrzeżu jest podobnie jak w styczniu: 14–15°C w dzień i około 9°C w nocy.
+      Deszczu spada mniej – 77 mm w Tropei i 72 mm w Reggio Calabria – a morze jest najzimniejsze w roku, ma około 15°C.
+      W górach nadal trwa zima: w Camigliatello Silano jest średnio 7°C w dzień i −1°C w nocy.
+      To miesiąc karnawału, z którego słynie Castrovillari pod masywem <a href="/pl/natura/pollino/">Pollino</a>. W miastach muzea są otwarte, a <a href="/pl/kierunki/reggio-calabria/museo-nazionale/">Narodowe Muzeum Archeologiczne w Reggio Calabria</a> z Brązami z Riace zwiedza się zimą bez kolejek.
+    intro_en: >-
+      February on the coast is much like January: 14–15°C by day and around 9°C at night.
+      There is less rain – 77 mm in Tropea and 72 mm in Reggio Calabria – and the sea is at its coldest of the year, around 15°C.
+      Winter continues in the mountains: Camigliatello Silano averages 7°C by day and −1°C at night.
+      This is carnival month, and the best-known carnival is in Castrovillari, below the <a href="/nature/pollino/">Pollino</a> massif. Museums in the cities are open, and in winter you can see the Riace Bronzes at the <a href="/destinations/reggio-calabria/museo-nazionale/">National Archaeological Museum in Reggio Calabria</a> without queueing.
+    events:
+      - name_pl: "Karnawał w Castrovillari"
+        name_en: "Carnival in Castrovillari"
+        when_pl: "kończy się w ostatni dzień karnawału, który w 2027 r. wypada 9 lutego; edycja 2026 trwała od 7 do 17 lutego"
+        when_en: "ends on Shrove Tuesday, which falls on 9 February in 2027; the 2026 edition ran from 7 to 17 February"
+      - name_pl: "Madonna del Pilerio w Cosenzy"
+        name_en: "Madonna del Pilerio in Cosenza"
+        when_pl: "12 lutego, święto patronki miasta"
+        when_en: "12 February, the feast of the city’s patron"
+        url_pl: "/pl/kierunki/cosenza/"
+        url_en: "/destinations/cosenza/"
+    closed_en: ""
+    closed_pl: ""
+
+  - num: 3
+    slug_en: calabria-in-march
+    slug_pl: kalabria-w-marcu
+    name_en: March
+    name_pl: marzec
+    in_pl: "w marcu"
+    intro_pl: >-
+      Marzec jest jeszcze kapryśny: około 16°C w dzień, 10°C w nocy i sporo deszczu – 96 mm w Reggio Calabria, ponad 100 mm w Tropei i Soverato.
+      Morze ma 15–16°C, więc to jeszcze nie pora na kąpiele.
+      W Camigliatello Silano na płaskowyżu Sila jest średnio 9°C w dzień i 0°C w nocy.
+      W 2027 r. na marzec przypadają Wielki Tydzień i Wielkanoc (28 marca), a z nimi procesje i obrzędy w wielu miejscowościach – opisujemy je w tekście o <a href="/pl/kultura/tradycje-i-festiwale/">tradycjach i festiwalach Kalabrii</a>.
+    intro_en: >-
+      March is still changeable: around 16°C by day, 10°C at night and plenty of rain – 96 mm in Reggio Calabria and over 100 mm in Tropea and Soverato.
+      The sea is 15–16°C, so it is not yet swimming weather.
+      Camigliatello Silano on the Sila plateau averages 9°C by day and 0°C at night.
+      In 2027 Holy Week and Easter (28 March) fall in March, bringing processions and rites to many towns – we describe them in our guide to <a href="/culture/traditions-festivals/">Calabrian traditions and festivals</a>.
+    events:
+      - name_pl: "Św. Leoluca w Vibo Valentia"
+        name_en: "St Leoluca in Vibo Valentia"
+        when_pl: "1 marca, święto patrona miasta"
+        when_en: "1 March, the feast of the city’s patron"
+      - name_pl: "Pupazze (Persefony) w Bovie"
+        name_en: "Pupazze (Persephones) in Bova"
+        when_pl: "w Niedzielę Palmową, w 2027 r. 21 marca; do katedry niesie się kobiece figury uplecione z liści oliwnych"
+        when_en: "on Palm Sunday, 21 March in 2027; female figures woven from olive leaves are carried to the cathedral"
+        url_pl: "/pl/kierunki/bova/"
+        url_en: "/destinations/bova/"
+      - name_pl: "Naca w Catanzaro"
+        name_en: "The Naca in Catanzaro"
+        when_pl: "w Wielki Piątek, w 2027 r. 26 marca; procesja z figurą zmarłego Chrystusa"
+        when_en: "on Good Friday, 26 March in 2027; a procession with the figure of the dead Christ"
+        url_pl: "/pl/kierunki/catanzaro/"
+        url_en: "/destinations/catanzaro/"
+      - name_pl: "Giudaica w Laino Borgo"
+        name_en: "The Giudaica in Laino Borgo"
+        when_pl: "w Wielki Piątek, w 2027 r. 26 marca; inscenizacja Męki Pańskiej na ulicach miasteczka w masywie Pollino"
+        when_en: "on Good Friday, 26 March in 2027; a Passion play staged in the streets of a town in the Pollino massif"
+      - name_pl: "Affruntata"
+        name_en: "The Affruntata"
+        when_pl: "w Niedzielę Wielkanocną, w 2027 r. 28 marca; „spotkanie” figur Zmartwychwstałego, Madonny i św. Jana, między innymi w miejscowościach Vibo Valentia, Briatico i Cittanova"
+        when_en: "on Easter Sunday, 28 March in 2027; the “meeting” of the figures of the Risen Christ, the Madonna and St John, in Vibo Valentia, Briatico, Cittanova and many other towns"
+      - name_pl: "Vallje w Civicie i Frascineto"
+        name_en: "The Vallje in Civita and Frascineto"
+        when_pl: "we wtorek po Wielkanocy, w 2027 r. 30 marca; tańce Arboreszów w strojach ludowych"
+        when_en: "on the Tuesday after Easter, 30 March in 2027; dances of the Arbëreshë in traditional dress"
+    closed_en: ""
+    closed_pl: ""
+
+  - num: 4
+    slug_en: calabria-in-april
+    slug_pl: kalabria-w-kwietniu
+    name_en: April
+    name_pl: kwiecień
+    in_pl: "w kwietniu"
+    intro_pl: >-
+      W kwietniu pogoda się stabilizuje: deszczu jest wyraźnie mniej niż w marcu (48–67 mm na wybrzeżu), a w dzień jest średnio 18–19°C.
+      Noce są jeszcze chłodne, 12–13°C, a morze ma 16–17°C.
+      W Camigliatello Silano na płaskowyżu Sila jest średnio 12°C w dzień i 3°C w nocy.
+      To dobra pora na zwiedzanie miasteczek i stanowisk archeologicznych, takich jak <a href="/pl/kierunki/gerace/">Gerace</a>, <a href="/pl/kierunki/stilo/">Stilo</a> czy <a href="/pl/kierunki/locri/">Locri</a>.
+    intro_en: >-
+      In April the weather settles: there is clearly less rain than in March (48–67 mm on the coast) and daytime temperatures average 18–19°C.
+      Nights are still cool, 12–13°C, and the sea is 16–17°C.
+      Camigliatello Silano on the Sila plateau averages 12°C by day and 3°C at night.
+      It is a good time for visiting hill towns and archaeological sites such as <a href="/destinations/gerace/">Gerace</a>, <a href="/destinations/stilo/">Stilo</a> and <a href="/destinations/locri/">Locri</a>.
+    events:
+      - name_pl: "Św. Franciszek z Paoli"
+        name_en: "St Francis of Paola"
+        when_pl: "2 kwietnia, wspomnienie patrona Kalabrii w Paoli"
+        when_en: "2 April, the feast day of Calabria’s patron saint, in Paola"
+      - name_pl: "Św. Jerzy w Reggio Calabria"
+        name_en: "St George in Reggio Calabria"
+        when_pl: "23 kwietnia, święto patrona miasta"
+        when_en: "23 April, the feast of the city’s patron"
+        url_pl: "/pl/kierunki/reggio-calabria/"
+        url_en: "/destinations/reggio-calabria/"
+      - name_pl: "Święto Wyzwolenia"
+        name_en: "Liberation Day"
+        when_pl: "25 kwietnia, dzień wolny od pracy"
+        when_en: "25 April, a public holiday"
+      - name_pl: "Wielkanoc"
+        name_en: "Easter"
+        when_pl: "święto ruchome; w 2027 r. wypada 28 marca, więc obrzędy Wielkiego Tygodnia odbędą się w marcu"
+        when_en: "a movable feast; in 2027 it falls on 28 March, so the Holy Week rites take place in March"
+    closed_en: ""
+    closed_pl: ""
+
+  - num: 5
+    slug_en: calabria-in-may
+    slug_pl: kalabria-w-maju
+    name_en: May
+    name_pl: maj
+    in_pl: "w maju"
+    intro_pl: >-
+      Maj to jeden z najlepszych miesięcy na zwiedzanie Kalabrii: w dzień 22–23°C, w nocy 15–16°C, a plaże są jeszcze puste.
+      Morze ma dopiero 19–20°C, więc kąpiel jest orzeźwiająca.
+      Deszcz wciąż się zdarza – na wybrzeżu spada 53–86 mm, najwięcej po stronie jońskiej.
+      W górach kwitną łąki, a w Camigliatello Silano na <a href="/pl/natura/sila/">płaskowyżu Sila</a> jest średnio 16°C w dzień i 8°C w nocy.
+    intro_en: >-
+      May is one of the best months for sightseeing in Calabria: 22–23°C by day, 15–16°C at night, and the beaches are still empty.
+      The sea is only 19–20°C, so a swim is bracing.
+      Rain is still possible – the coast gets 53–86 mm, most of it on the Ionian side.
+      Mountain meadows are in flower, and Camigliatello Silano on the <a href="/nature/sila/">Sila plateau</a> averages 16°C by day and 8°C at night.
+    events:
+      - name_pl: "Święto Pracy"
+        name_en: "Labour Day"
+        when_pl: "1 maja, dzień wolny od pracy"
+        when_en: "1 May, a public holiday"
+      - name_pl: "Święto św. Franciszka w Paoli"
+        name_en: "Feast of St Francis in Paola"
+        when_pl: "2–4 maja: zapalenie lampy wotywnej, błogosławieństwo morza płaszczem świętego i główne uroczystości"
+        when_en: "2–4 May: the lighting of the votive lamp, the blessing of the sea with the saint’s cloak and the main celebrations"
+      - name_pl: "I Tri da Cruci w Tropei"
+        name_en: "I Tri da Cruci in Tropea"
+        when_pl: "3 maja; wieczorem pali się makiety łodzi i „ognistego wielbłąda” na pamiątkę odparcia Saracenów"
+        when_en: "3 May; in the evening model boats and a “fire camel” are burned to mark the repulse of the Saracens"
+        url_pl: "/pl/kierunki/tropea/"
+        url_en: "/destinations/tropea/"
+      - name_pl: "Procesja z relikwiarzem św. Brunona w Serra San Bruno"
+        name_en: "Procession with the reliquary of St Bruno in Serra San Bruno"
+        when_pl: "w poniedziałek po Zesłaniu Ducha Świętego, w 2027 r. 17 maja"
+        when_en: "on the Monday after Pentecost, 17 May in 2027"
+      - name_pl: "Infiorata w Potenzoni (gmina Briatico)"
+        name_en: "The Infiorata in Potenzoni (municipality of Briatico)"
+        when_pl: "w Boże Ciało (we Włoszech obchodzone w niedzielę, w 2027 r. 30 maja); cztery dzielnice układają na ulicach dywany z kwiatów"
+        when_en: "on Corpus Christi (celebrated in Italy on a Sunday, 30 May in 2027); four districts lay carpets of flowers in the streets"
+    closed_en: ""
+    closed_pl: ""
+
+  - num: 6
+    slug_en: calabria-in-june
+    slug_pl: kalabria-w-czerwcu
+    name_en: June
+    name_pl: czerwiec
+    in_pl: "w czerwcu"
+    intro_pl: >-
+      Czerwiec to początek lata: 26–29°C w dzień, 20–22°C w nocy i mało deszczu (24–40 mm na wybrzeżu).
+      Morze ma już 24–25°C, a turystów jest wciąż niewielu.
+      W Camigliatello Silano na płaskowyżu Sila jest średnio 22°C w dzień i 13°C w nocy, więc na wieczory w górach warto zabrać cieplejsze ubranie.
+      Miejsca na kąpiel opisujemy w zestawieniu <a href="/pl/plaze/">najlepszych plaż Kalabrii</a>.
+    intro_en: >-
+      June is the start of summer: 26–29°C by day, 20–22°C at night and little rain (24–40 mm on the coast).
+      The sea is already 24–25°C and there are still few tourists.
+      Camigliatello Silano on the Sila plateau averages 22°C by day and 13°C at night, so pack something warmer for evenings in the mountains.
+      For places to swim, see our round-up of <a href="/nature/beaches/">the best beaches in Calabria</a>.
+    events:
+      - name_pl: "Święto Republiki"
+        name_en: "Republic Day"
+        when_pl: "2 czerwca, dzień wolny od pracy"
+        when_en: "2 June, a public holiday"
+    closed_en: ""
+    closed_pl: ""
+
+  - num: 7
+    slug_en: calabria-in-july
+    slug_pl: kalabria-w-lipcu
+    name_en: July
+    name_pl: lipiec
+    in_pl: "w lipcu"
+    intro_pl: >-
+      Lipiec jest najsuchszym miesiącem roku i jednym z dwóch najgorętszych: średnio 29°C w dzień w Tropei i 31–32°C w Reggio Calabria oraz na wybrzeżu jońskim, przy 23–25°C w nocy.
+      W Reggio Calabria w całym miesiącu spada średnio zaledwie 15 mm deszczu, a morze ma 27–28°C.
+      To jednak tylko średnie – fale upałów z temperaturami powyżej 35°C zdarzają się co roku, dlatego zwiedzanie najlepiej planować na rano i wieczór.
+      Chłodniej jest w górach: w Camigliatello Silano na <a href="/pl/natura/sila/">płaskowyżu Sila</a> średnio 25°C w dzień i 15°C w nocy.
+    intro_en: >-
+      July is the driest month of the year and one of the two hottest: on average 29°C by day in Tropea and 31–32°C in Reggio Calabria and on the Ionian coast, with 23–25°C at night.
+      Reggio Calabria gets just 15 mm of rain in the whole month on average, and the sea is 27–28°C.
+      These are only averages, though – heatwaves above 35°C occur every year, so sightseeing is best planned for the morning and evening.
+      It is cooler in the mountains: Camigliatello Silano on the <a href="/nature/sila/">Sila plateau</a> averages 25°C by day and 15°C at night.
+    events:
+      - name_pl: "Św. Witalian w Catanzaro"
+        name_en: "St Vitalian in Catanzaro"
+        when_pl: "16 lipca, święto patrona miasta"
+        when_en: "16 July, the feast of the city’s patron"
+        url_pl: "/pl/kierunki/catanzaro/"
+        url_en: "/destinations/catanzaro/"
+      - name_pl: "Sagra del pescespada w Bagnara Calabra"
+        name_en: "Sagra del pescespada in Bagnara Calabra"
+        when_pl: "święto miecznika, lipiec lub sierpień, termin zmienny; w 2026 r. 24–26 lipca"
+        when_en: "the swordfish festival, in July or August, on varying dates; 24–26 July in 2026"
+      - name_pl: "Magna Graecia Film Festival w Soverato"
+        name_en: "Magna Graecia Film Festival in Soverato"
+        when_pl: "koniec lipca; w 2026 r. od 25 lipca do 1 sierpnia"
+        when_en: "late July; 25 July to 1 August in 2026"
+      - name_pl: "Palio di Ribusa w Stilo"
+        name_en: "Palio di Ribusa in Stilo"
+        when_pl: "rekonstrukcja historyczna na przełomie lipca i sierpnia; w 2026 r. od 31 lipca do 2 sierpnia"
+        when_en: "a historical re-enactment at the turn of July and August; 31 July to 2 August in 2026"
+        url_pl: "/pl/kierunki/stilo/"
+        url_en: "/destinations/stilo/"
+    closed_en: ""
+    closed_pl: ""
+
+  - num: 8
+    slug_en: calabria-in-august
+    slug_pl: kalabria-w-sierpniu
+    name_en: August
+    name_pl: sierpień
+    in_pl: "w sierpniu"
+    intro_pl: >-
+      Sierpień to szczyt sezonu. Temperatury są takie jak w lipcu – 29°C w dzień w Tropei, 31–32°C w Reggio Calabria i Soverato – a morze ma 28°C i jest najcieplejsze w roku.
+      W okolicach Ferragosto (15 sierpnia) plaże w <a href="/pl/kierunki/tropea/">Tropei</a> i na <a href="/pl/natura/capo-vaticano/">Capo Vaticano</a> są zatłoczone, ceny noclegów najwyższe, a na nadmorskich drogach tworzą się korki.
+      W Camigliatello Silano na płaskowyżu Sila jest średnio 24°C w dzień i 15°C w nocy.
+      W sierpniu odbywa się też najwięcej świąt i sagr.
+    intro_en: >-
+      August is peak season. Temperatures match July – 29°C by day in Tropea, 31–32°C in Reggio Calabria and Soverato – and the sea is 28°C, its warmest of the year.
+      Around Ferragosto (15 August) the beaches in <a href="/destinations/tropea/">Tropea</a> and at <a href="/nature/capo-vaticano/">Capo Vaticano</a> are crowded, accommodation prices are at their highest and traffic jams build up on the coastal roads.
+      Camigliatello Silano on the Sila plateau averages 24°C by day and 15°C at night.
+      August also has more feasts and food festivals than any other month.
+    events:
+      - name_pl: "Sagra della ’Nduja w Spilindze"
+        name_en: "Sagra della ’Nduja in Spilinga"
+        when_pl: "8 sierpnia, data stała"
+        when_en: "8 August, a fixed date"
+        url_pl: "/pl/kuchnia/nduja/"
+        url_en: "/cuisine/nduja/"
+      - name_pl: "Sagra czerwonej cebuli z Tropei w Ricadi"
+        name_en: "Tropea red onion festival in Ricadi"
+        when_pl: "13 sierpnia, data stała"
+        when_en: "13 August, a fixed date"
+        url_pl: "/pl/kierunki/tropea/festiwal-czerwonej-cebuli/"
+        url_en: "/destinations/tropea/red-onion-festival/"
+      - name_pl: "Ferragosto"
+        name_en: "Ferragosto"
+        when_pl: "15 sierpnia, dzień wolny od pracy; procesje Madonny na łodziach, między innymi w Soverato, Vibo Marina i Catanzaro Lido, oraz uroczystości w sanktuarium Santa Maria dell’Isola w Tropei"
+        when_en: "15 August, a public holiday; boat processions of the Madonna in Soverato, Vibo Marina, Catanzaro Lido and elsewhere, and celebrations at the sanctuary of Santa Maria dell’Isola in Tropea"
+        url_pl: "/pl/kierunki/tropea/santa-maria-dell-isola/"
+        url_en: "/destinations/tropea/santa-maria-dell-isola/"
+      - name_pl: "San Rocco w Palmi"
+        name_en: "San Rocco in Palmi"
+        when_pl: "16 sierpnia; procesja z olbrzymami Matą i Grifonem oraz pokutnikami w cierniowych pelerynach"
+        when_en: "16 August; a procession with the giants Mata and Grifone and penitents in capes of thorns"
+      - name_pl: "San Rocco w Scilli"
+        name_en: "San Rocco in Scilla"
+        when_pl: "w weekend po 16 sierpnia, w 2027 r. 21–22 sierpnia; procesja i <em>trionfino</em>, czyli powrót figury biegiem do kościoła"
+        when_en: "on the weekend after 16 August, 21–22 August in 2027; a procession and the <em>trionfino</em>, when the statue is run back to the church"
+        url_pl: "/pl/kierunki/scilla/piazza-san-rocco/"
+        url_en: "/destinations/scilla/piazza-san-rocco/"
+      - name_pl: "Kaulonia Tarantella Festival w Caulonii"
+        name_en: "Kaulonia Tarantella Festival in Caulonia"
+        when_pl: "druga połowa sierpnia; w 2026 r. 19–22 sierpnia"
+        when_en: "the second half of August; 19–22 August in 2026"
+      - name_pl: "Roccella Jazz Festival w Roccella Jonica"
+        name_en: "Roccella Jazz Festival in Roccella Jonica"
+        when_pl: "koniec sierpnia; w 2026 r. 29–31 sierpnia"
+        when_en: "late August; 29–31 August in 2026"
+      - name_pl: "Varia di Palmi"
+        name_en: "Varia di Palmi"
+        when_pl: "święto z listy UNESCO, nie odbywa się co roku; następną edycję zapowiedziano na 29 sierpnia 2027 r."
+        when_en: "a UNESCO-listed festival that is not held every year; the next edition has been announced for 29 August 2027"
+    closed_en: ""
+    closed_pl: ""
+
+  - num: 9
+    slug_en: calabria-in-september
+    slug_pl: kalabria-we-wrzesniu
+    name_en: September
+    name_pl: wrzesień
+    in_pl: "we wrześniu"
+    intro_pl: >-
+      Wrzesień w Kalabrii to wciąż lato: 26–28°C w dzień, 20–21°C w nocy i morze o temperaturze 26–27°C, cieplejsze niż w czerwcu.
+      Włoscy turyści wyjeżdżają po pierwszym tygodniu miesiąca, więc na plażach robi się luźniej.
+      Deszczu jest więcej niż w sierpniu (62–78 mm na wybrzeżu), a pod koniec miesiąca pojawiają się pierwsze jesienne burze.
+      Część płatnych kąpielisk (wł. <em>lidi</em>) kończy sezon już w drugiej połowie września.
+      W Camigliatello Silano na płaskowyżu Sila jest średnio 20°C w dzień i 12°C w nocy.
+    intro_en: >-
+      September in Calabria is still summer: 26–28°C by day, 20–21°C at night and a sea temperature of 26–27°C, warmer than in June.
+      Italian holidaymakers leave after the first week of the month, so the beaches get quieter.
+      There is more rain than in August (62–78 mm on the coast), and the first autumn storms arrive towards the end of the month.
+      Some beach clubs (<em>lidi</em>) close for the season as early as the second half of September.
+      Camigliatello Silano on the Sila plateau averages 20°C by day and 12°C at night.
+    events:
+      - name_pl: "Madonna della Montagna w Polsi"
+        name_en: "Madonna della Montagna in Polsi"
+        when_pl: "2 września; pielgrzymka do sanktuarium w masywie Aspromonte trwa od 31 sierpnia"
+        when_en: "2 September; the pilgrimage to the sanctuary in the Aspromonte massif starts on 31 August"
+        url_pl: "/pl/natura/aspromonte/"
+        url_en: "/nature/aspromonte/"
+      - name_pl: "Madonna della Consolazione w Reggio Calabria"
+        name_en: "Madonna della Consolazione in Reggio Calabria"
+        when_pl: "procesja w drugą sobotę września, zakończenie we wtorek (w 2027 r. 11–14 września); najważniejsze święto miasta"
+        when_en: "a procession on the second Saturday of September, ending on the Tuesday (11–14 September in 2027); the city’s main feast"
+        url_pl: "/pl/kierunki/reggio-calabria/"
+        url_en: "/destinations/reggio-calabria/"
+      - name_pl: "Peperoncino Festival w Diamante"
+        name_en: "Peperoncino Festival in Diamante"
+        when_pl: "święto ostrej papryczki, we wrześniu; w 2026 r. 9–13 września"
+        when_en: "the chilli pepper festival, in September; 9–13 September in 2026"
+    closed_en: ""
+    closed_pl: ""
+
+  - num: 10
+    slug_en: calabria-in-october
+    slug_pl: kalabria-w-pazdzierniku
+    name_en: October
+    name_pl: październik
+    in_pl: "w październiku"
+    intro_pl: >-
+      Październik jest ciepły – 23°C w dzień i 17–18°C w nocy – a morze ma jeszcze 24°C, więc nadal można się kąpać.
+      Trzeba jednak liczyć się z deszczowymi dniami. Na wybrzeżu jońskim zdarzają się krótkie, intensywne ulewy: w Soverato spada średnio 140 mm, najwięcej w całym roku.
+      W Tropei i Reggio Calabria opady są niższe: 79 i 74 mm.
+      W Camigliatello Silano na <a href="/pl/natura/sila/">płaskowyżu Sila</a> jest średnio 16°C w dzień i 8°C w nocy.
+    intro_en: >-
+      October is warm – 23°C by day and 17–18°C at night – and the sea is still 24°C, so you can keep swimming.
+      Expect some rainy days, though. The Ionian coast gets short, intense downpours: Soverato averages 140 mm, its highest of the year.
+      Rainfall is lower in Tropea and Reggio Calabria, at 79 and 74 mm.
+      Camigliatello Silano on the <a href="/nature/sila/">Sila plateau</a> averages 16°C by day and 8°C at night.
+    events:
+      - name_pl: "Dzień św. Franciszka z Asyżu"
+        name_en: "Feast of St Francis of Assisi"
+        when_pl: "4 października, nowy dzień wolny od pracy w całych Włoszech"
+        when_en: "4 October, a new public holiday across Italy"
+      - name_pl: "Św. Bruno w Serra San Bruno"
+        name_en: "St Bruno in Serra San Bruno"
+        when_pl: "6 października; święto patrona i procesja ze srebrnym popiersiem"
+        when_en: "6 October; the patron’s feast, with a procession carrying his silver bust"
+      - name_pl: "Św. Dionizy w Crotone"
+        name_en: "St Dionysius in Crotone"
+        when_pl: "9 października, święto patrona miasta"
+        when_en: "9 October, the feast of the city’s patron"
+      - name_pl: "Sagra del Fungo w Camigliatello Silano"
+        name_en: "Sagra del Fungo in Camigliatello Silano"
+        when_pl: "święto grzybów w ramach cyklu „Autunno in Sila”, w październiku; w 2026 r. 10–11 października"
+        when_en: "the mushroom festival, part of the “Autunno in Sila” series, in October; 10–11 October in 2026"
+        url_pl: "/pl/natura/sila/"
+        url_en: "/nature/sila/"
+    closed_en: ""
+    closed_pl: ""
+
+  - num: 11
+    slug_en: calabria-in-november
+    slug_pl: kalabria-w-listopadzie
+    name_en: November
+    name_pl: listopad
+    in_pl: "w listopadzie"
+    intro_pl: >-
+      Listopad to najbardziej deszczowy miesiąc roku w większości regionu: średnio 152 mm opadów w Tropei, 108 mm w Reggio Calabria i 137 mm w Camigliatello Silano.
+      Temperatury są jeszcze łagodne – na wybrzeżu 19°C w dzień i 14°C w nocy – a morze ma około 21°C.
+      Na wycieczki warto wtedy wybierać miasta i muzea.
+      W górach trwa sezon na grzyby i kasztany; w Camigliatello Silano jest średnio 11°C w dzień i 5°C w nocy.
+    intro_en: >-
+      November is the wettest month of the year in most of the region: on average 152 mm of rain in Tropea, 108 mm in Reggio Calabria and 137 mm in Camigliatello Silano.
+      Temperatures are still mild – 19°C by day and 14°C at night on the coast – and the sea is around 21°C.
+      For day trips, cities and museums are the better choice.
+      In the mountains it is mushroom and chestnut season; Camigliatello Silano averages 11°C by day and 5°C at night.
+    events:
+      - name_pl: "Wszystkich Świętych"
+        name_en: "All Saints’ Day"
+        when_pl: "1 listopada, dzień wolny od pracy"
+        when_en: "1 November, a public holiday"
+      - name_pl: "Święto kasztanów w Parenti"
+        name_en: "Chestnut festival in Parenti"
+        when_pl: "z jarmarkiem bożonarodzeniowym, w listopadzie; w 2026 r. 21–22 listopada"
+        when_en: "with a Christmas market, in November; 21–22 November in 2026"
+    closed_en: ""
+    closed_pl: ""
+
+  - num: 12
+    slug_en: calabria-in-december
+    slug_pl: kalabria-w-grudniu
+    name_en: December
+    name_pl: grudzień
+    in_pl: "w grudniu"
+    intro_pl: >-
+      W grudniu na wybrzeżu jest 15–16°C w dzień i 10–11°C w nocy, a morze ma 17–18°C.
+      To deszczowa i wietrzna pora roku (77–117 mm opadów na wybrzeżu), a podczas sztormów fale rozbijają się o nabrzeża <a href="/pl/kierunki/scilla/">Scilli</a> i Tropei.
+      W Camigliatello Silano na płaskowyżu Sila jest średnio 7°C w dzień i 1°C w nocy.
+      Kurorty są puste, ale miasta żyją świętami: od 8 grudnia do 6 stycznia trwa czas kolędowania po ulicach, a w noc wigilijną przed kościołami płoną ogniska.
+    intro_en: >-
+      In December the coast sees 15–16°C by day and 10–11°C at night, and the sea is 17–18°C.
+      It is a wet and windy time of year (77–117 mm of rain on the coast), and during storms the waves break over the seafronts of <a href="/destinations/scilla/">Scilla</a> and Tropea.
+      Camigliatello Silano on the Sila plateau averages 7°C by day and 1°C at night.
+      The resorts are empty, but the towns are busy with Christmas: from 8 December to 6 January carol singers go through the streets, and on Christmas Eve bonfires burn outside the churches.
+    events:
+      - name_pl: "Niepokalane Poczęcie"
+        name_en: "Immaculate Conception"
+        when_pl: "8 grudnia, dzień wolny od pracy; początek czasu <em>striny</em>, czyli kolędowania po ulicach"
+        when_en: "8 December, a public holiday; the start of the <em>strina</em> season of carol singing in the streets"
+      - name_pl: "Boże Narodzenie i dzień św. Szczepana"
+        name_en: "Christmas Day and St Stephen’s Day"
+        when_pl: "25 i 26 grudnia, dni wolne od pracy"
+        when_en: "25 and 26 December, public holidays"
+      - name_pl: "Żywa szopka w Panettieri"
+        name_en: "Living nativity in Panettieri"
+        when_pl: "w górach prowincji Cosenza; 21. edycję zapowiedziano na dni od 25 grudnia 2026 r. do 6 stycznia 2027 r."
+        when_en: "in the mountains of Cosenza province; the 21st edition was announced for 25 December 2026 to 6 January 2027"
+      - name_pl: "Sylwester"
+        name_en: "New Year’s Eve"
+        when_pl: "31 grudnia; większe miasta organizują koncerty na placach, a programy ogłasza się zwykle w grudniu"
+        when_en: "31 December; the larger cities put on concerts in their squares, with programmes usually announced in December"
+    closed_en: ""
+    closed_pl: ""

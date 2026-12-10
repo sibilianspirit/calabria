@@ -27,7 +27,7 @@ description: "The 7% substitute tax on foreign income for pensioners who move to
 
 ## What the 7% regime is {#what-it-is}
 
-The scheme is set out in Article 24-ter of the Italian income tax code (TUIR). It was introduced by the 2019 Budget Law (Law 145/2018). A person who receives a pension from a foreign payer and moves their tax residence to an eligible town can opt for a substitute tax of 7% on income of any category produced abroad. That means the pension itself and also other foreign income, such as rent, dividends or interest.
+The scheme is set out in Article 24-ter of the Italian income tax code (TUIR). It was introduced by the 2019 Budget Law (Law 145/2018). From 1 January 2027 the TUIR is replaced by a new consolidated income tax act (Legislative Decree 117 of 19 June 2026), and the scheme moves to its Article 247. The conditions described below – the 30,000-resident limit, the 7% rate, five years without Italian tax residence and nine further years of relief – are the same in the new provision; what changes is the article number that tax offices and advisers refer to. A person who receives a pension from a foreign payer and moves their tax residence to an eligible town can opt for a substitute tax of 7% on income of any category produced abroad. That means the pension itself and also other foreign income, such as rent, dividends or interest.
 
 The 7% replaces Italian income tax (IRPEF) on that foreign income. The option does not change how income produced in Italy is taxed.
 
@@ -90,7 +90,8 @@ The table shows the towns we describe in our guides, with their resident populat
 <h2 class="boc-section-title">Sources</h2>
 <p class="boc-sources-intro">We checked the information in this article against the following sources:</p>
 <ul class="boc-sources-list">
-  <li><a href="https://www.normattiva.it/uri-res/N2Ls?urn:nir:presidente.repubblica:decreto:1986-12-22;917~art24ter!vig=" target="_blank" rel="noopener nofollow">Normattiva – TUIR, Article 24-ter</a> <span class="boc-source-note">– text in force (conditions, 7% rate, nine further tax years, 30,000 residents)</span></li>
+  <li><a href="https://www.normattiva.it/uri-res/N2Ls?urn:nir:presidente.repubblica:decreto:1986-12-22;917~art24ter!vig=2026-12-31" target="_blank" rel="noopener nofollow">Normattiva – TUIR, Article 24-ter</a> <span class="boc-source-note">– text in force until 31 December 2026 (conditions, 7% rate, nine further tax years, 30,000 residents)</span></li>
+  <li><a href="https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2026-06-19;117" target="_blank" rel="noopener nofollow">Normattiva – Legislative Decree 117 of 19 June 2026</a> <span class="boc-source-note">– the new consolidated income tax act: the scheme in Article 247, repeal of Articles 1–191 of the TUIR, applicable from 1 January 2027 (Article 377); checked on 10 December 2026</span></li>
   <li><a href="https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:2026-03-11;34~art26" target="_blank" rel="noopener nofollow">Normattiva – Law 34 of 11 March 2026, Article 26</a> <span class="boc-source-note">– limit raised from 20,000 to 30,000; in force from 7 April 2026</span></li>
   <li><a href="https://www.gazzettaufficiale.it/eli/id/2026/03/23/26G00050/sg" target="_blank" rel="noopener nofollow">Gazzetta Ufficiale no. 68 of 23 March 2026</a> <span class="boc-source-note">– publication of Law 34/2026</span></li>
   <li><a href="https://www.agenziaentrate.gov.it/portale/schede/agevolazioni/regime-opzionale-per-i-pensionati-esteri-che-cose-cittadini" target="_blank" rel="noopener nofollow">Agenzia delle Entrate – Regime opzionale per i pensionati esteri</a> <span class="boc-source-note">– regions, population rule, page updated 8 May 2026</span></li>

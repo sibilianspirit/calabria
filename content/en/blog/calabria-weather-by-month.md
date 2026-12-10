@@ -116,7 +116,7 @@ Now and then the scirocco reaches Calabria – a hot wind from Africa that bring
 
 ## Autumn (September–November) {#autumn}
 
-September is still summer: 26–28°C by day and the sea at around 26°C. **For many people it is the best month for a holiday in Calabria** – the water is at its warmest and Italian holidaymakers leave after the first week, before the school year starts. The first autumn storms tend to arrive towards the end of the month.
+September is still summer: 26–28°C by day and the sea at around 26°C. **For many people it is the best month for a holiday in Calabria** – the water is still very warm and Italian holidaymakers leave after the first week, before the school year starts. The first autumn storms tend to arrive towards the end of the month.
 
 October is warm (22–23°C) and still good for swimming, with the sea at 23–24°C. Expect some rainy days, though, and on the Ionian coast short but intense downpours. In Soverato, October is on average the wettest month of autumn. Some paid beach clubs (*lidi*) close for the season in the second half of September.
 
@@ -153,7 +153,7 @@ There is no single "best" time – it depends on what you are going for.
 <tr><td>Low prices, peace and quiet</td><td>April, May, October</td><td>some resorts closed</td></tr>
 </tbody></table></figure>
 
-If you are free to choose, aim for **the second half of May or the first half of September**. When planning, see our guides on [getting to Calabria](/practical/getting-there/) and [where to stay](/practical/accommodation/).
+If you are free to choose, aim for **the second half of May or the first half of September**. When planning, see our guides on [getting to Calabria](/practical/getting-there/) and [where to stay](/practical/accommodation/). For each month on its own – temperatures, rainfall and events – see [When to visit Calabria](/when-to-visit/).
 
 <div class="boc-faq-box">
 <h2 class="boc-section-title">Frequently asked questions</h2>

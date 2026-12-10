@@ -29,9 +29,13 @@
 <h2 id="{{ if $pl }}wydarzenia{{ else }}events{{ end }}">{{ if $pl }}Wydarzenia {{ $cfg.in_pl }}{{ else }}Events in {{ $cfg.name_en }}{{ end }}</h2>
 <ul>
 {{- range . }}
-<li><strong>{{ if $pl }}{{ .name_pl }}{{ else }}{{ .name_en }}{{ end }}</strong> – {{ if $pl }}{{ .when_pl }}{{ else }}{{ .when_en }}{{ end }}{{ with .url }} (<a href="{{ . }}"{{ if hasPrefix . "http" }} target="_blank" rel="noopener nofollow"{{ end }}>{{ if $pl }}więcej{{ else }}more{{ end }}</a>){{ end }}</li>
+<li><strong>{{ if $pl }}{{ .name_pl }}{{ else }}{{ .name_en }}{{ end }}</strong> – {{ if $pl }}{{ .when_pl | safeHTML }}{{ else }}{{ .when_en | safeHTML }}{{ end }}{{ with (cond $pl .url_pl .url_en) }} (<a href="{{ . }}"{{ if hasPrefix . "http" }} target="_blank" rel="noopener nofollow"{{ end }}>{{ if $pl }}więcej{{ else }}more{{ end }}</a>){{ end }}</li>
 {{- end }}
 </ul>
+{{- /* Link do kalendarza świąt pojawia się sam, gdy wpis jest już opublikowany. */ -}}
+{{- with site.GetPage (cond $pl "/blog/festiwale-kalabrii-kalendarz" "/blog/calabria-festivals-calendar") }}
+<p>{{ if $pl }}Wszystkie święta i festiwale z datami zebraliśmy we wpisie{{ else }}All feasts and festivals, with dates, are in our post{{ end }} <a href="{{ .RelPermalink }}">{{ .Title }}</a>.</p>
+{{- end }}
 {{- end }}
 
 {{- with (cond $pl $cfg.closed_pl $cfg.closed_en) }}

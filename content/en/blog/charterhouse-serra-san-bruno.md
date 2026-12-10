@@ -2,7 +2,6 @@
 title: "The Charterhouse of Serra San Bruno: a monastery of silence in the Serre mountains"
 slug: "charterhouse-serra-san-bruno"
 date: 2026-12-24
-draft: true
 translationKey: "blog-kartuzja-serra-san-bruno"
 image: "/images/commons/blog-kartuzja-serra-san-bruno-5.webp"
 description: "The Charterhouse of Serra San Bruno: the story of St Bruno's monastery, what you can visit (the museum, Santa Maria del Bosco, the saint's pond), opening hours and how to get there."

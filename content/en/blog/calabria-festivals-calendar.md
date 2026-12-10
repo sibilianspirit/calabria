@@ -2,7 +2,6 @@
 title: "Calabria festivals and holidays: a calendar for 2027"
 slug: "calabria-festivals-calendar"
 date: 2026-12-17
-draft: true
 translationKey: "blog-festiwale-kalabrii-kalendarz"
 image: "/images/commons/blog-festiwale-kalabrii-2.webp"
 description: "A 2027 calendar of festivals and holidays in Calabria: Easter on 28 March, Holy Week processions, the ’nduja and red onion festivals, Ferragosto, patron saints' days and public holidays."

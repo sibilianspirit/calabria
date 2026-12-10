@@ -1,0 +1,5 @@
+{{- /* Data ostatniej zmiany, nie wcześniejsza niż data publikacji. Wpis wypchnięty z przyszłą datą ma
+       w gicie datę zmiany sprzed publikacji – bez tej poprawki dateModified wyprzedzałoby datePublished. */ -}}
+{{- $mod := .Lastmod -}}
+{{- if and (not .Date.IsZero) ($mod.Before .Date) -}}{{- $mod = .Date -}}{{- end -}}
+{{- return $mod -}}

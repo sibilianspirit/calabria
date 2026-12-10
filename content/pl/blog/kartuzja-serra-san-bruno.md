@@ -2,7 +2,6 @@
 title: "Kartuzja w Serra San Bruno – klasztor milczenia w górach Serre"
 slug: "kartuzja-serra-san-bruno"
 date: 2026-12-24
-draft: true
 translationKey: "blog-kartuzja-serra-san-bruno"
 image: "/images/commons/blog-kartuzja-serra-san-bruno-5.webp"
 description: "Kartuzja w Serra San Bruno: historia klasztoru św. Brunona, co można zwiedzić (muzeum, Santa Maria del Bosco, staw świętego), godziny otwarcia i dojazd z Pizzo, Tropei i Soverato."

@@ -2,7 +2,6 @@
 title: "28 grudnia 1908 – trzęsienie ziemi, które zburzyło Reggio i Mesynę"
 slug: "trzesienie-ziemi-1908-reggio-mesyna"
 date: 2026-12-31
-draft: true
 translationKey: "blog-trzesienie-ziemi-1908"
 image: "/images/commons/blog-trzesienie-ziemi-1908-1.webp"
 description: "Trzęsienie ziemi z 28 grudnia 1908 r.: 37 sekund, fala tsunami i dziesiątki tysięcy ofiar w Reggio Calabria i Mesynie. Co się stało i co z odbudowy widać w Reggio dziś."

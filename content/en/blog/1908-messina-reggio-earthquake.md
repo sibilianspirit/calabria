@@ -2,7 +2,6 @@
 title: "28 December 1908: the earthquake that destroyed Reggio and Messina"
 slug: "1908-messina-reggio-earthquake"
 date: 2026-12-31
-draft: true
 translationKey: "blog-trzesienie-ziemi-1908"
 image: "/images/commons/blog-trzesienie-ziemi-1908-1.webp"
 description: "The earthquake of 28 December 1908: 37 seconds, a tsunami and tens of thousands of dead in Reggio Calabria and Messina. What happened, and what the rebuilt Reggio shows today."

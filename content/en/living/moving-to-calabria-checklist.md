@@ -5,10 +5,10 @@ date: 2026-12-10
 draft: true
 translationKey: living-moving-checklist
 image: /images/own/tropea-klif-arkady.webp
-description: "Moving to Calabria as an EU citizen, step by step: registering with the municipality after three months, the S1 form for pensioners, driving licence, a car on foreign plates and tax residence."
+description: "Moving to Calabria as an EU citizen, step by step: registering with the municipality, the S1 form for pensioners, driving licence, a car on foreign plates and tax residence."
 ---
 
-**An EU citizen needs neither a visa nor a residence permit in Italy, but after three months must register with the municipality. Registration starts further deadlines: three months to re-register a car and two years to exchange a driving licence with no expiry date. Below is the list of things to arrange, as set out in Italian law and by Italian authorities – checked on 10 December 2026.**
+**An EU citizen needs neither a visa nor a residence permit in Italy, but a stay of more than three months requires registration with the municipality. From registration you have three months to re-register a car, and a driving licence with no expiry date must be exchanged after two years. Below is the list of things to arrange, as set out in Italian law and by Italian authorities – checked on 10 December 2026.**
 
 <p class="boc-note"><strong>General information, not legal or tax advice.</strong> Rules and office practice change; before you move, check the current position with the relevant office, and on tax matters with an adviser.</p>
 
@@ -16,7 +16,7 @@ description: "Moving to Calabria as an EU citizen, step by step: registering wit
 <strong>Contents</strong>
 <ol>
 <li><a href="#before-you-leave">Before you leave</a></li>
-<li><a href="#registration">Registering with the municipality after three months</a></li>
+<li><a href="#registration">Registering with the municipality</a></li>
 <li><a href="#healthcare">Healthcare</a></li>
 <li><a href="#licence-car">Driving licence and car</a></li>
 <li><a href="#tax">Tax residence</a></li>
@@ -28,12 +28,12 @@ description: "Moving to Calabria as an EU citizen, step by step: registering wit
 
 ## Before you leave {#before-you-leave}
 
-- **Pensioners: ask about the S1 form.** The S1 form lets you register for healthcare in the country where you live on the strength of your insurance in another EU country. You request it from your health insurance institution at home and hand it to the local health institution after you arrive.
+- **Pensioners: ask about the S1 form.** The S1 form lets you register for healthcare in the country where you live on the strength of your insurance in another EU country. You request it from the health insurance institution in the country that pays your pension and register it with the local health institution after you arrive.
 - **Your home country’s formalities.** Check whether you must report your departure or change of address, and tell the body that pays your pension.
 - **The Italian tax code.** You need a *codice fiscale* for a rental contract and a house purchase, among other things. It is issued by the Italian tax authority, the Agenzia delle Entrate; the application is made on form AA4/8.
 - **Documents.** To register you need a valid passport or identity card and the documents described in the next section. Ask the municipality before you move in what form it accepts civil-status certificates from your country.
 
-## Registering with the municipality after three months {#registration}
+## Registering with the municipality {#registration}
 
 The rules for EU citizens are set out in Italian Legislative Decree No. 30 of 2007. You have the right to stay longer than three months if you meet one of these conditions:
 
@@ -42,11 +42,11 @@ The rules for EU citizens are set out in Italian Legislative Decree No. 30 of 20
 - you study at a recognised school or university, and have resources and insurance,
 - you are a family member of a person who meets one of these conditions.
 
-Once three months have passed since you entered the country, you apply to the municipality for entry in the register of residents (*iscrizione anagrafica*). The municipality immediately issues a receipt for the application showing your name, address and the date. With the application you submit proof of work or – for a pensioner – proof of resources and health insurance.
+You apply for entry in the register of residents (*iscrizione anagrafica*) at the municipality where you live. Registration is compulsory once three months have passed since you entered the country; if you are moving for good, you do not have to wait. The municipality immediately issues a receipt for the application showing your name, address and the date. With the application you submit proof of work or – for a pensioner – proof of resources and health insurance.
 
 The decree does not state an amount for “sufficient resources”; it refers to criteria in Italy’s immigration law. Ask the registry office (*ufficio anagrafe*) of the municipality where you plan to live for the amount that applies in the year you move.
 
-The deadlines described below run from the day you register: re-registering a car and exchanging a driving licence.
+The deadline for re-registering a car, described below, runs from the day you register.
 
 ## Healthcare {#healthcare}
 
@@ -80,10 +80,10 @@ A non-EU citizen who wants to live in Italy needs a visa that matches the purpos
 
 <div class="boc-faq-box">
 <h2 id="faq" class="boc-section-title">Frequently asked questions</h2>
-<details><summary>Does an EU citizen need a residence permit in Italy?</summary><p>No. An EU citizen needs neither a visa nor a residence permit. Three months after entering the country they apply to the municipality for entry in the register of residents.</p></details>
+<details><summary>Does an EU citizen need a residence permit in Italy?</summary><p>No. An EU citizen needs neither a visa nor a residence permit. For a stay of more than three months they apply to the municipality for entry in the register of residents.</p></details>
 <details><summary>How long do I have to re-register my car?</summary><p>Three months from registering as a resident in Italy. After that a person resident in Italy may not drive their own car on foreign plates.</p></details>
 <details><summary>Do I have to exchange my driving licence?</summary><p>An EU licence whose period of validity matches EU rules remains valid. A licence with no expiry date must be exchanged for an Italian one two years after you register or take up residence in Italy.</p></details>
-<details><summary>How does a pensioner from another EU country use the Italian health service?</summary><p>With an S1 form issued by the health insurance institution at home. Once it is registered in Italy, you are treated under the rules that apply to residents.</p></details>
+<details><summary>How does a pensioner from another EU country use the Italian health service?</summary><p>With an S1 form issued by the health insurance institution in the country that pays the pension. Once it is registered in Italy, you are treated under the rules that apply to residents.</p></details>
 <details><summary>When do I become tax resident in Italy?</summary><p>When, for the greater part of the year – at least 183 days – you have your habitual abode or the centre of your personal and family relations in Italy, are physically present there, or are entered in the register of residents.</p></details>
 </div>
 
@@ -92,7 +92,7 @@ A non-EU citizen who wants to live in Italy needs a visa that matches the purpos
 <p class="boc-sources-intro">We checked the information in this article on 10 December 2026 against the following sources:</p>
 <ul class="boc-sources-list">
   <li><a href="https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2007-02-06;30" target="_blank" rel="noopener nofollow">Normattiva – Legislative Decree No. 30 of 6 February 2007</a> <span class="boc-source-note">– Art. 7 (conditions of residence), Art. 9 (entry in the register of residents), Art. 14 and 16 (permanent residence)</span></li>
-  <li><a href="https://europa.eu/youreurope/citizens/health/when-living-abroad/health-insurance-cover/index_en.htm" target="_blank" rel="noopener nofollow">Your Europe – Health insurance cover when living abroad</a> <span class="boc-source-note">– the S1 form</span></li>
+  <li><a href="https://europa.eu/youreurope/citizens/health/when-living-abroad/health-insurance-cover/index_en.htm" target="_blank" rel="noopener nofollow">Your Europe – Health insurance cover when living abroad</a> <span class="boc-source-note">– the S1 form for pensioners and workers</span></li>
   <li><a href="https://www.mit.gov.it/conversione-patente-estera" target="_blank" rel="noopener nofollow">Ministero delle Infrastrutture e dei Trasporti – Conversione patente estera</a> <span class="boc-source-note">– EU driving licences, the two-year deadline</span></li>
   <li><a href="https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:1992-04-30;285~art93bis" target="_blank" rel="noopener nofollow">Normattiva – Codice della strada, Art. 93-bis</a> <span class="boc-source-note">– vehicles registered abroad</span></li>
   <li><a href="https://www.aci.it/servizi/aci-e-il-registro-dei-veicoli-con-targa-estera-reve/" target="_blank" rel="noopener nofollow">ACI – Registro dei Veicoli con Targa Estera (REVE)</a> <span class="boc-source-note">– the register of vehicles with foreign plates</span></li>

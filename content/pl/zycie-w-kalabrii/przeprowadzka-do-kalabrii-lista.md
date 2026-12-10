@@ -6,10 +6,10 @@ draft: true
 fb: false
 translationKey: living-moving-checklist
 image: /images/own/tropea-klif-arkady.webp
-description: "Przeprowadzka do Kalabrii krok po kroku: zameldowanie w gminie po trzech miesiącach, dokument S1 dla emeryta, prawo jazdy, samochód na polskich tablicach i rezydencja podatkowa."
+description: "Przeprowadzka do Kalabrii krok po kroku: zameldowanie w gminie, dokument S1 dla emeryta, prawo jazdy, samochód na polskich tablicach i rezydencja podatkowa."
 ---
 
-**Obywatel Unii Europejskiej nie potrzebuje we Włoszech wizy ani zezwolenia na pobyt, ale po trzech miesiącach musi zameldować się w gminie. Zameldowanie uruchamia kolejne terminy: trzy miesiące na przerejestrowanie samochodu i dwa lata na wymianę bezterminowego prawa jazdy. Poniżej lista spraw do załatwienia według włoskich i polskich urzędów – stan na 10 grudnia 2026 r.**
+**Obywatel Unii Europejskiej nie potrzebuje we Włoszech wizy ani zezwolenia na pobyt, ale pobyt dłuższy niż trzy miesiące wymaga zameldowania w gminie. Od zameldowania liczą się trzy miesiące na przerejestrowanie samochodu, a bezterminowe prawo jazdy trzeba wymienić po dwóch latach. Poniżej lista spraw do załatwienia według włoskich i polskich urzędów – stan na 10 grudnia 2026 r.**
 
 <p class="boc-note"><strong>Informacja ogólna, nie porada prawna ani podatkowa.</strong> Przepisy i praktyka urzędów się zmieniają; przed wyjazdem sprawdź aktualny stan we właściwym urzędzie, a w sprawach podatkowych u doradcy.</p>
 
@@ -17,7 +17,7 @@ description: "Przeprowadzka do Kalabrii krok po kroku: zameldowanie w gminie po 
 <strong>Spis treści</strong>
 <ol>
 <li><a href="#przed-wyjazdem">Zanim wyjedziesz z Polski</a></li>
-<li><a href="#zameldowanie">Zameldowanie w gminie po trzech miesiącach</a></li>
+<li><a href="#zameldowanie">Zameldowanie w gminie</a></li>
 <li><a href="#opieka-zdrowotna">Opieka zdrowotna</a></li>
 <li><a href="#prawo-jazdy-samochod">Prawo jazdy i samochód</a></li>
 <li><a href="#podatki">Rezydencja podatkowa</a></li>
@@ -36,7 +36,7 @@ description: "Przeprowadzka do Kalabrii krok po kroku: zameldowanie w gminie po 
 - **Włoski numer podatkowy.** *Codice fiscale* jest potrzebny między innymi do umowy najmu i zakupu domu. Nadaje go włoski urząd skarbowy, Agenzia delle Entrate; wniosek składa się na formularzu AA4/8.
 - **Dokumenty.** Do zameldowania potrzebujesz ważnego paszportu albo dowodu osobistego oraz dokumentów opisanych w następnym punkcie. O to, w jakiej formie gmina przyjmie polskie akty stanu cywilnego, zapytaj w jej urzędzie przed wyjazdem.
 
-## Zameldowanie w gminie po trzech miesiącach {#zameldowanie}
+## Zameldowanie w gminie {#zameldowanie}
 
 Zasady pobytu obywateli Unii określa włoski dekret ustawodawczy nr 30 z 2007 r. Na pobyt dłuższy niż trzy miesiące masz prawo, jeśli spełniasz jeden z warunków:
 
@@ -45,11 +45,11 @@ Zasady pobytu obywateli Unii określa włoski dekret ustawodawczy nr 30 z 2007 r
 - uczysz się w uznanej szkole lub uczelni, masz środki utrzymania i ubezpieczenie,
 - jesteś członkiem rodziny osoby, która spełnia jeden z tych warunków.
 
-Po upływie trzech miesięcy od wjazdu składasz w gminie wniosek o wpis do rejestru mieszkańców (wł. *iscrizione anagrafica*). Gmina od razu wydaje poświadczenie złożenia wniosku z Twoim nazwiskiem, adresem i datą. Do wniosku dołącza się dokument potwierdzający pracę albo – w przypadku emeryta – dowód środków utrzymania i ubezpieczenia zdrowotnego.
+Wniosek o wpis do rejestru mieszkańców (wł. *iscrizione anagrafica*) składasz w gminie, w której mieszkasz. Wpis jest obowiązkowy, gdy miną trzy miesiące od wjazdu; jeśli przeprowadzasz się na stałe, nie musisz z nim czekać. Gmina od razu wydaje poświadczenie złożenia wniosku z Twoim nazwiskiem, adresem i datą. Do wniosku dołącza się dokument potwierdzający pracę albo – w przypadku emeryta – dowód środków utrzymania i ubezpieczenia zdrowotnego.
 
 Ustawa nie podaje kwoty „wystarczających środków”; odsyła do kryteriów z włoskiej ustawy imigracyjnej. O kwotę obowiązującą w danym roku zapytaj w urzędzie gminy (wł. *ufficio anagrafe*), w której chcesz zamieszkać.
 
-Od dnia zameldowania liczą się terminy opisane niżej: przerejestrowanie samochodu i wymiana prawa jazdy.
+Od dnia zameldowania liczy się opisany niżej termin na przerejestrowanie samochodu.
 
 ## Opieka zdrowotna {#opieka-zdrowotna}
 
@@ -87,7 +87,7 @@ Obywatel państwa trzeciego, który chce zamieszkać we Włoszech, potrzebuje wi
 
 <div class="boc-faq-box">
 <h2 id="faq" class="boc-section-title">Najczęstsze pytania</h2>
-<details><summary>Czy Polak potrzebuje zezwolenia na pobyt we Włoszech?</summary><p>Nie. Obywatel Unii Europejskiej nie potrzebuje wizy ani zezwolenia na pobyt. Po trzech miesiącach od wjazdu składa w gminie wniosek o wpis do rejestru mieszkańców.</p></details>
+<details><summary>Czy Polak potrzebuje zezwolenia na pobyt we Włoszech?</summary><p>Nie. Obywatel Unii Europejskiej nie potrzebuje wizy ani zezwolenia na pobyt. Przy pobycie dłuższym niż trzy miesiące składa w gminie wniosek o wpis do rejestru mieszkańców.</p></details>
 <details><summary>Ile mam czasu na przerejestrowanie samochodu?</summary><p>Trzy miesiące od zameldowania we Włoszech. Po tym terminie osoba zameldowana we Włoszech nie może jeździć własnym autem na zagranicznych tablicach.</p></details>
 <details><summary>Czy muszę wymienić polskie prawo jazdy?</summary><p>Prawo jazdy z terminem ważności zgodnym z normami unijnymi zachowuje ważność. Dokument bezterminowy trzeba wymienić na włoski po dwóch latach od zameldowania lub zamieszkania we Włoszech.</p></details>
 <details><summary>Jak emeryt z Polski korzysta z włoskiej służby zdrowia?</summary><p>Na podstawie dokumentu S1, który wydaje oddział wojewódzki NFZ. Po zarejestrowaniu go we Włoszech leczysz się na zasadach obowiązujących mieszkańców.</p></details>

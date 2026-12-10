@@ -41,12 +41,12 @@ An EU citizen therefore buys exactly as an Italian does. If you are a citizen of
 
 The *codice fiscale* is the code by which Italian offices, banks and contracting parties identify every person. Every contract and every tax payment requires it, so without one you can sign neither the preliminary contract nor the notarial deed.
 
-The code is issued by the Italian tax authority, the Agenzia delle Entrate. The Italian embassy page we checked describes the procedure as follows:
+The code is issued by the Italian tax authority, the Agenzia delle Entrate. The Italian Embassy in Warsaw describes the procedure as follows:
 
 - an EU citizen submits form AA4/8 at an Agenzia delle Entrate office, stating the reason for the request and showing a valid passport or identity card,
 - a foreigner who does not live in Italy can authorise another person to submit the form on their behalf at an office in Italy.
 
-Italian consulates publish their own instructions for people applying from abroad; check the website of the one that covers your country.
+For details the embassy refers to the Agenzia delle Entrate page on tax codes for foreigners.
 
 ## The preliminary contract {#preliminary-contract}
 

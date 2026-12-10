@@ -47,7 +47,7 @@ Kod nadaje włoski urząd skarbowy, Agenzia delle Entrate. Według Ambasady Wło
 - obywatel UE składa w urzędzie Agenzia delle Entrate formularz AA4/8 z uzasadnieniem i ważnym paszportem albo dowodem osobistym,
 - cudzoziemiec, który nie mieszka we Włoszech, może upoważnić inną osobę, żeby złożyła formularz w jego imieniu w urzędzie we Włoszech.
 
-Wzór formularza i przykładowo wypełniony egzemplarz są na stronie ambasady.
+Po szczegóły ambasada odsyła na stronę Agenzia delle Entrate o kodzie podatkowym dla cudzoziemców.
 
 ## Umowa przedwstępna {#umowa-przedwstepna}
 

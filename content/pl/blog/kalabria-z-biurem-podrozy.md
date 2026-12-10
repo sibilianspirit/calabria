@@ -99,14 +99,14 @@ Biura sprzedają też na miejscu jednodniowe wycieczki fakultatywne – najczę�
 
 Itaka podaje wyloty czarterowe do Lamezia Terme z Warszawy, Katowic i Wrocławia. W ofertach TUI na lato 2027 widać wyloty z Krakowa i Katowic, w ofertach Rainbow – między innymi z Katowic, Gdańska i Poznania.
 
-Kto woli sam wybrać hotel, ma do dyspozycji loty rejsowe. Według rozkładu Ryanaira sprawdzonego 26 listopada 2026 r. latem 2027 r. do Lamezia Terme polecisz z:
+Kto woli sam wybrać hotel, ma do dyspozycji loty rejsowe. Według rozkładu Ryanaira sprawdzonego 10 grudnia 2026 r. latem 2027 r. do Lamezia Terme polecisz z:
 
-- Katowic – w poniedziałki, środy, piątki i soboty,
-- Krakowa – we wtorki, środy, piątki i niedziele,
-- Warszawy-Modlina – w środy, piątki i niedziele,
-- Wrocławia – w czwartki i niedziele.
+- Katowic – w poniedziałki, środy i piątki, a poza majem także w soboty,
+- Krakowa – w środy, piątki i niedziele oraz w poniedziałki lub wtorki,
+- Warszawy-Modlina – w środy, piątki i niedziele (w maju bez piątków),
+- Wrocławia – we wtorki, czwartki i niedziele, w kwietniu i maju także w poniedziałki.
 
-Z Katowic Ryanair lata też do Reggio Calabria, w czwartki i niedziele. Rozkładu Wizz Air na lato 2027 r. nie udało nam się potwierdzić. Transfery z lotnisk i dojazd pociągiem opisujemy w poradniku [Jak dojechać do Kalabrii](/pl/praktyczne/jak-dojechac/).
+Z Katowic Ryanair lata też do Reggio Calabria, w czwartki i niedziele. Wizz Air lata do Lamezii z Warszawy (Lotnisko Chopina) w poniedziałki i piątki, od czerwca także w środy, a z Katowic we wtorki, czwartki i soboty, ale tylko od 8 czerwca do 25 września. Transfery z lotnisk i dojazd pociągiem opisujemy w poradniku [Jak dojechać do Kalabrii](/pl/praktyczne/jak-dojechac/).
 
 ## Jak wybrać rejon {#jak-wybrac}
 
@@ -134,7 +134,8 @@ Z Katowic Ryanair lata też do Reggio Calabria, w czwartki i niedziele. Rozkład
   <li><a href="https://www.itaka.pl/wycieczki/wlochy/kalabria/smaki-kalabrii,SUFSMAK/" target="_blank" rel="noopener nofollow">Itaka – „Smaki Kalabrii”</a> <span class="boc-source-note">– program wycieczki objazdowej</span></li>
   <li><a href="https://r.pl/wlochy/kalabria" target="_blank" rel="noopener nofollow">Rainbow – Kalabria</a> <span class="boc-source-note">– oferta na lato 2027 (listopad 2026)</span></li>
   <li><a href="https://www.tui.pl/wypoczynek/wlochy/kalabria/oferty-wakacje-samolotem" target="_blank" rel="noopener nofollow">TUI Poland – Kalabria</a> <span class="boc-source-note">– oferta na lato 2027 (listopad 2026)</span></li>
-  <li><a href="https://www.ryanair.com/pl/pl" target="_blank" rel="noopener nofollow">Ryanair</a> <span class="boc-source-note">– rozkład lotów na lato 2027 (26.11.2026)</span></li>
+  <li><a href="https://www.ryanair.com/pl/pl" target="_blank" rel="noopener nofollow">Ryanair</a> <span class="boc-source-note">– rozkład lotów na lato 2027 (10.12.2026)</span></li>
+  <li><a href="https://www.wizzair.com/pl-pl" target="_blank" rel="noopener nofollow">Wizz Air</a> <span class="boc-source-note">– rozkład lotów na lato 2027 (10.12.2026)</span></li>
   <li><a href="https://www.openstreetmap.org/" target="_blank" rel="noopener nofollow">OpenStreetMap / OSRM</a> <span class="boc-source-note">– odległości drogowe i czasy przejazdu (26.11.2026)</span></li>
   <li><a href="https://it.wikipedia.org/wiki/Scalea" target="_blank" rel="noopener nofollow">Wikipedia – Scalea</a> <span class="boc-source-note">– stare miasto, Torre Talao, stacja kolejowa</span></li>
   <li><a href="https://it.wikipedia.org/wiki/Diamante_(Italia)" target="_blank" rel="noopener nofollow">Wikipedia – Diamante</a> <span class="boc-source-note">– murale, Peperoncino Festival</span></li>

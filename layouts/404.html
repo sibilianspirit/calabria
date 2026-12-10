@@ -1,0 +1,38 @@
+{{ define "main" }}
+{{- $pl := eq .Lang "pl" -}}
+{{- $p := cond $pl "/pl" "" -}}
+<section class="page-hero">
+  <div class="container-wide">
+    <h1>{{ if $pl }}Nie ma takiej strony{{ else }}Page not found{{ end }}</h1>
+    <div class="page-hero-line"></div>
+  </div>
+</section>
+
+<div class="content-with-sidebar container-wide">
+  <article class="page-content">
+    {{- if $pl }}
+    <p>Pod tym adresem nie ma żadnej strony serwisu. Strona mogła zmienić adres albo w linku jest literówka. Zacznij od jednego z działów:</p>
+    <ul>
+      <li><a href="/pl/kierunki/">Kierunki</a> – miasta i miasteczka Kalabrii</li>
+      <li><a href="/pl/natura/">Natura</a> – parki narodowe i wybrzeża</li>
+      <li><a href="/pl/kuchnia/">Kuchnia</a> – lokalne produkty i dania</li>
+      <li><a href="/pl/kultura/">Kultura</a> – historia i tradycje</li>
+      <li><a href="/pl/praktyczne/">Przewodniki</a> – dojazd, noclegi, wynajem samochodu</li>
+      <li><a href="/pl/blog/">Blog</a></li>
+    </ul>
+    <p>Możesz też wrócić na <a href="/pl/">stronę główną</a>.</p>
+    {{- else }}
+    <p>There is no page at this address. It may have moved, or the link may contain a typo. Start from one of these sections:</p>
+    <ul>
+      <li><a href="/destinations/">Destinations</a> – the towns and villages of Calabria</li>
+      <li><a href="/nature/">Nature</a> – national parks and coasts</li>
+      <li><a href="/cuisine/">Cuisine</a> – local produce and dishes</li>
+      <li><a href="/culture/">Culture</a> – history and traditions</li>
+      <li><a href="/practical/">Guides</a> – getting there, where to stay, car rental</li>
+      <li><a href="/blog/">Blog</a></li>
+    </ul>
+    <p>You can also go back to the <a href="/">home page</a>.</p>
+    {{- end }}
+  </article>
+</div>
+{{ end }}

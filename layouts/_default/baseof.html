@@ -3,11 +3,16 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>{{ if .IsHome }}{{ .Site.Title }} – {{ if eq .Lang "pl" }}Kompletny przewodnik po Kalabrii{{ else }}Complete Guide to Calabria{{ end }}{{ else }}{{ .Title }} – {{ .Site.Title }}{{ end }}</title>
+  {{- $is404 := eq .Kind "404" }}
+  <title>{{ if $is404 }}{{ if eq .Lang "pl" }}Nie ma takiej strony{{ else }}Page not found{{ end }} – {{ .Site.Title }}{{ else if .IsHome }}{{ .Site.Title }} – {{ if eq .Lang "pl" }}Kompletny przewodnik po Kalabrii{{ else }}Complete Guide to Calabria{{ end }}{{ else }}{{ .Title }} – {{ .Site.Title }}{{ end }}</title>
   <meta name="description" content="{{ with .Description }}{{ . }}{{ else }}{{ .Site.Params.description }}{{ end }}">
+  {{- if $is404 }}
+  <meta name="robots" content="noindex, follow">
+  {{- else }}
   <meta name="robots" content="index, follow">
   <link rel="canonical" href="{{ .Permalink }}">
   {{- partial "hreflang.html" . }}
+  {{- end }}
   {{- $base := .Site.BaseURL | strings.TrimRight "/" }}
   {{- $ogImage := "" }}
   {{- if .IsHome }}{{ $ogImage = "/images/hero-calabria.webp" }}{{ else }}{{ $ogImage = partial "hero-image.html" . }}{{ end }}
@@ -36,8 +41,10 @@
   {{- partial "head-consent.html" . }}
 {{- partial "head-travelpayouts.html" . }}
   <link rel="stylesheet" href="/css/style.css?v=50">
+  {{- if not $is404 }}
   {{ partial "schema-website.html" . }}
   {{ partial "schema-organization.html" . }}
+  {{- end }}
 </head>
 <body{{ if .IsHome }} class="is-home"{{ end }}>
   <header class="site-header" id="site-header">
@@ -137,6 +144,11 @@
               <a href="/practical/car-rental/">Car Rental</a>
               <a href="/practical/itinerary-7-days/">7-Day Itinerary</a>
             </div>
+            <div class="mega-col">
+              <span class="mega-col-heading">Living in Calabria</span>
+              <a href="/living/7-percent-flat-tax-calabria/"><strong>7% Flat Tax</strong><span>For foreign pensioners</span></a>
+              <a href="/living/">All living guides</a>
+            </div>
           </div>
         </div>
         <div class="nav-item has-mega">
@@ -230,6 +242,11 @@
               <a href="/pl/praktyczne/noclegi/"><strong>Noclegi</strong><span>Gdzie spać w Kalabrii</span></a>
               <a href="/pl/praktyczne/wynajem-samochodu/">Wynajem samochodu</a>
               <a href="/pl/praktyczne/plan-7-dni/">Plan na 7 dni</a>
+            </div>
+            <div class="mega-col">
+              <span class="mega-col-heading">Życie w Kalabrii</span>
+              <a href="/pl/zycie-w-kalabrii/podatek-7-procent-kalabria/"><strong>Podatek 7%</strong><span>Dla zagranicznych emerytów</span></a>
+              <a href="/pl/zycie-w-kalabrii/">Wszystkie poradniki</a>
             </div>
           </div>
         </div>

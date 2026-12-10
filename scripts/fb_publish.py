@@ -284,6 +284,18 @@ def og_image(page_url: str) -> str | None:
         return None
 
 
+def page_is_live(page_url: str) -> bool:
+    """Czy strona jest już na produkcji. Serwis nie zwraca 404 – nieistniejący adres dostaje kod 200
+    i treść strony głównej – więc sprawdzamy, czy strona podaje samą siebie jako adres kanoniczny."""
+    try:
+        r = requests.get(page_url, timeout=20, headers={"User-Agent": "bestofcalabria-fb-publisher"})
+        r.raise_for_status()
+    except Exception as exc:
+        print(f"[warn] kontrola strony {page_url}: {exc}", file=sys.stderr)
+        return False
+    return f'rel="canonical" href="{page_url}"' in r.text
+
+
 def publish_via_webhook(message: str, link: str) -> str:
     url = os.environ["FB_WEBHOOK_URL"]
     payload = {"message": message, "link": link, "image": og_image(link), "comment": f"Cały artykuł: {link}"}
@@ -404,8 +416,24 @@ def main() -> int:
         print("Pula wyczerpana – nic do opublikowania.")
         return 0
 
-    pick = choose(remaining)
-    url = url_for(pick["path"])
+    # Strona może mieć dzisiejszą datę, a jeszcze nie być zbudowana (build nie przeszedł albo się spóźnił).
+    # Takiego kandydata pomijamy w tym przebiegu – wróci do losowania następnego dnia.
+    pick, url = None, ""
+    while remaining:
+        candidate = choose(remaining)
+        candidate_url = url_for(candidate["path"])
+        if page_is_live(candidate_url):
+            pick, url = candidate, candidate_url
+            break
+        print(f"[skip] {candidate['path']}: {candidate_url} nie jest jeszcze na produkcji")
+        if os.environ.get("PICK"):
+            raise SystemExit(f"PICK={candidate['path']}: strona nie jest jeszcze na produkcji")
+        remaining = [c for c in remaining if c is not candidate]
+
+    if pick is None:
+        print("Żaden z pozostałych kandydatów nie jest jeszcze na produkcji – nic do opublikowania.")
+        return 0
+
     message = generate_fb_text(pick["title"], pick["description"], pick["body"])
 
     print(f"Wybrano: {pick['path']}\nURL: {url}\n--- treść ---\n{message}\n-------------")

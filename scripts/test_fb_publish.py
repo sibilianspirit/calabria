@@ -157,3 +157,58 @@ def test_exhausted_pool_exits_cleanly(monkeypatch):
     monkeypatch.delenv("DRY_RUN", raising=False)
     assert fp.main() == 0
     assert called == [1]
+
+
+class _Resp:
+    def __init__(self, text):
+        self.text = text
+
+    def raise_for_status(self):
+        pass
+
+
+def test_page_is_live(monkeypatch):
+    url = "https://bestofcalabria.com/pl/blog/wpis/"
+    home = '<link rel="canonical" href="https://bestofcalabria.com/">'
+    monkeypatch.setattr(fp.requests, "get", lambda *a, **k: _Resp(f'<link rel="canonical" href="{url}">'))
+    assert fp.page_is_live(url)
+    # nieistniejący adres dostaje na produkcji kod 200 i stronę główną
+    monkeypatch.setattr(fp.requests, "get", lambda *a, **k: _Resp(home))
+    assert not fp.page_is_live(url)
+
+    def boom(*a, **k):
+        raise fp.requests.ConnectionError("brak sieci")
+
+    monkeypatch.setattr(fp.requests, "get", boom)
+    assert not fp.page_is_live(url)
+
+
+def test_main_skips_page_not_yet_on_production(monkeypatch):
+    cands = [
+        {"path": "blog/jutro.md", "title": "t", "description": "d", "body": "b"},
+        {"path": "blog/dzis.md", "title": "t", "description": "d", "body": "b"},
+    ]
+    generated = []
+    monkeypatch.setattr(fp, "scan_candidates", lambda: cands)
+    monkeypatch.setattr(fp, "load_tracking", lambda: {"posts": []})
+    monkeypatch.setattr(fp, "page_is_live", lambda u: u.endswith("/dzis/"))
+    monkeypatch.setattr(fp.random, "choice", lambda seq: seq[0])
+    monkeypatch.setattr(fp, "generate_fb_text", lambda t, d, b: generated.append(1) or "post")
+    monkeypatch.setenv("DRY_RUN", "true")
+    monkeypatch.delenv("PICK", raising=False)
+    assert fp.main() == 0
+    assert generated == [1]
+
+
+def test_main_posts_nothing_when_no_page_is_live(monkeypatch):
+    called = []
+    monkeypatch.setattr(fp, "scan_candidates", lambda: [{"path": "blog/jutro.md", "title": "t", "description": "d", "body": "b"}])
+    monkeypatch.setattr(fp, "load_tracking", lambda: {"posts": []})
+    monkeypatch.setattr(fp, "page_is_live", lambda u: False)
+    monkeypatch.setattr(fp, "generate_fb_text", lambda *a: called.append("gen"))
+    monkeypatch.setattr(fp, "publish_to_fb", lambda *a: called.append("fb"))
+    monkeypatch.setattr(fp, "notify_exhausted", lambda: called.append("issue"))
+    monkeypatch.delenv("DRY_RUN", raising=False)
+    monkeypatch.delenv("PICK", raising=False)
+    assert fp.main() == 0
+    assert called == []

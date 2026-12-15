@@ -1560,6 +1560,54 @@ body:not(.is-home) .site-main {
 }
 @keyframes slideDown { from { opacity: 0; transform: translateY(-5px); } to { opacity: 1; transform: translateY(0); } }
 
+/* ── BOC GLANCE („W skrócie” – partial glance.html) ──
+   Mobile: etykieta nad wartością; od 600 px dwie kolumny. Obramowanie z czterech stron, bez lewej kreski i ikon. */
+.boc-glance {
+  margin: 1.8rem 0 2.2rem;
+  padding: 0.9rem 1rem 0.2rem;
+  background: #FAF8F5;
+  border: 1px solid #E0D8CE;
+  border-radius: 8px;
+}
+.page-content .boc-glance .boc-section-title { margin: 0; }
+.boc-glance dl { margin: 0; }
+.boc-glance dl > div {
+  padding: 0.5rem 0;
+  border-top: 1px solid #EDE8E1;
+}
+.boc-glance dl > div:first-child { border-top: none; }
+.boc-glance dt {
+  font-size: 0.82rem;
+  font-weight: 600;
+  line-height: 1.4;
+  color: #6F665C;
+  margin: 0 0 0.1rem;
+}
+.boc-glance dd {
+  margin: 0;
+  font-size: 0.97rem;
+  line-height: 1.5;
+  color: #2A2520;
+}
+.page-content .boc-glance dd a {
+  color: #1B4D6E;
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+.page-content .boc-glance dd a:hover { color: #B9502F; }
+.boc-glance-sep { color: #6F665C; }
+@media (min-width: 600px) {
+  .boc-glance { padding: 1.2rem 1.6rem 0.4rem; }
+  .boc-glance dl > div {
+    padding: 0.6rem 0;
+    display: grid;
+    grid-template-columns: 11.5rem minmax(0, 1fr);
+    column-gap: 1.2rem;
+    align-items: baseline;
+  }
+  .boc-glance dt { margin: 0; }
+}
+
 /* ── BOC INFO BOX ── */
 .boc-info-box {
   margin: 2.5rem 0;

@@ -4,6 +4,7 @@
        2. notka o linkach afiliacyjnych nad treścią – tylko gdy shortcode aff wyrenderował
           na tej stronie link z prawdziwym identyfikatorem partnera;
        4. ramka „Gdzie spać” (partial stay-box.html) przed ramką „W pobliżu” – tylko przy params.stayBox.enabled;
+       6. ramka „W skrócie” (partial glance.html) po pierwszym akapicie – tylko przy polu `glance` strony;
        3. sloty reklamowe – tylko przy params.ads.enabled = true: po 2. akapicie wstępu
           (albo przed pierwszą sekcją), przed środkową sekcją i przed ramką źródeł. Nigdy nad H1
           (H1 jest w hero, poza treścią). Wyłączenie na jednej stronie: `ads: false` we frontmatterze. */ -}}
@@ -44,6 +45,15 @@
     {{- $content = replace $content `<div class="boc-sources-box"` (print . "\n" `<div class="boc-sources-box"`) 1 -}}
   {{- else -}}
     {{- $content = print $content . -}}
+  {{- end -}}
+{{- end -}}
+
+{{- /* 6. Ramka „W skrócie” (partial glance.html) po pierwszym akapicie – tylko gdy strona sama ma pole `glance`.
+       Przed slotami reklam i przed notką afiliacyjną (notka dokleja własny <p> na początku).
+       Zwykłe replace z limitem 1, nie replaceRE (ten interpretuje „$” w tekście ramki). */ -}}
+{{- with partial "glance.html" $page -}}
+  {{- if in $content "</p>" -}}
+    {{- $content = replace $content "</p>" (print "</p>\n" .) 1 -}}
   {{- end -}}
 {{- end -}}
 

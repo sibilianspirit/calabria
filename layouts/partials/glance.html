@@ -1,0 +1,52 @@
+{{- /* Ramka „W skrócie” / „At a glance” na stronach kierunków i parków.
+       Dane: pole `glance` we frontmatterze SAMEJ strony (bez dziedziczenia z rodzica, więc podstrony atrakcji
+       ramki nie dostają). Pola: airport, station, months (numery 1–12), days. Brak pola = brak wiersza,
+       brak `glance` = pusty wynik. Nazwy miesięcy z data/months.yaml; link do strony miesiąca, gdy istnieje.
+       Wstawiana przez content.html po pierwszym </p>. W środku nie ma <p> (slot reklamowy liczy akapity),
+       a <h2> ma class jako pierwszy atrybut (kod slotów pomija nagłówki ramek `<h2 class="boc-`). */ -}}
+{{- $p := . -}}
+{{- with $p.Params.glance -}}
+  {{- $g := . -}}
+  {{- $pl := eq $p.Lang "pl" -}}
+  {{- $t := dict
+      "title" "At a glance" "id" "at-a-glance"
+      "airport" "Nearest airport" "station" "Train station" "months" "Best months" "days" "How long to stay"
+      "more" "Getting there" "anchor" "#getting-there" "section" "/when-to-visit/" -}}
+  {{- if $pl -}}
+    {{- $t = dict
+        "title" "W skrócie" "id" "w-skrocie"
+        "airport" "Najbliższe lotnisko" "station" "Stacja kolejowa" "months" "Najlepsze miesiące" "days" "Ile czasu zaplanować"
+        "more" "Jak dojechać" "anchor" "#jak-dojechac" "section" "/kiedy-jechac/" -}}
+  {{- end -}}
+  {{- $monthLinks := slice -}}
+  {{- $data := site.Data.months.months | default slice -}}
+  {{- range $g.months -}}
+    {{- $num := int . -}}
+    {{- range where $data "num" $num -}}
+      {{- $name := cond $pl .name_pl .name_en -}}
+      {{- $slug := cond $pl .slug_pl .slug_en -}}
+      {{- with $p.Site.GetPage (print $t.section $slug) -}}
+        {{- $monthLinks = $monthLinks | append (printf `<a href="%s">%s</a>` .RelPermalink (htmlEscape $name)) -}}
+      {{- else -}}
+        {{- $monthLinks = $monthLinks | append (htmlEscape $name) -}}
+      {{- end -}}
+    {{- end -}}
+  {{- end -}}
+<section class="boc-glance" aria-labelledby="{{ $t.id }}">
+<h2 class="boc-section-title" id="{{ $t.id }}">{{ $t.title }}</h2>
+<dl>
+{{- with $g.airport }}
+<div><dt>{{ $g.airport_label | default $t.airport }}</dt><dd>{{ . }}<span class="boc-glance-sep" aria-hidden="true"> · </span><a href="{{ $t.anchor }}">{{ $t.more }}</a></dd></div>
+{{- end }}
+{{- with $g.station }}
+<div><dt>{{ $t.station }}</dt><dd>{{ . }}</dd></div>
+{{- end }}
+{{- with $monthLinks }}
+<div><dt>{{ $t.months }}</dt><dd>{{ delimit . ", " | safeHTML }}</dd></div>
+{{- end }}
+{{- with $g.days }}
+<div><dt>{{ $t.days }}</dt><dd>{{ . }}</dd></div>
+{{- end }}
+</dl>
+</section>
+{{- end -}}

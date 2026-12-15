@@ -7,11 +7,13 @@
     {{ if eq .Lang "pl" }}
     <div class="author-label">O autorce</div>
     <div class="author-name">Karina</div>
-    <p>Pasjonatka podróży i Włoch, szczególnie Kalabrii. Odkrywa najpiękniejsze zakątki południowych Włoch i dzieli się swoimi doświadczeniami, aby inspirować innych do wypraw w ten magiczny region.</p>
+    <p class="author-bio">Jeździ do Kalabrii od 2005 roku – jeszcze zanim ten kierunek stał się popularny. Była tam kilkanaście razy, najczęściej w Reggio Calabria.</p>
+    {{ if ne .RelPermalink "/pl/o-nas/" }}<a class="author-more" href="/pl/o-nas/">Więcej o autorce</a>{{ end }}
     {{ else }}
     <div class="author-label">About the author</div>
     <div class="author-name">Karina</div>
-    <p>A passionate traveller and Italy enthusiast, especially in love with Calabria. She explores the most beautiful corners of southern Italy and shares her experiences to inspire others to visit this magical region.</p>
+    <p class="author-bio">She has been travelling to Calabria since 2005 – long before it became a popular destination. She has visited more than a dozen times, most often Reggio Calabria.</p>
+    {{ if ne .RelPermalink "/about/" }}<a class="author-more" href="/about/">More about the author</a>{{ end }}
     {{ end }}
   </div>
 </div>

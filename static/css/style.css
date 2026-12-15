@@ -787,16 +787,45 @@ body:not(.is-home) .site-main {
 }
 .author-name {
   font-family: 'Bodoni Moda', serif;
-  font-size: 1.05rem;
+  font-size: 1.2rem;
   font-weight: 700;
+  line-height: 1.3;
   color: #0F2E42;
-  margin-bottom: 0.4rem;
+  margin-bottom: 0.5rem;
 }
-.author-box p {
-  font-size: 0.82rem;
-  color: #7A7067;
-  line-height: 1.5;
+/* .author-box .author-bio (0,2,0) wygrywa z .page-content p (0,1,1) */
+.author-box .author-bio {
+  font-size: 0.95rem;
+  color: #4A4038;
+  line-height: 1.6;
   margin: 0;
+  max-width: 62ch;
+}
+.author-box .author-more {
+  display: inline-block;
+  margin-top: 0.6rem;
+  padding: 0.35rem 0;
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: #1B4D6E;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+.author-box .author-more:hover { color: #B9502F; }
+@media (max-width: 600px) {
+  .author-box {
+    display: grid;
+    grid-template-columns: 56px 1fr;
+    gap: 0 0.9rem;
+    align-items: center;
+    padding: 1.1rem;
+  }
+  .author-info { display: contents; }
+  .author-avatar { grid-column: 1; grid-row: 1 / 3; }
+  .author-label { grid-column: 2; grid-row: 1; align-self: end; margin: 0; }
+  .author-name { grid-column: 2; grid-row: 2; align-self: start; margin: 0; }
+  .author-box .author-bio { grid-column: 1 / -1; margin-top: 0.9rem; max-width: none; }
+  .author-box .author-more { grid-column: 1 / -1; justify-self: start; min-height: 44px; display: inline-flex; align-items: center; margin-top: 0; }
 }
 
 /* ── BREADCRUMBS ── */

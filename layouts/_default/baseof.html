@@ -40,13 +40,13 @@
   <link rel="icon" href="/favicon.svg" type="image/svg+xml">
   {{- partial "head-consent.html" . }}
 {{- partial "head-travelpayouts.html" . }}
-  <link rel="stylesheet" href="/css/style.css?v=54">
+  <link rel="stylesheet" href="/css/style.css?v=55">
   {{- if not $is404 }}
   {{ partial "schema-website.html" . }}
   {{ partial "schema-organization.html" . }}
   {{- end }}
 </head>
-<body{{ if .IsHome }} class="is-home"{{ end }}>
+<body class="{{ if .IsHome }}is-home{{ else }}has-float{{ end }}">
   <header class="site-header" id="site-header">
     <div class="container-wide">
       <a href="{{ .Site.Home.RelPermalink }}" class="site-logo" aria-label="Best of Calabria">
@@ -371,10 +371,10 @@
   {{ if not .IsHome }}
   {{ $pl := eq .Lang "pl" }}
   <div class="boc-float" aria-label="{{ if $pl }}Skróty{{ else }}Shortcuts{{ end }}">
-    <button type="button" class="boc-float-btn boc-float-weather" hidden aria-label="{{ if $pl }}Przejdź do pogody{{ else }}Go to weather{{ end }}">
+    <button type="button" class="boc-float-btn boc-float-weather" hidden disabled aria-label="{{ if $pl }}Przejdź do pogody{{ else }}Go to weather{{ end }}">
       <span class="boc-float-wx-icon"></span><span class="boc-float-wx-temp">{{ if $pl }}Pogoda{{ else }}Weather{{ end }}</span>
     </button>
-    <button type="button" class="boc-float-btn boc-float-top" aria-label="{{ if $pl }}Wróć na górę strony{{ else }}Back to top{{ end }}" title="{{ if $pl }}Do góry{{ else }}Back to top{{ end }}">
+    <button type="button" class="boc-float-btn boc-float-top" disabled aria-label="{{ if $pl }}Wróć na górę strony{{ else }}Back to top{{ end }}" title="{{ if $pl }}Do góry{{ else }}Back to top{{ end }}">
       <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 19V5M5 12l7-7 7 7"/></svg>
     </button>
   </div>
@@ -554,15 +554,33 @@
       var top = wrap.querySelector('.boc-float-top'), chip = wrap.querySelector('.boc-float-weather');
       var wx = document.querySelector('.boc-weather'), wxVisible = false, ticking = false;
       if (wx) chip.hidden = false;
+      // Przyciski chowają się, gdy zasłoniłyby ramkę FB albo linki stopki (pola dotyku na telefonie)
+      var blockers = Array.prototype.slice.call(document.querySelectorAll('.boc-fb-cta, .footer-links'));
+      var narrow = window.matchMedia('(max-width: 960px)');
+      function covered() {
+        if (!narrow.matches) return false;
+        var w = wrap.getBoundingClientRect(), zoneTop = w.top - 8;
+        return blockers.some(function(el) {
+          if (!el) return false;
+          var r = el.getBoundingClientRect();
+          return r.bottom > zoneTop && r.top < w.bottom && r.right > w.left;
+        });
+      }
       function update() {
         ticking = false;
-        var y = window.scrollY || window.pageYOffset;
-        top.classList.toggle('is-visible', y > 700);
-        if (wx) chip.classList.toggle('is-visible', y > 300 && !wxVisible);
+        var y = window.scrollY || window.pageYOffset, hide = covered();
+        show(top, y > 700 && !hide);
+        if (wx) show(chip, y > 300 && !wxVisible && !hide);
       }
-      window.addEventListener('scroll', function() {
+      function show(btn, on) {
+        btn.classList.toggle('is-visible', on);
+        btn.disabled = !on;
+      }
+      function schedule() {
         if (!ticking) { ticking = true; window.requestAnimationFrame(update); }
-      }, { passive: true });
+      }
+      window.addEventListener('scroll', schedule, { passive: true });
+      window.addEventListener('resize', schedule);
       if (wx && 'IntersectionObserver' in window) {
         new IntersectionObserver(function(e) { wxVisible = e[0].isIntersecting; update(); }).observe(wx);
       }

@@ -39,6 +39,10 @@
        plików cookie przy samym załadowaniu ramki (pomiar 9.12.2026: 0 cookie zamiast 5, bez doubleclick.net). */ -}}
 {{- $content = replace $content "https://www.youtube.com/embed/" "https://www.youtube-nocookie.com/embed/" -}}
 
+{{- /* 5a. Link „← Powrót do …” w osobnym akapicie dostaje klasę boc-back (pole dotyku 44 px w CSS).
+       Wzór: akapit zawiera wyłącznie ten link (<p><a href="…" …>← …</a></p>) – inne akapity zostają bez klasy. */ -}}
+{{- $content = replaceRE `<p><a (href="[^"]*"[^>]*)>(← [^<]*)</a>\s*</p>` `<p class="boc-back"><a ${1}>${2}</a></p>` $content -}}
+
 {{- /* 4. Ramka „Gdzie spać” na stronach miejscowości */ -}}
 {{- with partial "stay-box.html" $page -}}
   {{- if in $content `<div class="boc-nearby-box"` -}}

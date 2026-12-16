@@ -2081,3 +2081,51 @@ details.boc-sources-box[open] > .boc-sources-summary { border-bottom: 1px solid 
 .footer-legal { margin-top: 0.4rem; }
 .footer-legal a { color: rgba(255,255,255,0.6); text-decoration: none; }
 .footer-legal a:hover { color: #fff; }
+
+/* Link „← Powrót do …” (klasa dopisywana w partialu content.html): pole dotyku 44 px na każdej szerokości */
+.boc-back a { display: inline-flex; align-items: center; min-height: 44px; }
+
+/* ── Pola dotyku ≥ 44 px na telefonie (K10, v=55) – tylko ≤ 960 px, desktop bez zmian ── */
+@media (max-width: 960px) {
+  /* Hamburger: pole 44×44, ujemny margines trzyma ikonę w tym samym miejscu */
+  .mobile-toggle { width: 44px; min-width: 44px; height: 44px; padding: 0; margin-right: -10px; flex-shrink: 0; }
+  /* Menu: przycisk CTA, przełącznik języka, pozycje podmenu */
+  .nav-cta a { display: inline-flex; align-items: center; min-height: 44px; }
+  .lang-current { min-height: 44px; }
+  .lang-option { min-height: 44px; }
+  .mega-col a { display: flex; flex-direction: column; justify-content: center; min-height: 44px; }
+  /* Okruszki: pasek nie rośnie – mniejszy padding paska, wyższe linki; ujemny margines trzyma tekst w miejscu */
+  .breadcrumbs { padding: 0; }
+  .breadcrumb-list a { display: inline-flex; align-items: center; min-height: 44px; padding: 0 0.5rem; margin: 0 -0.5rem; }
+  .breadcrumb-list li[aria-current="page"] { min-height: 44px; }
+  /* Spis treści: celem jest cały wiersz, odstęp pionowy przeniesiony z li na link */
+  .boc-toc li { padding: 0; }
+  .boc-toc a:not(.boc-toc-wiki) { flex: 1; min-height: 44px; padding: 0.65rem 0; }
+  /* Źródła: link jako blok 44 px, notka zawsze w linii pod nim; odstęp między pozycjami daje sama wysokość */
+  .boc-sources-list li { margin: 0; }
+  .boc-sources-list a { display: block; padding: 0.7rem 0; }
+  .boc-sources-list .boc-source-note { display: block; padding-bottom: 0.35rem; }
+  .boc-sources-list li::before { top: calc(0.7rem + 0.6em); }
+  /* Stopka */
+  .footer-col a { display: flex; align-items: center; min-height: 44px; padding: 0; }
+  .footer-social { min-height: 44px; }
+  /* Strony miesięcy: lista „Inne miesiące” (partial month-body.html) */
+  #inne-miesiace + ul a, #other-months + ul a, .boc-month-list a { display: inline-flex; align-items: center; min-height: 44px; }
+  /* Ramka autora: „Więcej o autorce” (do 600 px reguła już była, tu także 601–960 px) */
+  .author-box .author-more { display: inline-flex; align-items: center; min-height: 44px; }
+  /* Strona główna: „Wszystkie wpisy →” */
+  .latest-posts-cta a { min-height: 44px; }
+  /* Pływająca pigułka pogody */
+  .boc-float-weather { height: 44px; }
+  /* Miejsce pod stopką na stos pływających przycisków: na samym dole strony nie zasłaniają linków stopki
+     (gdy zasłaniają ramkę FB albo linki stopki, skrypt w baseof.html je chowa) */
+  body.has-float .footer-bottom { padding-bottom: calc(1.2rem + 64px); }
+}
+/* Wąskie telefony (320–400 px): logo mniejsze, żeby hamburger mieścił się na ekranie; kolumny stopki zawijają się */
+@media (max-width: 400px) {
+  .logo-img { height: 46px; }
+  .footer-links { flex-wrap: wrap; gap: 1.5rem 2rem; }
+}
+@media (min-width: 481px) and (max-width: 960px) {
+  .boc-toc .boc-toc-wiki { display: inline-flex; align-items: center; min-height: 44px; }
+}

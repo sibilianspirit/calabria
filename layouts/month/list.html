@@ -9,7 +9,7 @@
   <article class="page-content">
     {{ $pl := eq .Lang "pl" }}
     <p>{{ .Description }}</p>
-    <ul>
+    <ul class="boc-month-list">
       {{ range sort .Pages "Params.month" }}
       <li><a href="{{ .RelPermalink }}">{{ .Title }}</a></li>
       {{ end }}

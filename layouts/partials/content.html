@@ -6,6 +6,7 @@
        4. ramka „Gdzie spać” (partial stay-box.html) przed ramką „W pobliżu” – tylko przy params.stayBox.enabled;
        6. ramka „W skrócie” (partial glance.html) po pierwszym akapicie – tylko przy polu `glance` strony;
        7. „W tej sekcji” + „Planuj wyjazd” (partial sidebar-nav.html) nad FAQ / ramką źródeł – widoczne tylko ≤960 px;
+       8. ramka źródeł jako zwinięte <details> z licznikiem w <summary> – zawsze na końcu obróbki;
        3. sloty reklamowe – tylko przy params.ads.enabled = true: po 2. akapicie wstępu
           (albo przed pierwszą sekcją), przed środkową sekcją i przed ramką źródeł. Nigdy nad H1
           (H1 jest w hero, poza treścią). Wyłączenie na jednej stronie: `ads: false` we frontmatterze. */ -}}
@@ -111,6 +112,21 @@
       {{- end -}}
     {{- end -}}
     {{- $content = replace $out `<div class="boc-sources-box"` (print $bottom `<div class="boc-sources-box"`) 1 -}}
+  {{- end -}}
+{{- end -}}
+
+{{- /* 8. Ramka źródeł zwinięta: <div class="boc-sources-box"> → <details class="boc-sources-box">.
+       Istniejący nagłówek <h2 class="boc-section-title"> trafia do <summary> (jeden tytuł, bez dublowania)
+       i dostaje licznik pozycji listy. Na samym końcu, bo kroki 4, 7 i 3 szukają jeszcze <div class="boc-sources-box">.
+       Zwykłe replace, nie replaceRE (w treści źródeł bywa „$”). Kotwica do ramki (#zrodla / #sources)
+       otwiera ją skryptem w baseof.html. */ -}}
+{{- range findRESubmatch `(?s)<div class="boc-sources-box">\s*(<h2 class="boc-section-title"[^>]*>)(.*?)</h2>(.*?</ul>)\s*</div>` $content -}}
+  {{- $whole := index . 0 -}}
+  {{- /* Dopasowanie nie może sięgać do drugiej ramki (np. ramka z <p> po </ul> + następna ramka) – wtedy zostawiamy bez zmian. */ -}}
+  {{- if not (in (index . 3) "boc-sources-box") -}}
+  {{- $n := len (findRE `<li[\s>]` (index . 3)) -}}
+  {{- $new := print `<details class="boc-sources-box">` "\n" `<summary class="boc-sources-summary">` (index . 1) (index . 2) ` <span class="boc-sources-count">(` $n `)</span></h2></summary>` "\n" `<div class="boc-sources-body">` (index . 3) "\n</div>\n</details>" -}}
+  {{- $content = replace $content $whole $new 1 -}}
   {{- end -}}
 {{- end -}}
 

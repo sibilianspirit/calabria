@@ -1,4 +1,4 @@
-{{/* Ramka „Skomentuj na Facebooku” + udostępnij – pod treścią, nad author-boxem. Pomijana na stronach informacyjnych. */}}
+{{/* Ramka „Skomentuj na Facebooku” + udostępnij – ostatnia ramka artykułu: pod author-boxem (na blogu także pod „Przeczytaj też”). Pomijana na stronach informacyjnych. */}}
 {{ $fb := .Site.Params.facebook }}
 {{ $skip := slice "o-nas" "kontakt" "wspolpraca" "linki-afiliacyjne" "about" "contact" "partnership" "affiliate-disclosure" }}
 {{ if and $fb .Section (not (in $skip .Section)) (in (slice "page" "section") .Kind) }}

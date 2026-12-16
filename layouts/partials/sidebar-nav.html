@@ -1,0 +1,40 @@
+{{- /* Ramka nawigacji sidebara – wspólny kod dla <aside> i wersji w treści (mobile, nad FAQ).
+       Wywołanie: partial "sidebar-nav.html" (dict "page" $page "box" "section"|"cta" "inline" bool "extra" "klasy")
+       - box "section": „W tej sekcji” (tylko gdy strona ma rodzica), "cta": „Planuj wyjazd”;
+       - inline: wersja w treści – tytuł jako <div> (bez <h3>/<h2>/<p>: kod reklam i ramki „W skrócie” liczy <h2 i </p>);
+       - extra: dodatkowe klasy ramki (np. sidebar-box--inline-dup – ukrycie w aside na mobile). */ -}}
+{{- $page := .page -}}
+{{- $pl := eq $page.Lang "pl" -}}
+{{- $inline := .inline -}}
+{{- $extra := .extra | default "" -}}
+{{- if eq .box "section" -}}
+{{- with $page.Parent }}
+  <div class="sidebar-box{{ with $extra }} {{ . }}{{ end }}">
+    {{ if $inline }}<div class="sidebar-title">{{ else }}<h3 class="sidebar-title">{{ end }}{{ if $pl }}W tej sekcji{{ else }}In this section{{ end }}{{ if $inline }}</div>{{ else }}</h3>{{ end }}
+    <ul class="sidebar-links">
+      {{- range .Pages }}
+      <li{{ if eq $page.RelPermalink .RelPermalink }} class="is-active"{{ end }}>
+        <a href="{{ .RelPermalink }}"{{ if eq $page.RelPermalink .RelPermalink }} aria-current="page"{{ end }}>{{ .Title }}</a>
+      </li>
+      {{- end }}
+    </ul>
+  </div>
+{{- end -}}
+{{- else if eq .box "cta" }}
+  <div class="sidebar-box sidebar-cta{{ with $extra }} {{ . }}{{ end }}">
+    {{ if $inline }}<div class="sidebar-title">{{ else }}<h3 class="sidebar-title">{{ end }}{{ if $pl }}Planuj wyjazd{{ else }}Plan your trip{{ end }}{{ if $inline }}</div>{{ else }}</h3>{{ end }}
+    <ul class="sidebar-links">
+      {{- if $pl }}
+      <li><a href="/pl/praktyczne/jak-dojechac/">Jak dojechać</a></li>
+      <li><a href="/pl/praktyczne/noclegi/">Noclegi</a></li>
+      <li><a href="/pl/praktyczne/wynajem-samochodu/">Wynajem samochodu</a></li>
+      <li><a href="/pl/praktyczne/plan-7-dni/">Plan na 7 dni</a></li>
+      {{- else }}
+      <li><a href="/practical/getting-there/">Getting There</a></li>
+      <li><a href="/practical/accommodation/">Where to Stay</a></li>
+      <li><a href="/practical/car-rental/">Car Rental</a></li>
+      <li><a href="/practical/itinerary-7-days/">7-Day Itinerary</a></li>
+      {{- end }}
+    </ul>
+  </div>
+{{- end -}}

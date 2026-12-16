@@ -923,11 +923,21 @@ body:not(.is-home) .site-main {
   align-items: start;
 }
 
-/* ── SIDEBAR ── */
+/* ── SIDEBAR ──
+   Aside bez sticky (był wyższy niż okno – dolne ramki nieosiągalne). Aside rozciągnięty na wysokość
+   kolumny treści; sticky tylko ostatnia ramka („Planuj wyjazd”) – jest ostatnia, więc nic pod nią
+   nie wjeżdża i niczego nie zasłania. Przy niskim oknie (<640 px) bez sticky. */
 .sidebar {
-  position: sticky;
-  top: 80px;
+  align-self: stretch;
 }
+@media (min-width: 961px) and (min-height: 640px) {
+  .sidebar-sticky {
+    position: sticky;
+    top: 100px; /* nagłówek ma ok. 85 px */
+  }
+}
+/* Wersja w treści (content.html, krok 7) – tylko ≤960 px */
+.boc-sidenav-inline { display: none; }
 .sidebar-box {
   background: #FAF8F5;
   border: 1px solid #E0D8CE;
@@ -1695,7 +1705,42 @@ body:not(.is-home) .site-main {
 /* ── MEDIA QUERIES ── */
 @media (max-width: 960px) {
   .content-with-sidebar { grid-template-columns: minmax(0, 1fr); }
-  .sidebar { position: static; display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 1rem; }
+  .sidebar { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 1rem; }
+  /* Ramki wstawione do treści (nad FAQ) – w aside ich kopie znikają */
+  .sidebar-box--inline-dup { display: none; }
+  /* Ramki jedna pod drugą, linki w nich jako pigułki w 2 kolumnach (kompaktowo) */
+  .boc-sidenav-inline {
+    display: grid;
+    gap: 1rem;
+    margin: 2rem 0 2.2rem;
+  }
+  .boc-sidenav-inline .sidebar-box { margin: 0; padding: 1rem; }
+  .boc-sidenav-inline .sidebar-title { margin-bottom: 0.7rem; }
+  .page-content .boc-sidenav-inline .sidebar-links {
+    margin: 0;
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 0.45rem;
+  }
+  .page-content .boc-sidenav-inline .sidebar-links li { margin: 0; font-size: 1rem; line-height: 1.25; }
+  .page-content .boc-sidenav-inline .sidebar-links a {
+    height: 100%;
+    padding: 0.45rem 0.65rem;
+    font-size: 0.85rem;
+    color: #2A2520;
+    text-decoration: none;
+    background: #fff;
+    border: 1px solid #E0D8CE;
+    border-radius: 6px;
+    overflow-wrap: anywhere;
+  }
+  .page-content .boc-sidenav-inline .sidebar-links a:hover,
+  .page-content .boc-sidenav-inline .sidebar-links .is-active a { background: #1B4D6E; border-color: #1B4D6E; color: #fff; }
+  .page-content .boc-sidenav-inline .sidebar-links .is-active a { font-weight: 700; }
+  .page-content .boc-sidenav-inline .sidebar-cta .sidebar-links a { color: rgba(255,255,255,0.9); background: rgba(255,255,255,0.06); border-color: rgba(255,255,255,0.22); }
+  .page-content .boc-sidenav-inline .sidebar-cta .sidebar-links a:hover { background: rgba(255,255,255,0.16); color: #fff; }
+  /* Pola dotyku ≥ 44 px (aside i treść) */
+  .sidebar-links a { display: flex; align-items: center; min-height: 44px; padding-top: 0.5rem; padding-bottom: 0.5rem; }
 }
 /* ── Header: kompaktowe menu na średnich ekranach (961–1400px) ── */
 @media (max-width: 1400px) and (min-width: 961px) {

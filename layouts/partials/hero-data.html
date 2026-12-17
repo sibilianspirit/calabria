@@ -8,7 +8,7 @@
 
 {{/* 0. Frontmatter */}}
 {{ with .Params.hero }}
-  {{ $hero = dict "src" . "credit" $.Params.hero_credit }}
+  {{ $hero = dict "src" . "credit" $.Params.hero_credit "ai" $.Params.hero_ai }}
 {{ end }}
 
 {{/* 1a. Strona główna działu – tylko ona, nie miasta (też są sekcjami) ani strony o tym samym slugu */}}

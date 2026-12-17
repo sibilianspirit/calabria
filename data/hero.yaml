@@ -8,7 +8,8 @@
 # Klucze w `slugs` muszą być jednoznaczne w całym serwisie – `plaze`/`beaches` mają dwie strony, dlatego są we frontmatterach.
 slugs:
   tropea:
-    src: /images/own/tropea-santa-maria-od-plazy.webp
+    src: /images/own/tropea-santa-maria-od-plazy-retusz.webp
+    ai: true
     credit: 'Best of Calabria'
     pos: center 25%
   scilla:
@@ -40,7 +41,8 @@ slugs:
     src: /images/own/reggio-calabria-hero.webp
     credit: 'Best of Calabria'
   aspromonte:
-    src: /images/commons/natura-aspromonte-2.webp
+    src: /images/commons/natura-aspromonte-2-retusz.webp
+    ai: true
     credit: '<a href="https://commons.wikimedia.org/w/index.php?curid=11460505" rel="nofollow noopener" target="_blank">Motorpferd</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0" rel="nofollow noopener" target="_blank">CC BY-SA 3.0</a>, Wikimedia Commons'
     pos: center 70%
   sila:
@@ -57,37 +59,45 @@ slugs:
     src: /images/commons/natura-capo-vaticano-2.webp
     credit: '<a href="https://commons.wikimedia.org/w/index.php?curid=18164363" rel="nofollow noopener" target="_blank">CTHOE</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0" rel="nofollow noopener" target="_blank">CC BY-SA 3.0</a>, Wikimedia Commons'
   lotnisko-lamezia-tropea-dojazd:
-    src: /images/commons/praktyczne-jak-dojechac-1.webp
+    src: /images/commons/praktyczne-jak-dojechac-1-retusz.webp
+    ai: true
     credit: '<a href="https://commons.wikimedia.org/w/index.php?curid=3450983" rel="nofollow noopener" target="_blank">GJo</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0" rel="nofollow noopener" target="_blank">CC BY-SA 3.0</a>, Wikimedia Commons'
     pos: center 85%
   lamezia-airport-to-tropea:
-    src: /images/commons/praktyczne-jak-dojechac-1.webp
+    src: /images/commons/praktyczne-jak-dojechac-1-retusz.webp
+    ai: true
     credit: '<a href="https://commons.wikimedia.org/w/index.php?curid=3450983" rel="nofollow noopener" target="_blank">GJo</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0" rel="nofollow noopener" target="_blank">CC BY-SA 3.0</a>, Wikimedia Commons'
     pos: center 85%
   prom-kalabria-sycylia:
-    src: /images/own/reggio-etna-ciesnina.webp
+    src: /images/own/reggio-etna-ciesnina-retusz.webp
+    ai: true
     credit: 'Best of Calabria'
     pos: center 80%
   ferry-calabria-sicily:
-    src: /images/own/reggio-etna-ciesnina.webp
+    src: /images/own/reggio-etna-ciesnina-retusz.webp
+    ai: true
     credit: 'Best of Calabria'
     pos: center 80%
 
 sections:
   kierunki:
-    src: /images/own/tropea-santa-maria-od-plazy.webp
+    src: /images/own/tropea-santa-maria-od-plazy-retusz.webp
+    ai: true
     credit: 'Best of Calabria'
     pos: center 25%
   destinations:
-    src: /images/own/tropea-santa-maria-od-plazy.webp
+    src: /images/own/tropea-santa-maria-od-plazy-retusz.webp
+    ai: true
     credit: 'Best of Calabria'
     pos: center 25%
   natura:
-    src: /images/commons/natura-aspromonte-2.webp
+    src: /images/commons/natura-aspromonte-2-retusz.webp
+    ai: true
     credit: '<a href="https://commons.wikimedia.org/w/index.php?curid=11460505" rel="nofollow noopener" target="_blank">Motorpferd</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0" rel="nofollow noopener" target="_blank">CC BY-SA 3.0</a>, Wikimedia Commons'
     pos: center 70%
   nature:
-    src: /images/commons/natura-aspromonte-2.webp
+    src: /images/commons/natura-aspromonte-2-retusz.webp
+    ai: true
     credit: '<a href="https://commons.wikimedia.org/w/index.php?curid=11460505" rel="nofollow noopener" target="_blank">Motorpferd</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0" rel="nofollow noopener" target="_blank">CC BY-SA 3.0</a>, Wikimedia Commons'
     pos: center 70%
   kuchnia:

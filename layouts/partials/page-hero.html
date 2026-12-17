@@ -42,6 +42,6 @@
     <div class="page-hero-line"></div>
   </div>
   {{- if $hero.src }}{{ with $hero.credit }}
-  <p class="page-hero-credit">{{ if eq $.Lang "pl" }}Fot. {{ else }}Photo: {{ end }}{{ . | safeHTML }}</p>
+  <p class="page-hero-credit">{{ if eq $.Lang "pl" }}Fot. {{ else }}Photo: {{ end }}{{ . | safeHTML }}{{ if $hero.ai }}{{ if eq $.Lang "pl" }}, retusz AI{{ else }}, AI-retouched{{ end }}{{ end }}</p>
   {{- end }}{{ end }}
 </section>

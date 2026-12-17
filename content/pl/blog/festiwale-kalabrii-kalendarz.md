@@ -5,6 +5,7 @@ date: 2026-12-17
 translationKey: "blog-festiwale-kalabrii-kalendarz"
 image: "/images/commons/blog-festiwale-kalabrii-2.webp"
 description: "Kalendarz świąt i festiwali w Kalabrii na 2027 r.: Wielkanoc 28 marca, procesje Wielkiego Tygodnia, sagry ’ndui i cebuli, Ferragosto, święta patronów i dni wolne od pracy."
+hero_pos: center 8%
 ---
 
 W Kalabrii prawie każdy tydzień roku ma swoje święto: procesję, sagrę albo odpust patrona. Część z nich ma stałą datę, część zależy od Wielkanocy, a terminy festiwali muzycznych i kulinarnych organizatorzy ogłaszają dopiero kilka miesięcy wcześniej. **Ułożyliśmy kalendarz na 2027 rok miesiąc po miesiącu i przy każdym wydarzeniu zaznaczyliśmy, czy data jest pewna, wyliczona z kalendarza, czy tylko spodziewana.** Opisy największych świąt i tradycji – Varii di Palmi, pielgrzymki do Polsi czy tarantelli – znajdziesz na stronie [Tradycje i festiwale Kalabrii](/pl/kultura/tradycje-i-festiwale/); poniżej jest kalendarz do planowania wyjazdu.

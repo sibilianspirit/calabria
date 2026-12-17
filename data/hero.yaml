@@ -1,0 +1,130 @@
+# Zdjęcia w hero podstron (czyta layouts/partials/hero-data.html; ten sam obraz idzie do og:image).
+# Kolejność wyboru: frontmatter `hero:` → sections (tylko strona główna działu) → slugs → pierwszy <img> w treści
+# → slug rodzica → sections (domyślne dla działu).
+#   src     ścieżka w static/
+#   credit  podpis bez „Fot.”/„Photo:” (przedrostek dodaje szablon); HTML taki jak w .boc-photo-credit w treści
+#   pos     kadr (background-position), domyślnie „center 30%”
+# To samo na pojedynczej stronie: `hero:`, `hero_credit:`, `hero_pos:` we frontmatterze.
+# Klucze w `slugs` muszą być jednoznaczne w całym serwisie – `plaze`/`beaches` mają dwie strony, dlatego są we frontmatterach.
+slugs:
+  tropea:
+    src: /images/own/tropea-santa-maria-od-plazy.webp
+    credit: 'Best of Calabria'
+    pos: center 25%
+  scilla:
+    src: /images/own/scilla-marina-grande-castello.webp
+    credit: 'Best of Calabria'
+  bova:
+    src: /images/commons/kierunki-bova-zamek-normanski-1.webp
+    credit: '<a href="https://commons.wikimedia.org/w/index.php?curid=122521901" rel="nofollow noopener" target="_blank">Cesare Barillà</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0" rel="nofollow noopener" target="_blank">CC BY-SA 4.0</a>, Wikimedia Commons'
+  catanzaro:
+    src: /images/commons/kierunki-catanzaro-most-bisantis-1.webp
+    credit: '<a href="https://commons.wikimedia.org/w/index.php?curid=26048143" rel="nofollow noopener" target="_blank">Glabb</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0" rel="nofollow noopener" target="_blank">CC BY-SA 3.0</a>, Wikimedia Commons'
+  cosenza:
+    src: /images/commons/kierunki-cosenza-1.webp
+    credit: '<a href="https://commons.wikimedia.org/w/index.php?curid=179126504" rel="nofollow noopener" target="_blank">Giorgio Grano</a>, <a href="http://creativecommons.org/publicdomain/zero/1.0/deed.en" rel="nofollow noopener" target="_blank">CC0</a>, Wikimedia Commons'
+  pizzo:
+    src: /images/commons/kierunki-pizzo-2.webp
+    credit: '<a href="https://commons.wikimedia.org/w/index.php?curid=71236914" rel="nofollow noopener" target="_blank">Piervincenzo Madeo</a>, <a href="https://creativecommons.org/licenses/by/3.0" rel="nofollow noopener" target="_blank">CC BY 3.0</a>, Wikimedia Commons'
+  gerace:
+    src: /images/commons/kierunki-gerace-2.webp
+    credit: '<a href="https://commons.wikimedia.org/w/index.php?curid=141240823" rel="nofollow noopener" target="_blank">Effems</a>, <a href="http://creativecommons.org/publicdomain/zero/1.0/deed.en" rel="nofollow noopener" target="_blank">CC0</a>, Wikimedia Commons'
+  locri:
+    src: /images/commons/kierunki-locri-park-archeologiczny-2.webp
+    credit: '<a href="https://commons.wikimedia.org/w/index.php?curid=64391951" rel="nofollow noopener" target="_blank">Sandro Baldi</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0" rel="nofollow noopener" target="_blank">CC BY-SA 4.0</a>, Wikimedia Commons'
+  stilo:
+    src: /images/commons/kierunki-stilo-cattolica-1.webp
+    credit: '<a href="https://commons.wikimedia.org/w/index.php?curid=59768615" rel="nofollow noopener" target="_blank">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0" rel="nofollow noopener" target="_blank">CC BY 3.0</a>, Wikimedia Commons'
+    pos: center 14%
+  reggio-calabria:
+    src: /images/own/reggio-calabria-hero.webp
+    credit: 'Best of Calabria'
+  aspromonte:
+    src: /images/commons/natura-aspromonte-2.webp
+    credit: '<a href="https://commons.wikimedia.org/w/index.php?curid=11460505" rel="nofollow noopener" target="_blank">Motorpferd</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0" rel="nofollow noopener" target="_blank">CC BY-SA 3.0</a>, Wikimedia Commons'
+    pos: center 70%
+  sila:
+    src: /images/commons/natura-sila-1.webp
+    credit: '<a href="https://commons.wikimedia.org/w/index.php?curid=11418006" rel="nofollow noopener" target="_blank">Motorpferd</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0" rel="nofollow noopener" target="_blank">CC BY-SA 3.0</a>, Wikimedia Commons'
+  pollino:
+    src: /images/commons/natura-pollino-2.webp
+    credit: '<a href="https://commons.wikimedia.org/w/index.php?curid=107317854" rel="nofollow noopener" target="_blank">Marigino975</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0" rel="nofollow noopener" target="_blank">CC BY-SA 4.0</a>, Wikimedia Commons'
+    pos: center 45%
+  costa-viola:
+    src: /images/own/scilla-marina-grande-z-gory.webp
+    credit: 'Best of Calabria'
+  capo-vaticano:
+    src: /images/commons/natura-capo-vaticano-2.webp
+    credit: '<a href="https://commons.wikimedia.org/w/index.php?curid=18164363" rel="nofollow noopener" target="_blank">CTHOE</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0" rel="nofollow noopener" target="_blank">CC BY-SA 3.0</a>, Wikimedia Commons'
+  lotnisko-lamezia-tropea-dojazd:
+    src: /images/commons/praktyczne-jak-dojechac-1.webp
+    credit: '<a href="https://commons.wikimedia.org/w/index.php?curid=3450983" rel="nofollow noopener" target="_blank">GJo</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0" rel="nofollow noopener" target="_blank">CC BY-SA 3.0</a>, Wikimedia Commons'
+    pos: center 85%
+  lamezia-airport-to-tropea:
+    src: /images/commons/praktyczne-jak-dojechac-1.webp
+    credit: '<a href="https://commons.wikimedia.org/w/index.php?curid=3450983" rel="nofollow noopener" target="_blank">GJo</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0" rel="nofollow noopener" target="_blank">CC BY-SA 3.0</a>, Wikimedia Commons'
+    pos: center 85%
+  prom-kalabria-sycylia:
+    src: /images/own/reggio-etna-ciesnina.webp
+    credit: 'Best of Calabria'
+    pos: center 80%
+  ferry-calabria-sicily:
+    src: /images/own/reggio-etna-ciesnina.webp
+    credit: 'Best of Calabria'
+    pos: center 80%
+
+sections:
+  kierunki:
+    src: /images/own/tropea-santa-maria-od-plazy.webp
+    credit: 'Best of Calabria'
+    pos: center 25%
+  destinations:
+    src: /images/own/tropea-santa-maria-od-plazy.webp
+    credit: 'Best of Calabria'
+    pos: center 25%
+  natura:
+    src: /images/commons/natura-aspromonte-2.webp
+    credit: '<a href="https://commons.wikimedia.org/w/index.php?curid=11460505" rel="nofollow noopener" target="_blank">Motorpferd</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0" rel="nofollow noopener" target="_blank">CC BY-SA 3.0</a>, Wikimedia Commons'
+    pos: center 70%
+  nature:
+    src: /images/commons/natura-aspromonte-2.webp
+    credit: '<a href="https://commons.wikimedia.org/w/index.php?curid=11460505" rel="nofollow noopener" target="_blank">Motorpferd</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0" rel="nofollow noopener" target="_blank">CC BY-SA 3.0</a>, Wikimedia Commons'
+    pos: center 70%
+  kuchnia:
+    src: /images/commons/kuchnia-nduja-1.webp
+    credit: '<a href="https://commons.wikimedia.org/w/index.php?curid=35261252" rel="nofollow noopener" target="_blank">Alice Wiegand</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0" rel="nofollow noopener" target="_blank">CC BY-SA 4.0</a>, Wikimedia Commons'
+    pos: center 60%
+  cuisine:
+    src: /images/commons/kuchnia-nduja-1.webp
+    credit: '<a href="https://commons.wikimedia.org/w/index.php?curid=35261252" rel="nofollow noopener" target="_blank">Alice Wiegand</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0" rel="nofollow noopener" target="_blank">CC BY-SA 4.0</a>, Wikimedia Commons'
+    pos: center 60%
+  kultura:
+    src: /images/commons/kultura-magna-graecia-2.webp
+    credit: '<a href="https://commons.wikimedia.org/w/index.php?curid=194542234" rel="nofollow noopener" target="_blank">Benjamin Smith</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0" rel="nofollow noopener" target="_blank">CC BY-SA 4.0</a>, Wikimedia Commons'
+    pos: center 3%
+  culture:
+    src: /images/commons/kultura-magna-graecia-2.webp
+    credit: '<a href="https://commons.wikimedia.org/w/index.php?curid=194542234" rel="nofollow noopener" target="_blank">Benjamin Smith</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0" rel="nofollow noopener" target="_blank">CC BY-SA 4.0</a>, Wikimedia Commons'
+    pos: center 3%
+  praktyczne:
+    src: /images/commons/praktyczne-wynajem-samochodu-1.webp
+    credit: '<a href="https://commons.wikimedia.org/w/index.php?curid=26047876" rel="nofollow noopener" target="_blank">Glabb</a>, domena publiczna, Wikimedia Commons'
+  practical:
+    src: /images/commons/praktyczne-wynajem-samochodu-1.webp
+    credit: '<a href="https://commons.wikimedia.org/w/index.php?curid=26047876" rel="nofollow noopener" target="_blank">Glabb</a>, public domain, Wikimedia Commons'
+  blog:
+    src: /images/commons/blog-najlepsze-plaze-kalabrii-2.webp
+    credit: '<a href="https://commons.wikimedia.org/w/index.php?curid=107261264" rel="nofollow noopener" target="_blank">Effems</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0" rel="nofollow noopener" target="_blank">CC BY-SA 4.0</a>, Wikimedia Commons'
+    pos: center 45%
+  zycie-w-kalabrii:
+    src: /images/own/tropea-klif-arkady.webp
+    credit: 'Best of Calabria'
+  living:
+    src: /images/own/tropea-klif-arkady.webp
+    credit: 'Best of Calabria'
+  kiedy-jechac:
+    src: /images/own/tropea-santa-maria-widok.webp
+    credit: 'Best of Calabria'
+  when-to-visit:
+    src: /images/own/tropea-santa-maria-widok.webp
+    credit: 'Best of Calabria'

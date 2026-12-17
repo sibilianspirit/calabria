@@ -1,0 +1,46 @@
+{{/* Zwraca dict zdjęcia hero strony: src, credit (podpis bez „Fot.”/„Photo:”), pos (kadr). Dane: data/hero.yaml.
+     Kolejność: frontmatter hero: → strona główna działu (sections) → slug (slugs) → pierwszy obraz z treści
+     → slug rodzica → domyślne dla działu (sections). Zdjęcie z treści nie dostaje podpisu – ma go niżej, w treści.
+     Używane przez page-hero.html; samą ścieżkę (og:image, schema) daje hero-image.html. */}}
+{{ $hero := dict }}
+{{ $slugs := site.Data.hero.slugs }}
+{{ $sections := site.Data.hero.sections }}
+
+{{/* 0. Frontmatter */}}
+{{ with .Params.hero }}
+  {{ $hero = dict "src" . "credit" $.Params.hero_credit }}
+{{ end }}
+
+{{/* 1a. Strona główna działu – tylko ona, nie miasta (też są sekcjami) ani strony o tym samym slugu */}}
+{{ if and (not $hero.src) .IsSection .Parent }}
+  {{ if .Parent.IsHome }}
+    {{ with index $sections .Section }}{{ $hero = . }}{{ end }}
+  {{ end }}
+{{ end }}
+
+{{/* 1b. Slug */}}
+{{ if not $hero.src }}
+  {{ with index $slugs .Slug }}{{ $hero = . }}{{ end }}
+{{ end }}
+
+{{/* 2. Pierwszy obraz z treści */}}
+{{ if not $hero.src }}
+  {{ with findRESubmatch `<img\b[^>]*?\ssrc="(/images/[^"]+)"` .RawContent 1 }}
+    {{ $hero = dict "src" (index (index . 0) 1) }}
+  {{ end }}
+{{ end }}
+
+{{/* 3. Slug rodzica (podstrony atrakcji) */}}
+{{ if not $hero.src }}
+  {{ with .Parent }}
+    {{ with index $slugs .Slug }}{{ $hero = . }}{{ end }}
+  {{ end }}
+{{ end }}
+
+{{/* 4. Domyślne dla działu */}}
+{{ if not $hero.src }}
+  {{ with index $sections .Section }}{{ $hero = . }}{{ end }}
+{{ end }}
+
+{{ with .Params.hero_pos }}{{ $hero = merge $hero (dict "pos" .) }}{{ end }}
+{{ return $hero }}

@@ -5,6 +5,7 @@ date: 2026-12-17
 translationKey: "blog-festiwale-kalabrii-kalendarz"
 image: "/images/commons/blog-festiwale-kalabrii-2.webp"
 description: "A 2027 calendar of festivals and holidays in Calabria: Easter on 28 March, Holy Week processions, the ’nduja and red onion festivals, Ferragosto, patron saints' days and public holidays."
+hero_pos: center 8%
 ---
 
 In Calabria almost every week of the year has its celebration: a procession, a food festival (*sagra*) or a patron saint's day. Some have a fixed date, some depend on Easter, and the dates of music and food festivals are announced by the organisers only a few months ahead. **We have gone through 2027 month by month and noted for each event whether the date is certain, worked out from the calendar or merely expected.** Descriptions of the biggest celebrations and traditions – the Varia di Palmi, the pilgrimage to Polsi, the tarantella – are on our [Traditions and festivals of Calabria](/culture/traditions-festivals/) page; this is the calendar for planning a trip.

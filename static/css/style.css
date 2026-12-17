@@ -875,19 +875,25 @@ body:not(.is-home) .site-main {
   position: relative;
   overflow: hidden;
 }
+/* Ze zdjęciem: tytuł na jasnym tle po lewej, zdjęcie w pełnych kolorach po prawej (48%), maska wygasza jego
+   lewą krawędź. ≤768 px zdjęcie na górze, tytuł pod nim (blok @media niżej). */
 .page-hero.has-bg {
-  background: linear-gradient(160deg, #0F2E42 0%, #1B4D6E 60%, #2a6a8f 100%);
-  color: #fff;
-  padding: 4rem 0 3rem;
+  display: flex;
+  align-items: center;
+  min-height: 340px;
 }
 .page-hero.has-bg::before {
   content: '';
   position: absolute;
-  top: 0; left: 0; right: 0; bottom: 0;
-  background: var(--hero-bg) center/cover no-repeat;
-  opacity: 0.2;
+  top: 0; right: 0; bottom: 0;
+  width: 48%;
+  background: var(--hero-bg) var(--hero-pos, center 30%)/cover no-repeat; /* 30%: szczyty budowli i skał zostają w kadrze; --hero-pos: wyjątki z data/hero.yaml i hero_pos: */
+  -webkit-mask-image: linear-gradient(to right, transparent 0, #000 18%);
+  mask-image: linear-gradient(to right, transparent 0, #000 18%);
 }
 .page-hero .container-wide { position: relative; z-index: 1; }
+.page-hero.has-bg .container-wide { width: 100%; }
+.page-hero.has-bg .container-wide > * { max-width: 50%; }
 .page-hero-kicker {
   font-size: 0.72rem;
   font-weight: 700;
@@ -896,15 +902,16 @@ body:not(.is-home) .site-main {
   color: #7A6A4F;
   margin-bottom: 0.75rem;
 }
-.page-hero.has-bg .page-hero-kicker { color: #EDE5D3; }
 .page-hero h1 {
   font-family: 'Bodoni Moda', serif;
   font-size: 3rem;
   font-weight: 700;
   line-height: 1.1;
+  color: #0F2E42;
   margin: 0;
 }
-.page-hero:not(.has-bg) h1 { color: #0F2E42; }
+/* Kolumna tytułu ma połowę szerokości – pismo maleje do ok. 2.2rem przy 769 px, pełne 3rem od 1400 px */
+.page-hero.has-bg h1 { font-size: clamp(2rem, 1.25rem + 2vw, 3rem); }
 .page-hero-line {
   width: 52px;
   height: 3px;
@@ -1831,9 +1838,18 @@ body:not(.is-home) .site-main {
   /* Hero */
   .hero-title { font-size: 3rem; }
   .hero { min-height: 85vh; }
-  .page-hero h1 { font-size: 2rem; }
+  .page-hero h1,
+  .page-hero.has-bg h1 { font-size: 2rem; }
   .page-hero { padding: 2rem 0; }
-  .page-hero.has-bg { padding: 2.5rem 0 2rem; }
+  .page-hero.has-bg { display: block; min-height: 0; padding: 210px 0 1.5rem; }
+  .page-hero.has-bg::before {
+    bottom: auto;
+    width: 100%;
+    height: 190px;
+    -webkit-mask-image: linear-gradient(to bottom, #000 70%, transparent);
+    mask-image: linear-gradient(to bottom, #000 70%, transparent);
+  }
+  .page-hero.has-bg .container-wide > * { max-width: none; }
 
   /* Grids */
   .category-grid { grid-template-columns: repeat(2, 1fr); gap: 0.8rem; margin-top: -2rem; }
@@ -2183,4 +2199,35 @@ details.boc-sources-box[open] > .boc-sources-summary { border-bottom: 1px solid 
 }
 @media (min-width: 961px) {
   .page-content .boc-facts dd { font-size: 1.05rem; }
+}
+
+/* ── K13 podpis zdjęcia w hero (v=58) ── */
+/* Desktop: prawy dolny róg zdjęcia. ≤768 px: wiersz pod zdjęciem (190 px), nad nadtytułem. */
+.page-hero-credit {
+  position: absolute;
+  right: 0;
+  bottom: 0;
+  z-index: 1;
+  max-width: 48%;
+  margin: 0;
+  padding: 0.25rem 0.65rem;
+  font-size: 0.7rem;
+  line-height: 1.4;
+  color: #fff;
+  background: rgba(15, 20, 25, 0.65);
+}
+.page-hero-credit a { color: inherit; text-decoration: underline; text-underline-offset: 2px; }
+.page-hero-credit a:hover { text-decoration-thickness: 2px; }
+@media (max-width: 768px) {
+  .page-hero.has-bg { display: flex; flex-direction: column; align-items: stretch; }
+  .page-hero-credit {
+    order: -1;
+    position: relative;
+    max-width: none;
+    margin: -16px 0 0.75rem;
+    padding: 0 1.25rem;
+    text-align: right;
+    color: #6F665C;
+    background: none;
+  }
 }

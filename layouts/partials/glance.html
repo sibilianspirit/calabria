@@ -11,12 +11,12 @@
   {{- $t := dict
       "title" "At a glance" "id" "at-a-glance"
       "airport" "Nearest airport" "station" "Train station" "months" "Best months" "days" "How long to stay"
-      "more" "Getting there" "anchor" "#getting-there" "section" "/when-to-visit/" -}}
+      "more" "Route planner" "anchor" "#getting-there" "section" "/when-to-visit/" -}}
   {{- if $pl -}}
     {{- $t = dict
         "title" "W skrócie" "id" "w-skrocie"
         "airport" "Najbliższe lotnisko" "station" "Stacja kolejowa" "months" "Najlepsze miesiące" "days" "Ile czasu zaplanować"
-        "more" "Jak dojechać" "anchor" "#jak-dojechac" "section" "/kiedy-jechac/" -}}
+        "more" "Planer dojazdu" "anchor" "#jak-dojechac" "section" "/kiedy-jechac/" -}}
   {{- end -}}
   {{- $monthLinks := slice -}}
   {{- $data := site.Data.months.months | default slice -}}
@@ -36,7 +36,7 @@
 <h2 class="boc-section-title" id="{{ $t.id }}">{{ $t.title }}</h2>
 <dl>
 {{- with $g.airport }}
-<div><dt>{{ $g.airport_label | default $t.airport }}</dt><dd>{{ . }}<span class="boc-glance-sep" aria-hidden="true"> · </span><a href="{{ $t.anchor }}">{{ $t.more }}</a></dd></div>
+<div><dt>{{ $g.airport_label | default $t.airport }}</dt><dd>{{ . }}<span class="boc-glance-sep" aria-hidden="true"> · </span><a class="boc-glance-planner" href="{{ $t.anchor }}">{{ $t.more }}<span aria-hidden="true">&nbsp;→</span></a></dd></div>
 {{- end }}
 {{- with $g.station }}
 <div><dt>{{ $t.station }}</dt><dd>{{ . }}</dd></div>

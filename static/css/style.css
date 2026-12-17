@@ -1713,7 +1713,7 @@ body:not(.is-home) .site-main {
 @media (max-width: 960px) {
   .content-with-sidebar { grid-template-columns: minmax(0, 1fr); }
   .sidebar { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 1rem; }
-  /* Ramki wstawione do treści (nad FAQ) – w aside ich kopie znikają */
+  /* Ramki wstawione do treści (za FAQ, nad źródłami) – w aside ich kopie znikają */
   .sidebar-box--inline-dup { display: none; }
   /* Ramki jedna pod drugą, linki w nich jako pigułki w 2 kolumnach (kompaktowo) */
   .boc-sidenav-inline {
@@ -2230,4 +2230,98 @@ details.boc-sources-box[open] > .boc-sources-summary { border-bottom: 1px solid 
     color: #6F665C;
     background: none;
   }
+}
+
+/* ── K15 końcowe dopracowanie (v=59) ── */
+/* 1. Link „Przejdź do treści”: poza ekranem, dopóki nie dostanie fokusu */
+.skip-link {
+  position: fixed;
+  top: 0;
+  left: 0;
+  z-index: 1100;
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  padding: 0.6rem 1.2rem;
+  background: #fff;
+  color: #1B4D6E;
+  font-weight: 600;
+  border-radius: 0 0 8px 0;
+  transform: translateY(-120%);
+}
+/* cień dopiero przy fokusie – ukryty link rzucałby go na górę strony */
+.skip-link:focus { transform: none; outline-offset: -4px; box-shadow: 0 4px 14px rgba(15,46,66,0.22); }
+.site-main:focus { outline: none; } /* cel linku powyżej, nie element interaktywny */
+
+/* 2. Fokus klawiatury: granat na jasnym tle, biały na ciemnym */
+:focus-visible { outline: 2px solid #1B4D6E; outline-offset: 2px; }
+.sidebar-cta a:focus-visible,
+.site-footer a:focus-visible,
+.site-header:not(.scrolled) a:focus-visible,
+.site-header:not(.scrolled) button:focus-visible { outline-color: #fff; }
+.site-header:not(.scrolled) .lang-option:focus-visible { outline-color: #1B4D6E; } /* lista języków ma białe tło */
+@media (min-width: 961px) { .mega-menu a:focus-visible { outline-color: #fff; } }
+@media (min-width: 769px) { .page-hero-credit a:focus-visible { outline-color: #fff; outline-offset: 0; } }
+
+/* 3. Nagłówki łamane na wiersze podobnej długości */
+.hero-title, .page-hero h1, .page-content h1, .page-content h2, .page-content h3 { text-wrap: balance; }
+
+/* 4. Panel dolny z pogodą (dialog w weather.html, skrypt w baseof.html) – otwiera go pigułka, więc tylko ≤ 960 px */
+.boc-wx-sheet {
+  position: fixed;
+  inset: auto 0 0;
+  width: 100%;
+  max-width: 560px;
+  max-height: 85vh;
+  margin: 0 auto;
+  border: none;
+  border-radius: 14px 14px 0 0;
+  background: #FAF8F5;
+  color: inherit;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+}
+.boc-wx-sheet:not([open]) { display: none; } /* przeglądarki bez <dialog> pokazałyby pusty panel */
+.boc-wx-sheet[open] { animation: boc-sheet-in 0.25s ease-out; }
+.boc-wx-sheet::backdrop { background: rgba(15,46,66,0.5); }
+@keyframes boc-sheet-in { from { transform: translateY(100%); } to { transform: none; } }
+.boc-wx-sheet-inner { position: relative; padding: 1.1rem 1.25rem calc(1rem + env(safe-area-inset-bottom, 0px)); }
+.boc-wx-sheet .boc-weather { margin: 0; padding: 0; border: none; background: none; }
+.boc-wx-sheet .sidebar-title { padding-right: 3rem; }
+.boc-wx-sheet .boc-weather-days { max-width: none; }
+.boc-wx-sheet-close {
+  position: absolute;
+  top: 0.25rem;
+  right: 0.5rem;
+  width: 44px;
+  height: 44px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: none;
+  border-radius: 50%;
+  background: none;
+  color: #1B4D6E;
+  cursor: pointer;
+}
+.boc-wx-sheet-close svg { width: 22px; height: 22px; fill: none; stroke: currentColor; stroke-width: 2.2; stroke-linecap: round; }
+.boc-wx-sheet-close:focus-visible { outline-offset: -4px; }
+.boc-weather-slot { grid-column: 1 / -1; }
+html.has-wx-sheet { overflow: hidden; scrollbar-gutter: stable; } /* gutter: wąskie okno na komputerze nie przelicza układu */
+
+/* 5. Pola dotyku 44 px; ujemny margines oddaje nadmiar wysokości, więc wiersze zostają na miejscu */
+.boc-glance-planner { white-space: nowrap; font-weight: 600; }
+@media (max-width: 960px) {
+  .boc-glance-planner { display: inline-flex; align-items: center; min-height: 44px; margin: -10px 0; }
+  .boc-weather-credit a { display: inline-flex; align-items: center; min-height: 44px; margin: -13px 0; }
+}
+@media (max-width: 599px) { /* wąsko: planer zawsze w osobnym wierszu, bez separatora wiszącego na końcu poprzedniego */
+  .boc-glance dd .boc-glance-sep { display: none; }
+  .boc-glance-planner { display: flex; width: fit-content; }
+}
+
+/* 6. Ograniczony ruch (ustawienie systemu) */
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  *, *::before, *::after, ::backdrop { animation: none !important; transition: none !important; }
 }

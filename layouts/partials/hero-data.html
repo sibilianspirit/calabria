@@ -1,6 +1,8 @@
 {{/* Zwraca dict zdjęcia hero strony: src, credit (podpis bez „Fot.”/„Photo:”), pos (kadr). Dane: data/hero.yaml.
      Kolejność: frontmatter hero: → strona główna działu (sections) → slug (slugs) → pierwszy obraz z treści
-     → slug rodzica → domyślne dla działu (sections). Zdjęcie z treści nie dostaje podpisu – ma go niżej, w treści.
+     → slug rodzica → domyślne dla działu (sections). Zdjęcie z treści bierze podpis z .boc-photo-credit
+     <figure>, w której stoi (gdy jest; tylko tekst i linki), bez początkowego „Fot.”/„Photo:”. Podpis bez tego przedrostka („Oprac. …”, „Autor nieznany…”)
+     ma creditRaw: true – page-hero.html pokazuje go dosłownie.
      Używane przez page-hero.html; samą ścieżkę (og:image, schema) daje hero-image.html. */}}
 {{ $hero := dict }}
 {{ $slugs := site.Data.hero.slugs }}
@@ -26,7 +28,36 @@
 {{/* 2. Pierwszy obraz z treści */}}
 {{ if not $hero.src }}
   {{ with findRESubmatch `<img\b[^>]*?\ssrc="(/images/[^"]+)"` .RawContent 1 }}
-    {{ $hero = dict "src" (index (index . 0) 1) }}
+    {{ $src := index (index . 0) 1 }}
+    {{ $hero = dict "src" $src }}
+    {{/* Podpis tylko z <figure>, w której stoi to – pierwsze – wystąpienie obrazu */}}
+    {{ $img := index (index . 0) 0 }}
+    {{ $before := index (split $.RawContent $img) 0 }}
+    {{ $after := strings.TrimPrefix (print $before $img) $.RawContent }}
+    {{ if gt (len (findRE `<figure\b` $before)) (strings.Count "</figure>" $before) }}
+      {{ $figure := index (split $after "</figure>") 0 }}
+      {{ with findRE `<span\b[^>]*\sclass="boc-photo-credit"[^>]*>` $figure 1 }}
+        {{/* Zawartość do </span> na tym samym poziomie zagnieżdżenia */}}
+        {{ $credit := "" }}
+        {{ $depth := 1 }}
+        {{ $tail := strings.TrimPrefix (print (index (split $figure (index . 0)) 0) (index . 0)) $figure }}
+        {{ range first (strings.Count "</span>" $tail) (split $tail "</span>") }}
+          {{ $credit = print $credit . }}
+          {{ $depth = sub (add $depth (len (findRE `<span\b` .))) 1 }}
+          {{ if eq $depth 0 }}{{ break }}{{ end }}
+        {{ end }}
+        {{/* Dozwolone: tekst i kompletne <a …>tekst</a>; zagnieżdżone <span> zdejmujemy. Inne znaczniki lub brak domknięcia = bez podpisu */}}
+        {{ $credit = strings.TrimSpace (replaceRE `</?span\b[^>]*>` "" $credit) }}
+        {{/* Link tylko w ścisłej postaci: href http(s) albo względny, opcjonalnie rel/target, domknięte cudzysłowy;
+             potem składany od nowa z samego adresu i tekstu (inne atrybuty odpadają) */}}
+        {{ $linkRE := `<a\s+href="(https?://[^"<>\s]+|/[^"<>\s]*)"(?:\s+(?:rel|target)="[^"<>]*")*\s*>([^<>]*)</a>` }}
+        {{ if and $credit (eq $depth 0) (not (in (replaceRE $linkRE "" $credit) "<")) }}
+          {{ $credit = replaceRE $linkRE `<a href="$1" rel="nofollow noopener" target="_blank">$2</a>` $credit }}
+          {{ $plain := replaceRE `^(Fot\.|Photo:)\s*` "" $credit }}
+          {{ $hero = dict "src" $src "credit" $plain "creditRaw" (eq $plain $credit) }}
+        {{ end }}
+      {{ end }}
+    {{ end }}
   {{ end }}
 {{ end }}
 

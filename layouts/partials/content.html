@@ -5,7 +5,7 @@
           na tej stronie link z prawdziwym identyfikatorem partnera;
        4. ramka „Gdzie spać” (partial stay-box.html) przed ramką „W pobliżu” – tylko przy params.stayBox.enabled;
        6. ramka „W skrócie” (partial glance.html) po pierwszym akapicie – tylko przy polu `glance` strony;
-       7. „W tej sekcji” + „Planuj wyjazd” (partial sidebar-nav.html) nad FAQ / ramką źródeł – widoczne tylko ≤960 px;
+       7. „Planuj wyjazd” + „W tej sekcji” (partial sidebar-nav.html) nad ramką źródeł, czyli za FAQ – widoczne tylko ≤960 px, nie na blogu;
        7a. akapit „Etykieta: tekst<br>…” (≥3 wiersze, wszystkie wg wzoru) jako <dl class="boc-facts">;
        8. ramka źródeł jako zwinięte <details> z licznikiem w <summary> – zawsze na końcu obróbki;
        3. sloty reklamowe – tylko przy params.ads.enabled = true: po 2. akapicie wstępu
@@ -65,25 +65,26 @@
 {{- end -}}
 
 {{- /* 7. Nawigacja sidebara w treści (tylko mobile, ≤960 px – na desktopie ukryta CSS-em):
-       „Planuj wyjazd” + „W tej sekcji” (gdy jest rodzic) nad ramką FAQ, a bez FAQ – nad ramką źródeł;
-       bez obu ramek nic nie wstawiamy (nawigacja zostaje w aside). Flaga Store „sideNavInline” mówi
+       „Planuj wyjazd” + „W tej sekcji” (gdy jest rodzic) nad ramką źródeł – ta stoi zawsze za FAQ, atrakcjami
+       i dojazdem; strona bez źródeł, ale z FAQ: na końcu treści. Bez obu ramek i na blogu nic nie wstawiamy
+       (nawigacja zostaje w aside, flagi nieustawione). Flaga Store „sideNavInline” mówi
        sidebar.html, żeby ukrył te ramki w aside na mobile. Tytuły jako <div> – bez <h2 i </p>,
        więc nie ruszają slotów reklam ani kroku 6. */ -}}
 {{- /* Kolejność w treści: najpierw „Planuj wyjazd”, potem „W tej sekcji” (w aside odwrotnie). */ -}}
-{{- /* Blog: w treści tylko „Planuj wyjazd” – inne wpisy są w „Przeczytaj też”, a „W tej sekcji” zostaje w aside
-       także na mobile (flaga „sideNavInlineSection” nieustawiona). */ -}}
-{{- $withSection := and (ne $page.Section "blog") $page.Parent -}}
+{{- if ne $page.Section "blog" -}}
+{{- $withSection := cond (ne $page.Parent nil) true false -}}
 {{- $nav := partial "sidebar-nav.html" (dict "page" $page "box" "cta" "inline" true) -}}
 {{- if $withSection -}}{{- $nav = print $nav (partial "sidebar-nav.html" (dict "page" $page "box" "section" "inline" true)) -}}{{- end -}}
 {{- $label := cond (eq $page.Lang "pl") "Planowanie wyjazdu" "Trip planning" -}}
 {{- if $withSection -}}{{- $label = cond (eq $page.Lang "pl") "Nawigacja: w tej sekcji i planowanie wyjazdu" "Navigation: this section and trip planning" -}}{{- end -}}
 {{- $navBlock := print `<nav class="boc-sidenav-inline" aria-label="` $label `">` $nav "\n</nav>\n" -}}
-{{- if in $content `<div class="boc-faq-box">` -}}
-  {{- $content = replace $content `<div class="boc-faq-box">` (print $navBlock `<div class="boc-faq-box">`) 1 -}}
-  {{- $page.Store.Set "sideNavInline" true -}}{{- $page.Store.Set "sideNavInlineSection" $withSection -}}
-{{- else if in $content `<div class="boc-sources-box">` -}}
+{{- if in $content `<div class="boc-sources-box">` -}}
   {{- $content = replace $content `<div class="boc-sources-box">` (print $navBlock `<div class="boc-sources-box">`) 1 -}}
   {{- $page.Store.Set "sideNavInline" true -}}{{- $page.Store.Set "sideNavInlineSection" $withSection -}}
+{{- else if in $content `<div class="boc-faq-box">` -}}
+  {{- $content = print $content "\n" $navBlock -}}
+  {{- $page.Store.Set "sideNavInline" true -}}{{- $page.Store.Set "sideNavInlineSection" $withSection -}}
+{{- end -}}
 {{- end -}}
 
 {{- /* 3. Sloty reklamowe (przed notką, żeby notka nie liczyła się jako akapit wstępu) */ -}}

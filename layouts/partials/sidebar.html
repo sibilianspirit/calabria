@@ -1,5 +1,5 @@
 {{- /* Sidebar. Kolejność: pogoda → „W tej sekcji” → „Dowiedz się więcej” → „Planuj wyjazd”.
-       Gdy content.html wstawił „W tej sekcji” i „Planuj wyjazd” do treści (flagi Store „sideNavInline” i „sideNavInlineSection” – na blogu w treści jest tylko CTA),
+       Gdy content.html wstawił „W tej sekcji” i „Planuj wyjazd” do treści (flagi Store „sideNavInline” i „sideNavInlineSection”; na blogu nie wstawia, więc obie ramki zostają w aside),
        te ramki dostają klasę sidebar-box--inline-dup i znikają z aside na ≤960 px (bez duplikatów). */ -}}
 {{- $dup := cond ($.Store.Get "sideNavInline") "sidebar-box--inline-dup" "" -}}
 {{- $dupSection := cond ($.Store.Get "sideNavInlineSection") "sidebar-box--inline-dup" "" -}}

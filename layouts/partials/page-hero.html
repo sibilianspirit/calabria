@@ -30,6 +30,14 @@
   {{ $sectionPL = "BLOG" }}
 {{ end }}
 
+{{/* Podstrona atrakcji (głębiej niż strona kierunku): nadtytuł = nazwa miejscowości zamiast działu */}}
+{{ if or (eq $sectionName "destinations") (eq $sectionName "kierunki") }}
+  {{ with .Parent }}{{ with .Parent }}{{ if not .IsHome }}
+    {{ $section = index (split $.Parent.Title " – ") 0 }}
+    {{ $sectionPL = $section }}
+  {{ end }}{{ end }}{{ end }}
+{{ end }}
+
 {{/* Zdjęcie, podpis i kadr: hero-data.html + data/hero.yaml */}}
 {{ $hero := partialCached "hero-data.html" . .RelPermalink .Lang }}
 
@@ -42,6 +50,6 @@
     <div class="page-hero-line"></div>
   </div>
   {{- if $hero.src }}{{ with $hero.credit }}
-  <p class="page-hero-credit">{{ if eq $.Lang "pl" }}Fot. {{ else }}Photo: {{ end }}{{ . | safeHTML }}{{ if $hero.ai }}{{ if eq $.Lang "pl" }}, retusz AI{{ else }}, AI-retouched{{ end }}{{ end }}</p>
+  <p class="page-hero-credit">{{ if not $hero.creditRaw }}{{ if eq $.Lang "pl" }}Fot. {{ else }}Photo: {{ end }}{{ end }}{{ . | safeHTML }}{{ if $hero.ai }}{{ if eq $.Lang "pl" }}, retusz AI{{ else }}, AI-retouched{{ end }}{{ end }}</p>
   {{- end }}{{ end }}
 </section>

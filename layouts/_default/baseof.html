@@ -40,13 +40,14 @@
   <link rel="icon" href="/favicon.svg" type="image/svg+xml">
   {{- partial "head-consent.html" . }}
 {{- partial "head-travelpayouts.html" . }}
-  <link rel="stylesheet" href="/css/style.css?v=58">
+  <link rel="stylesheet" href="/css/style.css?v=59">
   {{- if not $is404 }}
   {{ partial "schema-website.html" . }}
   {{ partial "schema-organization.html" . }}
   {{- end }}
 </head>
 <body class="{{ if .IsHome }}is-home{{ else }}has-float{{ end }}">
+  <a class="skip-link" href="#main-content">{{ if eq .Lang "pl" }}Przejdź do treści{{ else }}Skip to content{{ end }}</a>
   <header class="site-header" id="site-header">
     <div class="container-wide">
       <a href="{{ .Site.Home.RelPermalink }}" class="site-logo" aria-label="Best of Calabria">
@@ -300,7 +301,7 @@
     </div>
   </header>
 
-  <main class="site-main">
+  <main class="site-main" id="main-content" tabindex="-1">
     {{ block "main" . }}{{ end }}
   </main>
 
@@ -371,7 +372,7 @@
   {{ if not .IsHome }}
   {{ $pl := eq .Lang "pl" }}
   <div class="boc-float" aria-label="{{ if $pl }}Skróty{{ else }}Shortcuts{{ end }}">
-    <button type="button" class="boc-float-btn boc-float-weather" hidden disabled aria-label="{{ if $pl }}Przejdź do pogody{{ else }}Go to weather{{ end }}">
+    <button type="button" class="boc-float-btn boc-float-weather" hidden disabled aria-label="{{ if $pl }}Pogoda – pokaż prognozę{{ else }}Weather – show forecast{{ end }}">
       <span class="boc-float-wx-icon"></span><span class="boc-float-wx-temp">{{ if $pl }}Pogoda{{ else }}Weather{{ end }}</span>
     </button>
     <button type="button" class="boc-float-btn boc-float-top" disabled aria-label="{{ if $pl }}Wróć na górę strony{{ else }}Back to top{{ end }}" title="{{ if $pl }}Do góry{{ else }}Back to top{{ end }}">
@@ -547,12 +548,13 @@
         try { sessionStorage.setItem(key, JSON.stringify({ t: Date.now(), d: d })); } catch (e) {}
       }).catch(function() { body.innerHTML = '<p class="boc-weather-loading">' + T.err + '</p>'; });
     })();
-    // Pływające skróty: „do góry” + skok do widgetu pogody (mobile)
+    // Pływające skróty: „do góry” + panel dolny z pogodą (mobile)
     (function() {
       var wrap = document.querySelector('.boc-float');
       if (!wrap) return;
       var top = wrap.querySelector('.boc-float-top'), chip = wrap.querySelector('.boc-float-weather');
       var wx = document.querySelector('.boc-weather'), wxVisible = false, ticking = false;
+      var sheet = document.getElementById('boc-wx-sheet'), sheetOpen = false;
       if (wx) chip.hidden = false;
       // Przyciski chowają się, gdy zasłoniłyby ramkę FB albo linki stopki (pola dotyku na telefonie)
       var blockers = Array.prototype.slice.call(document.querySelectorAll('.boc-fb-cta, .footer-links'));
@@ -566,11 +568,19 @@
           return r.bottom > zoneTop && r.top < w.bottom && r.right > w.left;
         });
       }
+      // Telefon: „do góry” i (poniżej 700 px) pigułka pogody tylko po ruchu w górę; próg 8 px odsiewa drgania palca, zakres 0–max – odbicie na końcu strony (iOS)
+      var lastY = 0, goingUp = false;
+      function scrollPos() {
+        var max = document.documentElement.scrollHeight - window.innerHeight;
+        return Math.max(0, Math.min(window.scrollY || window.pageYOffset, max));
+      }
       function update() {
         ticking = false;
-        var y = window.scrollY || window.pageYOffset, hide = covered();
-        show(top, y > 700 && !hide);
-        if (wx) show(chip, y > 300 && !wxVisible && !hide);
+        if (sheetOpen) return; // pigułka ma zostać aktywna – wraca na nią fokus
+        var y = scrollPos(), hide = covered();
+        if (Math.abs(y - lastY) >= 8) { goingUp = y < lastY; lastY = y; }
+        show(top, y > 700 && !hide && (goingUp || !narrow.matches));
+        if (wx) show(chip, narrow.matches && y > 300 && !wxVisible && !hide && (goingUp || y <= 700));
       }
       function show(btn, on) {
         btn.classList.toggle('is-visible', on);
@@ -581,11 +591,62 @@
       }
       window.addEventListener('scroll', schedule, { passive: true });
       window.addEventListener('resize', schedule);
+      var wxObserver = null;
       if (wx && 'IntersectionObserver' in window) {
-        new IntersectionObserver(function(e) { wxVisible = e[0].isIntersecting; update(); }).observe(wx);
+        wxObserver = new IntersectionObserver(function(e) { if (sheetOpen) return; wxVisible = e[e.length - 1].isIntersecting; update(); });
+        wxObserver.observe(wx);
       }
-      top.addEventListener('click', function() { window.scrollTo({ top: 0, behavior: 'smooth' }); });
-      if (wx) chip.addEventListener('click', function() { wx.scrollIntoView({ behavior: 'smooth', block: 'start' }); });
+      function smooth() { return window.matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth'; }
+      top.addEventListener('click', function() { window.scrollTo({ top: 0, behavior: smooth() }); });
+      // Panel z pogodą: natywny <dialog> (showModal daje Esc, pułapkę fokusu i tło). Widget jest przenoszony, nie klonowany,
+      // więc stan ładowania, prognoza i błąd pojawiają się w panelu na bieżąco; po zamknięciu wraca na swoje miejsce.
+      if (wx && sheet && sheet.showModal) {
+        var slot = document.createElement('div');
+        slot.className = 'boc-weather-slot';
+        // Tylko w wariancie z panelem – bez showModal pigułka po prostu przewija do widgetu
+        chip.setAttribute('aria-haspopup', 'dialog');
+        chip.setAttribute('aria-expanded', 'false');
+        chip.setAttribute('aria-controls', sheet.id);
+        chip.addEventListener('click', function() {
+          if (sheetOpen) return;
+          sheetOpen = true;
+          slot.style.height = wx.offsetHeight + 'px';
+          slot.style.marginBottom = getComputedStyle(wx).marginBottom; // aside nie zmienia wysokości
+          wx.parentNode.replaceChild(slot, wx);
+          sheet.querySelector('.boc-wx-sheet-inner').appendChild(wx);
+          document.documentElement.classList.add('has-wx-sheet');
+          chip.setAttribute('aria-expanded', 'true');
+          sheet.showModal();
+          sheet.querySelector('.boc-wx-sheet-close').focus({ preventScroll: true });
+        });
+        sheet.addEventListener('close', function() {
+          slot.parentNode.replaceChild(wx, slot);
+          document.documentElement.classList.remove('has-wx-sheet');
+          chip.setAttribute('aria-expanded', 'false');
+          sheetOpen = false;
+          // Przy otwartym panelu obserwator był ignorowany, a okno mogło zmienić rozmiar: stan liczymy od razu i podłączamy go ponownie
+          if (wxObserver) {
+            var r = wx.getBoundingClientRect();
+            wxVisible = r.bottom > 0 && r.top < window.innerHeight;
+            wxObserver.unobserve(wx);
+            wxObserver.observe(wx);
+          }
+          lastY = scrollPos(); // przesunięcie po obrocie ekranu to nie ruch palca
+          update();
+          if (!chip.disabled) { chip.focus({ preventScroll: true }); return; }
+          // Pigułki nie ma (np. okno szersze niż 960 px) – fokus na widget, bez przewijania
+          wx.tabIndex = -1;
+          wx.addEventListener('blur', function() { wx.removeAttribute('tabindex'); }, { once: true });
+          wx.focus({ preventScroll: true });
+        });
+        // Dotknięcie tła: celem zdarzenia jest sam <dialog>, bo treść wypełnia .boc-wx-sheet-inner
+        sheet.addEventListener('click', function(e) {
+          if (e.target === sheet || e.target.closest('.boc-wx-sheet-close')) sheet.close();
+        });
+        window.addEventListener('resize', function() { if (sheetOpen && !narrow.matches) sheet.close(); });
+      } else if (wx) {
+        chip.addEventListener('click', function() { wx.scrollIntoView({ behavior: smooth(), block: 'start' }); });
+      }
       update();
     })();
   </script>

@@ -2129,3 +2129,58 @@ details.boc-sources-box[open] > .boc-sources-summary { border-bottom: 1px solid 
 @media (min-width: 481px) and (max-width: 960px) {
   .boc-toc .boc-toc-wiki { display: inline-flex; align-items: center; min-height: 44px; }
 }
+
+/* ── K11 typografia (v=56) ── */
+/* 1. Długość wiersza na desktopie: kolumna treści maks. 42rem przy piśmie 1.125rem (ok. 70 znaków w wierszu).
+   Ramki, tabele i zdjęcia zostają na pełnej szerokości tej kolumny – jedna równa krawędź. Kolumna trzyma lewą
+   krawędź okruszków i hero, sidebar zostaje przy prawej krawędzi kontenera. ≤960 px bez zmian. */
+@media (min-width: 961px) {
+  .content-with-sidebar {
+    grid-template-columns: minmax(0, 42rem) 280px;
+    justify-content: space-between;
+  }
+  .page-content p { font-size: 1.125rem; }
+  .page-content li { font-size: 1.075rem; }
+}
+
+/* 3. Autorka przy dacie wpisu (layouts/blog/single.html) – ten sam spokojny krój co data */
+.blog-post-meta { display: flex; flex-wrap: wrap; align-items: center; column-gap: 0.5rem; }
+.blog-post-sep { color: #7A6A4F; font-size: 0.8rem; }
+.page-content .blog-post-meta .blog-post-author {
+  font-size: 0.8rem;
+  font-weight: 600;
+  color: #7A6A4F;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  text-decoration: none;
+}
+.page-content .blog-post-meta .blog-post-author:hover { color: #B9502F; text-decoration: underline; text-underline-offset: 2px; }
+@media (max-width: 960px) {
+  .page-content .blog-post-meta .blog-post-author { display: inline-flex; align-items: center; min-height: 44px; }
+}
+
+/* 4. „Informacje praktyczne” jako lista definicji (content.html, krok 7a): <dl class="boc-facts"> z parami dt/dd.
+   Telefon: etykieta nad tekstem; od 601 px dwie kolumny. */
+.page-content .boc-facts { margin: 1.2rem 0 2rem; border-top: 1px solid #E8E1D6; border-bottom: 1px solid #E8E1D6; }
+.page-content .boc-facts dt {
+  padding-top: 0.75rem;
+  font-size: 0.9rem;
+  font-weight: 600;
+  line-height: 1.45;
+  color: #6F665C;
+  border-top: 1px solid #E8E1D6;
+}
+.page-content .boc-facts dt:first-child { border-top: none; }
+.page-content .boc-facts dd { margin: 0.15rem 0 0; padding-bottom: 0.75rem; font-size: 1rem; line-height: 1.65; color: #2A2520; }
+.page-content .boc-facts dd a { text-decoration: underline; text-underline-offset: 2px; }
+.page-content .boc-facts dd a:hover { color: #B9502F; }
+@media (min-width: 601px) {
+  /* column-gap 0 + padding-right w dt: linie między wierszami ciągłe przez obie kolumny */
+  .page-content .boc-facts { display: grid; grid-template-columns: 12rem minmax(0, 1fr); column-gap: 0; }
+  .page-content .boc-facts dt { padding: 0.75rem 1.4rem 0.75rem 0; }
+  .page-content .boc-facts dd { margin: 0; padding: 0.75rem 0; border-top: 1px solid #E8E1D6; }
+  .page-content .boc-facts dd:nth-child(2) { border-top: none; }
+}
+@media (min-width: 961px) {
+  .page-content .boc-facts dd { font-size: 1.05rem; }
+}

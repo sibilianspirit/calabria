@@ -84,7 +84,7 @@
 <section class="page-hero{{ if $heroImage }} has-bg{{ end }}"{{ if $heroImage }} style="--hero-bg: url('{{ $heroImage }}')"{{ end }}>
   <div class="container-wide">
     {{ if $section }}
-    <div class="page-hero-kicker">{{ if eq $.Lang "pl" }}{{ $sectionPL }}{{ else }}{{ $section }}{{ end }} &middot; CALABRIA</div>
+    <div class="page-hero-kicker">{{ if eq $.Lang "pl" }}{{ $sectionPL }}{{ else }}{{ $section }}{{ end }} &middot; {{ if eq $.Lang "pl" }}KALABRIA{{ else }}CALABRIA{{ end }}</div>
     {{ end }}
     <h1>{{ .Title }}</h1>
     <div class="page-hero-line"></div>

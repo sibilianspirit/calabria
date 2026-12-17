@@ -9,7 +9,9 @@
 <div class="content-with-sidebar container-wide">
   <article class="page-content">
     <div class="blog-post-meta">
-      <time>{{ partial "date-format.html" . }}</time>
+      <time datetime="{{ .Date.Format "2006-01-02" }}">{{ partial "date-format.html" . }}</time>
+      <span class="blog-post-sep" aria-hidden="true">·</span>
+      <a class="blog-post-author" rel="author" href="{{ if eq .Lang "pl" }}/pl/o-nas/{{ else }}/about/{{ end }}">Karina</a>
     </div>
     {{ partial "content.html" . }}
     {{ partial "author-box.html" . }}

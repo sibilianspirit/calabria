@@ -682,3 +682,9 @@ Format jak we wpisach blogowych: `<figure class="boc-photo">` z `<figcaption>` i
 - ≤ 400 px: logo 46 px i zawijane kolumny stopki – wcześniej przy 320 i 360 px hamburger wypadał poza ekran, a stopka dawała przewijanie w poziomie
 - Wyjątki WCAG „inline” zostawione: linki miesięcy w ramce „W skrócie”. Martwa reguła `.footer-legal` w CSS
 - Recenzja Codex: 2 rundy, druga bez blokujących uwag
+
+## Stan 2026-12-17 – typografia (punkt 6 przeglądu), CSS v=56
+- Desktop ≥ 961 px: kolumna treści `minmax(0, 42rem)` + sidebar 280 px (`justify-content: space-between`), akapity 18 px, listy 1.075rem – wiersz 69–73 znaki (było 88–94); ramki, tabele i zdjęcia mają szerokość tekstu. ≤ 960 px bez zmian
+- Nadtytuł hero PL „… · KALABRIA” (EN „CALABRIA”); blog: przy dacie `<time datetime>` · „Karina” z linkiem do /pl/o-nas/ lub /about/ (`rel="author"`)
+- `content.html` krok 7a: akapit złożony tylko z wierszy `<strong>Etykieta:</strong> tekst<br>` (min. 3, bez pustych wierszy w środku, bez znaczników rozciętych między wierszami) → `<dl class="boc-facts">` – 34 strony (17 PL + 17 EN). Odrzucone przez warunek: katedra w Gerace PL+EN (wiersz bez etykiety), drugi akapit Museo dei Brettii (2 wiersze). Kontrola: `fact-checker/brief/k11_facts_scan.py <public> --converted`
+- Recenzja Codex: 2 rundy (5 uwag do kroku 7a, poprawione)

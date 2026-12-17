@@ -6,6 +6,7 @@
        4. ramka „Gdzie spać” (partial stay-box.html) przed ramką „W pobliżu” – tylko przy params.stayBox.enabled;
        6. ramka „W skrócie” (partial glance.html) po pierwszym akapicie – tylko przy polu `glance` strony;
        7. „W tej sekcji” + „Planuj wyjazd” (partial sidebar-nav.html) nad FAQ / ramką źródeł – widoczne tylko ≤960 px;
+       7a. akapit „Etykieta: tekst<br>…” (≥3 wiersze, wszystkie wg wzoru) jako <dl class="boc-facts">;
        8. ramka źródeł jako zwinięte <details> z licznikiem w <summary> – zawsze na końcu obróbki;
        3. sloty reklamowe – tylko przy params.ads.enabled = true: po 2. akapicie wstępu
           (albo przed pierwszą sekcją), przed środkową sekcją i przed ramką źródeł. Nigdy nad H1
@@ -116,6 +117,40 @@
       {{- end -}}
     {{- end -}}
     {{- $content = replace $out `<div class="boc-sources-box"` (print $bottom `<div class="boc-sources-box"`) 1 -}}
+  {{- end -}}
+{{- end -}}
+
+{{- /* 7a. „Informacje praktyczne” jako lista definicji: akapit złożony wyłącznie z wierszy
+       „<strong>Etykieta:</strong> tekst<br>” (co najmniej 3 wiersze) → <dl class="boc-facts"> z parami <dt>/<dd>,
+       bez dwukropka w <dt>. Wystarczy jeden wiersz poza wzorem albo mniej niż 3 wiersze – akapit zostaje bez zmian.
+       Treść <dd> (linki, inne znaczniki) przepisana dosłownie. Zwykłe replace, nie replaceRE (w treści bywa „$”). */ -}}
+{{- range (findRE `(?s)<p><strong>[^<]*:</strong>.*?</p>` $content | uniq) -}}
+  {{- $whole := . -}}
+  {{- $body := strings.TrimSuffix "</p>" (strings.TrimPrefix "<p>" $whole) -}}
+  {{- $lines := slice -}}
+  {{- $ok := true -}}
+  {{- $raw := split (replaceRE `<br\s*/?>` "<br>" $body) "<br>" -}}
+  {{- range $i, $r := $raw -}}
+    {{- $l := trim $r " \t\r\n" -}}
+    {{- if $l -}}{{- $lines = $lines | append $l -}}
+    {{- else if lt (add $i 1) (len $raw) -}}{{- $ok = false -}}{{- /* pusty wiersz w środku (<br><br>) */ -}}
+    {{- end -}}
+    {{- /* znacznik otwarty w jednym wierszu i zamknięty w innym → bez konwersji */ -}}
+    {{- $opens := sub (len (findRE `<[a-zA-Z][a-zA-Z0-9]*[\s/>]` $l)) (len (findRE `(?i)<(img|wbr|hr|input|source|br)[\s/>]` $l)) -}}
+    {{- if ne $opens (len (findRE `</[a-zA-Z][a-zA-Z0-9]*\s*>` $l)) -}}{{- $ok = false -}}{{- end -}}
+  {{- end -}}
+  {{- if lt (len $lines) 3 -}}{{- $ok = false -}}{{- end -}}
+  {{- $items := "" -}}
+  {{- range $lines -}}
+    {{- with findRESubmatch `(?s)^<strong>\s*([^<]*?\S)\s*:</strong>\s*(\S.*)$` . 1 -}}
+      {{- $m := index . 0 -}}
+      {{- $items = print $items "\n<dt>" (trim (index $m 1) " ") "</dt><dd>" (index $m 2) "</dd>" -}}
+    {{- else -}}
+      {{- $ok = false -}}
+    {{- end -}}
+  {{- end -}}
+  {{- if $ok -}}
+    {{- $content = replace $content $whole (print `<dl class="boc-facts">` $items "\n</dl>") -}}
   {{- end -}}
 {{- end -}}
 

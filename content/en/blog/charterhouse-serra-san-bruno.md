@@ -7,7 +7,7 @@ image: "/images/commons/blog-kartuzja-serra-san-bruno-5.webp"
 description: "The Charterhouse of Serra San Bruno: the story of St Bruno's monastery, what you can visit (the museum, Santa Maria del Bosco, the saint's pond), opening hours and how to get there."
 ---
 
-In the Serre mountains, less than an hour's drive from the beaches of Pizzo and Soverato, stands a monastery you cannot enter. The Carthusians of Serra San Bruno have lived behind its wall in silence and solitude for more than nine centuries – with interruptions: first the Cistercians took the monastery over, later an earthquake and a Napoleonic-era decree drove the monks out. **What you can visit is the museum set up in part of the buildings, the forest sanctuary of Santa Maria del Bosco and the pond where, according to legend, St Bruno did penance.** It is a half-day trip: in summer a break from the heat, in winter you should be ready for snow.
+In the Serre mountains, less than an hour's drive from the beaches of Pizzo and Soverato, stands a monastery you cannot enter. The Carthusians of Serra San Bruno have lived behind its wall in silence and solitude for more than nine centuries – with interruptions: first the Cistercians took the monastery over, later an earthquake destroyed the buildings and a Napoleonic-era decree drove the monks out. **What you can visit is the museum set up in part of the buildings, the forest sanctuary of Santa Maria del Bosco and the pond where, according to legend, St Bruno did penance.** It is a half-day trip: in summer a break from the heat, in winter you should be ready for snow.
 
 <div class="boc-toc">
 <p class="boc-toc-title">Contents</p>
@@ -25,7 +25,7 @@ In the Serre mountains, less than an hour's drive from the beaches of Pizzo and 
 
 ## St Bruno in Calabria {#st-bruno}
 
-Bruno was born around 1030 in Cologne. In 1084 he founded a hermitage in the Alps near Grenoble that grew into the Carthusian order – the Grande Chartreuse. Six years later Pope Urban II, his former pupil, summoned him to Rome as an adviser. Bruno did not want to stay at the papal court. He declined the archbishopric of Reggio Calabria and asked for permission to return to solitude.
+Bruno was born around 1030 in Cologne. In 1084 he founded a hermitage in the Alps near Grenoble – the Grande Chartreuse – that grew into the Carthusian order. Six years later Pope Urban II, his former pupil, summoned him to Rome as an adviser. Bruno did not want to stay at the papal court. He declined the archbishopric of Reggio Calabria and asked for permission to return to solitude.
 
 The land came from the Norman count Roger I: a wooded hollow between Arena and Stilo, more than 800 m above sea level. The deed was drawn up in Mileto in 1090. A year later Bruno founded the hermitage of Santa Maria here. The monks lived in huts of wood and clay set around a small stone church, which was consecrated on 15 August 1094 in Roger's presence. About two kilometres lower down a second house, Santo Stefano, was built for the brothers who ran the farm. Today's charterhouse stands on that site.
 
@@ -37,7 +37,7 @@ For the building work the count brought ten families of craftsmen from [Stilo](/
 
 - **1192.** The monastery passes to the Cistercians. The Carthusians do not return until 27 February 1514.
 - **16th–18th centuries.** Expansion: the great cloister with 24 cells (1523), a wall with seven towers (1536), a new church (1600).
-- **7 February 1783.** The earthquake that devastated much of southern Calabria brings the monastery down. All that remains is the lower storey of the church façade, 34 arches of the cloister and the well.
+- **7 February 1783.** The earthquake that devastated much of southern Calabria brings the monastery down. Of the main buildings, what remains is chiefly the lower storey of the church façade, 34 arches of the cloister and the well.
 - **1807–1808.** A decree by Joseph Bonaparte suppresses the monastery; the monks leave.
 - **4 October 1857.** The Carthusians return for good (a first attempt, in 1840–1844, had failed).
 - **1894–1900.** Reconstruction to a design by François Pichat, the order's architect. The new church was consecrated on 13 November 1900.
@@ -50,7 +50,7 @@ The present monastery is therefore largely a late 19th-century building, erected
 
 Carthusians combine the life of a hermit with life in community. Each father lives alone in a cell, and the cells stand around the great cloister; the rebuilt charterhouse at Serra San Bruno has fourteen. In his cell the monk prays, reads, works and eats. He leaves it for the common offices in church.
 
-The best known of these takes place in the middle of the night. According to the timetable published by the order, the monks rise at 23:30, begin the long night office (Matins and Lauds) in church at a quarter past midnight and return to their cells between 2:15 and 3:15. It is the same every day, all year round. Once a week the community goes for a walk outside the wall – the only occasion on which you might meet Carthusians in the forest around the monastery.
+The best known of these takes place in the middle of the night. According to the timetable published by the order, the fathers rise at 23:30 (the brothers at midnight), begin the long night office (Matins and Lauds) in church at a quarter past midnight and return to their cells between 2:15 and 3:15. It is the same every day, all year round. Once a week the community goes for a walk outside the wall – the only occasion on which you might meet Carthusians in the forest around the monastery.
 
 The enclosure is strict and closed to visitors. That is why in 1994 the community set up a museum, to show life behind the wall to those who cannot go behind it.
 
@@ -68,7 +68,7 @@ An hour is enough for the museum itself. The ruins of the pre-1783 charterhouse 
 
 About two kilometres from the charterhouse, in a fir forest, is the site of the first hermitage. The church of Santa Maria del Bosco stands here – the present building dates from the 17th century and was restored in 1903–1913. Beside it is a small pond with a stone statue of St Bruno kneeling in the water. A plaque on the bank explains that the pond recalls the legend of the saint's penance – he is said to have prayed in this way – and that it was laid out in 1645. A road through the forest leads here from the charterhouse; you can drive or walk.
 
-Twice a year the place fills up. On the Monday after Pentecost (17 May in 2027) the reliquary bust of St Bruno is carried in procession from the charterhouse to Santa Maria del Bosco, returning to the monastery the next day. On 6 October the town celebrates its patron's feast.
+In spring the place fills up: on the Monday after Pentecost (17 May in 2027) the reliquary bust of St Bruno is carried in procession from the charterhouse to Santa Maria del Bosco, returning to the monastery the next day. The other important date in the town's calendar is 6 October, its patron's feast.
 
 <figure class="wp-block-image aligncenter size-large boc-photo"><img src="/images/commons/blog-kartuzja-serra-san-bruno-2.webp" alt="Pond with a statue of the kneeling St Bruno at Santa Maria del Bosco, with a small shrine and fir trees behind" loading="lazy" width="1600" height="1200"/><figcaption class="wp-element-caption"><em>The pond at Santa Maria del Bosco. The statue in the water represents St Bruno.</em><span class="boc-photo-credit">Photo: <a href="https://commons.wikimedia.org/w/index.php?curid=198427444" rel="nofollow noopener" target="_blank">Marcuscalabresus</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0" rel="nofollow noopener" target="_blank">CC BY-SA 4.0</a>, Wikimedia Commons (cropped)</span></figcaption></figure>
 
